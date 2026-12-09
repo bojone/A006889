@@ -208,4 +208,4 @@ The launcher records the current manager PID and binary hash, preserves existing
 - All CPU validation features can be built and run without CUDA.
 - Other GPU architectures require changes to `CUDA_ARCHITECTURES` and the source's shared-memory assumptions; performance figures cannot simply be carried over.
 - Original large checkpoints and intermediate snapshots are not distributed with the repository. Complete production logs, original configuration, and validation records are included under `results/evidence/`, indexed in `docs/EVIDENCE_EN.md`.
-- This project neither modifies the OEIS page nor automatically creates a remote GitHub repository.
+- The source repository is publicly available as [bojone/A006889](https://github.com/bojone/A006889). Any OEIS extension must follow the official submission and review process; scripts do not modify that page automatically.

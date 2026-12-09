@@ -133,20 +133,9 @@ See the [reproduction guide](docs/REPRODUCE_EN.md) for details and limitations.
 
 The production search used 8 NVIDIA H20-3e GPUs. The original research and computation effort through completion of the result and certificates took approximately **385 hours 45 minutes**, including algorithm research, performance experiments, correctness validation, and certificate computation. Subsequent open-source packaging time is not included, and this must not be interpreted as a single GPU-kernel timing. The final direct-remainder certificate took **1821.38 seconds**.
 
-## Publishing
+## Repository and publication status
 
-This project directory is not linked to a remote repository and will not be uploaded automatically. After reviewing it, you can create an empty GitHub repository and run:
-
-```bash
-git init
-git add .
-git commit -m "Document and reproduce A006889 a(21)"
-git branch -M main
-git remote add origin https://github.com/YOUR_ACCOUNT/a006889.git
-git push -u origin main
-```
-
-`build/` and large checkpoints are excluded by `.gitignore`. Review the staged files before publishing.
+The project is publicly available on GitHub as [bojone/A006889](https://github.com/bojone/A006889). The source code, documentation, validation evidence, and reproduction scripts are public on the `main` branch. The first [`CPU verification`](https://github.com/bojone/A006889/actions/runs/48224354832) has passed.
 
 ## License
 

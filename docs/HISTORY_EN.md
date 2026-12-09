@@ -54,4 +54,4 @@ The last production-segment sample before the hit reported `93431` seconds and a
 
 The package retains the production CUDA implementation, standard CPU verifier, direct-remainder verifier, production scheduling and inspection scripts, compact result evidence, and documentation. Large checkpoints are not uploaded directly; their hashes and independent verification procedures are preserved.
 
-The project neither automatically submits to OEIS nor automatically pushes to a remote GitHub repository.
+The source and documentation are publicly available in [bojone/A006889](https://github.com/bojone/A006889). Any OEIS extension must be submitted separately through the official review process; it is not modified automatically by scripts.

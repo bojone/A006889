@@ -208,4 +208,4 @@ python3 /path/to/project/scripts/start_production.py /path/to/new-empty-workdir
 - 没有 CUDA 时仍可构建并运行全部 CPU 验证功能。
 - 其他 GPU 架构需要调整 `CMakeLists.txt` 中的 `CUDA_ARCHITECTURES` 和源码的共享内存假设，不能直接沿用性能数据。
 - 原始大型检查点与中间快照不随仓库分发；完整生产日志、原始配置和验证记录已选入 `results/evidence/`，索引见 `docs/EVIDENCE.md`。
-- 本项目没有上传或修改 OEIS 页面，也不自动创建远程 GitHub 仓库。
+- 代码仓库已公开在 [bojone/A006889](https://github.com/bojone/A006889)；OEIS 扩展需按官方流程提交并审核，脚本不会自动修改该页面。

@@ -57,7 +57,7 @@ The documentation now states explicitly that original large checkpoints and inte
 - The resume scenario confirmed preservation of custom production metadata and boundary audit, a successful third checkpoint, and a controlled-stop state of `stopped`.
 - CPU/GPU builds, Python syntax, Shell syntax, JSON, and Markdown mathematical-delimiter checks all passed.
 
-`.github/workflows/ci.yml` provides a one-command CPU-verification configuration for standard Ubuntu. Only equivalent local execution is claimed; no successful run on a GitHub-hosted runner is claimed.
+`.github/workflows/ci.yml` provides a one-command CPU-verification configuration for standard Ubuntu. Only equivalent local execution was claimed initially; after publication, the first GitHub-hosted `CPU verification` completed successfully, as shown in the [run record](https://github.com/bojone/A006889/actions/runs/48224354832).
 
 ## Reproduction costs and limitations
 

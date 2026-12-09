@@ -57,7 +57,7 @@
 - 恢复场景确认保留自定义生产元数据和 boundary audit，第三次复核成功，受控停止状态为 `stopped`。
 - CPU/GPU 构建、Python 语法、Shell 语法、JSON 和 Markdown 数学分隔格式均通过检查。
 
-`.github/workflows/ci.yml` 提供普通 Ubuntu 下的一键 CPU 验证配置。这里只声称本地执行了等价命令，不声称已经在 GitHub 托管 runner 上运行成功。
+`.github/workflows/ci.yml` 提供普通 Ubuntu 下的一键 CPU 验证配置。此前仅声称本地执行了等价命令；发布后首次 GitHub 托管 `CPU verification` 已成功，见[运行记录](https://github.com/bojone/A006889/actions/runs/48224354832)。
 
 ## 复现成本与限制
 

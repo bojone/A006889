@@ -133,20 +133,9 @@ python3 scripts/verify_result.py --checkpoint /path/to/convert100.chk.found
 
 生产搜索使用 8 张 NVIDIA H20-3e GPU。截至结果和证书完成的原始研发与计算过程约 **385 小时 45 分钟**，包含算法研究、性能实验、正确性验证和证书计算；后续开源整理时间另计，不能解释为单次 GPU 内核计时。最终直接取余证书耗时 **1821.38 秒**。
 
-## 发布
+## 仓库与发布状态
 
-项目目录未绑定远程仓库，也不会自动上传。审查后可以在 GitHub 创建空仓库，再执行：
-
-```bash
-git init
-git add .
-git commit -m "Document and reproduce A006889 a(21)"
-git branch -M main
-git remote add origin https://github.com/YOUR_ACCOUNT/a006889.git
-git push -u origin main
-```
-
-`build/` 和大型检查点已在 `.gitignore` 中排除，发布前请检查实际暂存文件。
+项目已公开在 GitHub：[bojone/A006889](https://github.com/bojone/A006889)。源代码、文档、验证证据及复现脚本均已在 `main` 分支公开，首次 [`CPU verification`](https://github.com/bojone/A006889/actions/runs/48224354832) 已通过。
 
 ## 许可证
 
