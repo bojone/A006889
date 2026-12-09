@@ -1,0 +1,57 @@
+{
+  "state": "rejected_below_real8_speed_gate",
+  "source_exponent": 106145463320,
+  "end_exponent": 120000000000,
+  "seconds_per_probe": 30,
+  "results": {
+    "reference": {
+      "iterations": 39312,
+      "backtracks": 0,
+      "search_seconds": 30.0193,
+      "iterations_per_second": 1309.5575179967555,
+      "pipeline_slots": 2
+    },
+    "candidate": {
+      "iterations": 39376,
+      "backtracks": 0,
+      "search_seconds": 30.0185,
+      "iterations_per_second": 1311.7244365974316,
+      "pipeline_slots": 2
+    }
+  },
+  "speedup": 1.00165469524698,
+  "exploratory_speed_gate_exclusive": 1.005,
+  "passed_exploratory_gate": false,
+  "candidate_binary_sha256": "ccf3e3801ce121619a31b5a72afe521be0297c29c8711783736716cbea42c635",
+  "reference_binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "same_start_checkpoint": true,
+  "probe_order": [
+    "reference",
+    "candidate"
+  ],
+  "adoption_grade_long_scan_executed": false,
+  "production_adopted": false,
+  "production_modified": false,
+  "screening_only": true,
+  "long_scan_executed": false,
+  "fused_threads": 256,
+  "compiler_occupancy_target": 7,
+  "prepass_compiler_occupancy_target": 6,
+  "reference_blocks_per_sm": 6,
+  "candidate_blocks_per_sm": 6,
+  "block_step_sync": true,
+  "early_carry": true,
+  "prepass": "last_chunk_per_tile",
+  "register_tail": 0,
+  "precomputed_candidates": true,
+  "main_sass_identical": true,
+  "prepass_sass_identical_to_sync6": true,
+  "timing_isolated": true,
+  "forced_backtrack_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/prepass6Screen-forced-validation.json",
+  "occupancy_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/prepass6Screen-occupancy-validation.json",
+  "forward_speedup": 1.00165469524698,
+  "recommendation": "do_not_adopt",
+  "reverse_skipped_below_forward_speed_gate": true,
+  "production_restored": true,
+  "production_restoration": "prepass6Screen-production-restore.json"
+}

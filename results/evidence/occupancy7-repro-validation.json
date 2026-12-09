@@ -1,0 +1,18 @@
+{
+  "state": "passed",
+  "exponent": 100064857472,
+  "iterations": 234304,
+  "backtracks": 0,
+  "candidate_search_seconds": 169.114,
+  "reference_search_seconds": 171.302,
+  "speedup": 1.0129380181416086,
+  "cpu_checkpoint_byte_identical": true,
+  "independent_inspections_per_checkpoint": 2,
+  "candidate_binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "compiler_occupancy_target": 7,
+  "block_step_sync": true,
+  "no_candidate_found": true,
+  "production_adopted": false,
+  "production_modified": false,
+  "prepass": "last_chunk_per_tile"
+}

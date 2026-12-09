@@ -1,0 +1,35 @@
+{
+  "state": "passed_real8_speed_gate",
+  "source_exponent": 99115922240,
+  "end_exponent": 100064857208,
+  "seconds_per_probe": 30,
+  "results": {
+    "reference": {
+      "iterations": 36784,
+      "backtracks": 0,
+      "search_seconds": 30.0063,
+      "iterations_per_second": 1225.8758993944605,
+      "pipeline_slots": 1
+    },
+    "candidate": {
+      "iterations": 37072,
+      "backtracks": 0,
+      "search_seconds": 30.0237,
+      "iterations_per_second": 1234.7578746123895,
+      "pipeline_slots": 2
+    }
+  },
+  "speedup": 1.0072454114012002,
+  "exploratory_speed_gate_exclusive": 1.005,
+  "passed_exploratory_gate": true,
+  "candidate_binary_sha256": "709ba738a623f1880587e5e24a1c56141ed7ae650e2e04abc8a438b7aae64536",
+  "reference_binary_sha256": "5b537dbff6c278f68b20095795c636c914503f6fe099fe01cf124b05238e8684",
+  "same_start_checkpoint": true,
+  "adoption_grade_long_scan_executed": false,
+  "production_adopted": false,
+  "production_modified": false,
+  "direct_peer_window": true,
+  "peer_join_kernels_in_full_batch": 0,
+  "cross_device_events_retained": true,
+  "ordinary_and_forced_validation": "peerpipe-test-data/validation.json"
+}

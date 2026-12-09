@@ -1,0 +1,13 @@
+{
+  "state": "passed",
+  "normal_pair_and_single_handoff": true,
+  "completed_lower_segment_not_restarted": true,
+  "future_gap_rejected": true,
+  "external_future_suffix_preserved": true,
+  "external_future_gap_rejected": true,
+  "candidate_file_rejected_before_launch": true,
+  "independent_inspections_per_checkpoint": 2,
+  "a21_checkpoint_unchanged": true,
+  "legacy_status_unchanged": true,
+  "synthetic_found_file_removed": true
+}

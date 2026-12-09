@@ -1,0 +1,35 @@
+{
+  "state": "passed_real8_reverse_speed_gate",
+  "source_exponent": 99276997280,
+  "end_exponent": 100064857208,
+  "seconds_per_probe": 30,
+  "results": {
+    "candidate": {
+      "iterations": 37200,
+      "backtracks": 0,
+      "search_seconds": 30.0197,
+      "iterations_per_second": 1239.1862676842206,
+      "pipeline_slots": 2
+    },
+    "reference": {
+      "iterations": 36960,
+      "backtracks": 0,
+      "search_seconds": 30.0165,
+      "iterations_per_second": 1231.3227724751387,
+      "pipeline_slots": 2
+    }
+  },
+  "speedup": 1.0063862176391616,
+  "exploratory_speed_gate_exclusive": 1.005,
+  "passed_exploratory_gate": true,
+  "candidate_binary_sha256": "cee94034be6dc47cef3b1c9ff3b061f5afaf86298f14f798d547685bc022fa67",
+  "reference_binary_sha256": "0f8e91ef98c0cdf313643df87a6a1d8dd1e6e2dba70048e3733eb754c1c25a34",
+  "same_start_checkpoint": true,
+  "probe_order": [
+    "candidate",
+    "reference"
+  ],
+  "adoption_grade_long_scan_executed": false,
+  "production_adopted": false,
+  "production_modified": false
+}

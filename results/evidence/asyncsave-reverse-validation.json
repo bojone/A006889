@@ -1,0 +1,43 @@
+{
+  "state": "measured",
+  "source_exponent": 39006181906,
+  "end_exponent": 39056583250,
+  "iterations": 1200032,
+  "byte_identical": true,
+  "probe_order": [
+    "candidate",
+    "reference"
+  ],
+  "reference": {
+    "iterations": 1200032,
+    "backtracks": 0,
+    "graph_updates": 1,
+    "search_seconds": 445.979
+  },
+  "candidate": {
+    "iterations": 1200032,
+    "backtracks": 0,
+    "graph_updates": 1,
+    "search_seconds": 445.447
+  },
+  "speedup": 1.001194305944366,
+  "reference_binary_sha256": "c586726d276e57ac71d9dcacb0c328cf8d7a0f21f1938fed80015c1ea3b85a6f",
+  "candidate_binary_sha256": "4007d8dbf770d197511972e4fd8d9ede67c21d5fca79eb7ae95df3b08c4f138f",
+  "independent_inspections_per_checkpoint": 2,
+  "production_checkpoint_preserved_during_probe": true,
+  "graceful_stop_pair": {
+    "audit28.chk": [
+      54393690994,
+      1819348063
+    ],
+    "convert60.chk": [
+      63014071040,
+      2107680615
+    ]
+  },
+  "production_adopted": false,
+  "screening_only": true,
+  "reused_completed_runs_after_metadata_path_type_error": true,
+  "periodic_checkpoint_interval": 0,
+  "speed_scope": "long equivalence only; delayed-save behavior is separately tested"
+}

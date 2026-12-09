@@ -1,0 +1,20 @@
+{
+  "state": "passed",
+  "target": 18,
+  "exponent": 4627233991,
+  "zero_position": 7346572,
+  "run_length": 18,
+  "candidate_binary_sha256": "b783f1848a8c2af03a9de70af364e472742ef5b2ec32c360b63ada11cdb7cf34",
+  "hit_log": "a18-peerpipe-valid.log",
+  "hit_file_byte_identical": true,
+  "reference_hit_file": "a18-short-odd.chk.found",
+  "cpu_certificate": true,
+  "production_adopted": false,
+  "production_modified": false,
+  "third_history": true,
+  "direct_peer_window": true,
+  "peer_join_kernels_in_full_batch": 0,
+  "pipeline_slots": 2,
+  "graph_pipeline": true,
+  "multiplication_sass_identical_to_target21": true
+}

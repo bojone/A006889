@@ -1,0 +1,13 @@
+{
+  "state": "passed",
+  "source": "twozeros_short_exact_odd_zerolengths_graphfilter42_decimalfix.cu",
+  "host_only_change": true,
+  "zero_copy_length_table": true,
+  "only_last_table_mapped": true,
+  "host_parameter_deduplication_included": true,
+  "gpu_sass_identical": true,
+  "sass_sha256": "2fa5efdcf3ef1100a795686866219f6129871832be0d69dd8ee849e60636c4a3",
+  "reference_binary_sha256": "fa42fb70776fc9a222558487e1cb9905f46bd95881097396830ccdce44fc2015",
+  "candidate_binary_sha256": "1fe2488539deed19749335fad700e86a788c75cb612b99a01e79595934955499",
+  "production_modified": false
+}

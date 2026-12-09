@@ -1,0 +1,13 @@
+tail_threads=256 blocks_per_sm=6
+gpu_backtrack exponent=48065419282 seconds=0.0984116
+graph gpus=4 threads=12
+batch_threads=256 blocks_per_sm=6
+exponent=48068186578 covered_through=48068186590 digits=14469965998 iterations=65888 backtracks=0 graph_updates=1 iter/s=1098.07 elapsed_s=60
+exponent=48070942450 covered_through=48070942462 digits=14470795598 iterations=131504 backtracks=0 graph_updates=1 iter/s=1095.77 elapsed_s=120
+exponent=48073707058 covered_through=48073707070 digits=14471627828 iterations=197328 backtracks=0 graph_updates=1 iter/s=1096.19 elapsed_s=180
+exponent=48076474354 covered_through=48076474366 digits=14472460867 iterations=263216 backtracks=0 graph_updates=1 iter/s=1096.64 elapsed_s=240
+exponent=48079117330 covered_through=48079117342 digits=14473256482 iterations=326144 backtracks=0 graph_updates=1 iter/s=1087.03 elapsed_s=300
+exponent=48081890002 covered_through=48081890014 digits=14474091139 iterations=392160 backtracks=0 graph_updates=1 iter/s=1089.23 elapsed_s=360
+exponent=48084660658 covered_through=48084660670 digits=14474925190 iterations=458128 backtracks=0 graph_updates=1 iter/s=1090.68 elapsed_s=420
+GPU modular verification seconds=0.178456
+stopped at exponent=48085009426 covered_through=48085009438 after 466432 iterations, 0 backtracks, 1 graph updates and 427.602 search seconds, 442.626 total seconds

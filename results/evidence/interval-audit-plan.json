@@ -1,0 +1,273 @@
+{
+  "work": "/mnt/moonfs/sujianlin-m4/sci/2power",
+  "binary": "/mnt/moonfs/sujianlin-m4/sci/2power/occupancy7-sync-candidate/twozeros_occupancy7_sync",
+  "threads": 12,
+  "checkpoint_interval": 1200000,
+  "poll_interval": 1,
+  "sequential": true,
+  "streams": [
+    {
+      "checkpoint": "convert100.chk",
+      "exponent": 100064857472,
+      "end": 120000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "coverage_start": 100064857472
+    }
+  ],
+  "future": [
+    {
+      "checkpoint": "convert120.chk",
+      "exponent": 120000000000,
+      "end": 140000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "convert140.chk",
+      "exponent": 140000000000,
+      "end": 160000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "convert160.chk",
+      "exponent": 160000000000,
+      "end": 180000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "convert180.chk",
+      "exponent": 180000000000,
+      "end": 200000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "convert200.chk",
+      "exponent": 200000000000,
+      "end": 220000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "convert220.chk",
+      "exponent": 220000000000,
+      "end": 240000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "convert240.chk",
+      "exponent": 240000000000,
+      "end": 260000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "convert260.chk",
+      "exponent": 260000000000,
+      "end": 280000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "multi280-8w6-full.chk",
+      "exponent": 280000000000,
+      "end": 300000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "multi300-q7-full.chk",
+      "exponent": 300000000000,
+      "end": 320000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "multi320-prefetch-full.chk",
+      "exponent": 320000000000,
+      "end": 340000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "multi340-prefetch-full.chk",
+      "exponent": 340000000000,
+      "end": 360000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "multi360-prefetch-full.chk",
+      "exponent": 360000000000,
+      "end": 380000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "multi380-prefetch-full.chk",
+      "exponent": 380000000000,
+      "end": 400000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "multi400-prefetch-full.chk",
+      "exponent": 400000000000,
+      "end": 420000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "checkpoint": "multi420-prefetch-full.chk",
+      "exponent": 420000000000,
+      "end": 440000000000,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "legacy_status": true,
+  "adopt_checkpoints": true,
+  "update_plan": true,
+  "log_prefix": "shared-interval",
+  "status": "shared-interval-status.json"
+}

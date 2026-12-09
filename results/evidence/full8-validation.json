@@ -1,0 +1,93 @@
+{
+  "state": "first_checkpoint_verified",
+  "manager_pid": 43102,
+  "kernel_changed": false,
+  "binary_sha256": "5b537dbff6c278f68b20095795c636c914503f6fe099fe01cf124b05238e8684",
+  "stopped_checkpoints": {
+    "convert80.chk": {
+      "exponent": 97907070176,
+      "limbs": 3274773879,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    "convert100.chk": {
+      "exponent": 105792457016,
+      "limbs": 3538522542,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    }
+  },
+  "main_start_exponent": 97948067552,
+  "previous_main_end": 100064857208,
+  "previous_future_coverage_start": 100064857208,
+  "devices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "future_devices_deferred": true,
+  "scheduler_validation": "full8-ahead-scheduler-test-data/validation.json",
+  "reference_main7_iterations_per_second": 1087.23,
+  "log_offset": 2481940,
+  "first_save_exponent": 97998467552,
+  "first_checkpoint_pending": false,
+  "timestamp": "2026-12-02T11:53:53Z",
+  "identity_correction_previous_manager": 42724,
+  "identity_restart_checkpoint": {
+    "exponent": 97914280064,
+    "limbs": 3275015034,
+    "independent_inspections": 2,
+    "no_candidate_found": true
+  },
+  "manager_command_corrected": true,
+  "scanner_pid": 43103,
+  "single_eight_device_stream_verified": true,
+  "binary_identity_verified": true,
+  "first_runtime_sample": {
+    "exponent": 97917404192,
+    "iterations": 74384,
+    "backtracks": 0,
+    "graph_updates": 1,
+    "iterations_per_second": 1239.6,
+    "elapsed_seconds": 60
+  },
+  "runtime_speedup_vs_previous7": 1.140145139482906,
+  "sampled_at": "2026-12-02T11:41:50Z",
+  "coverage_correction_previous_manager": 42825,
+  "main_end": 100064857208,
+  "future_resume_exponent": 105792457016,
+  "original_future_coverage_start": 100064857208,
+  "precomputed_coverage_preserved": true,
+  "coverage_correction_checkpoint": {
+    "exponent": 97948067552,
+    "limbs": 3276145151,
+    "independent_inspections": 2,
+    "no_candidate_found": true
+  },
+  "initial_scheduler_validation": "full8-scheduler-test-data/validation.json",
+  "coverage_correction_scanner_identity_verified": true,
+  "first_natural_checkpoint": {
+    "exponent": 97998467552,
+    "limbs": 3277830919,
+    "independent_inspections": 2,
+    "no_candidate_found": true
+  },
+  "continuous_prefix": [
+    97998467552,
+    3277830919
+  ],
+  "prefix_adoption": "prefix-adoption-97998467552.json",
+  "deferred_future_checkpoint": {
+    "exponent": 105792457016,
+    "limbs": 3538522542,
+    "unchanged": true
+  },
+  "production_schedule_adopted": true,
+  "completed_at": "2026-12-02T12:13:36Z",
+  "finalized_at": "2026-12-02T12:13:53Z"
+}

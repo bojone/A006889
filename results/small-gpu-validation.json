@@ -1,0 +1,20 @@
+{
+  "state": "passed",
+  "input_exponent": 0,
+  "requested_end": 1000,
+  "final_exponent": 1344,
+  "stride": 42,
+  "batch": 16,
+  "devices": 1,
+  "host_threads": 2,
+  "forced_backtracks": 32,
+  "final_limbs": 45,
+  "final_decimal_digits": 405,
+  "exact_reference_exponents_checked": 1345,
+  "gpu_modular_verification_passed": true,
+  "cpu_inspection_no_21_zero_run": true,
+  "python_exact_reference_no_21_zero_run": true,
+  "log": "results/small-gpu-regression.log",
+  "log_sha256": "c3ca3affd612149cfd700b648b76a3ebf63bfb15e25cf1a9e64bf4a5fefbe388",
+  "note": "The 16-step, 42-stride batch can advance beyond END; 1344 is the expected completed sample, not an unintended extra search."
+}

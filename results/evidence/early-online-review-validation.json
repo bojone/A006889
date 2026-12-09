@@ -1,0 +1,15 @@
+{
+  "state": "rejected_existing_online_evidence",
+  "cached_earlyflags_speedup": 1.0005533666097342,
+  "cached_earlyflags_is_not_online_generation": true,
+  "warpstream_speedup": 0.46822630947402366,
+  "warpstream_validation": "warpstream-repro-validation.json",
+  "blockraw_correctness": "blockraw-kernel-validation.json",
+  "blockraw_block_step_sync": true,
+  "blockraw_early_prepass_executed": false,
+  "blockraw_backoff_iterations_per_second": 1116.663335332134,
+  "blockraw_backoff_validation": "blockraw-backoff-validation.json",
+  "new_online_protocol_written": false,
+  "next_ablation": "disable_prepass_and_preserve_existing_status_fallback",
+  "production_modified": false
+}

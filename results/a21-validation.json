@@ -1,0 +1,100 @@
+{
+  "state": "validated",
+  "a21_confirmed": true,
+  "a21": 113074005823,
+  "candidate": {
+    "exponent": 113074005823,
+    "zero_position": 24190120868,
+    "run_length": 21,
+    "context_high_to_low": "304109684485000000000000000000000243660648211"
+  },
+  "candidate_checkpoint": {
+    "path": "convert100.chk.found",
+    "exponent": 113074005823,
+    "limbs": 3782074165,
+    "digits": 34038667483,
+    "size_bytes": 15128296684,
+    "sha256": "ce59ecb53eaa596213ac450356ce0de2e40ac632b1e7a6863c2dc947b0848b5f"
+  },
+  "cpu_inspection": {
+    "command": "./twozeros inspect convert100.chk.found 21",
+    "exit_code": 0,
+    "wall_seconds": 37.440,
+    "same_exponent": true,
+    "same_zero_position": true,
+    "same_run_length": true,
+    "same_context": true,
+    "digit_length_crosscheck": true,
+    "position_range_valid": true,
+    "verifier_sha256": "cb735050b00dbfa04157154f56146e0efd93c54f3d2cf3e2cd8513c289b98a33"
+  },
+  "post_packaging_inspection": {
+    "command": "./scripts/inspect_checkpoint.sh ../convert100.chk.found 21",
+    "exit_code": 0,
+    "wall_seconds": 69.84973300504498,
+    "log": "results/a21-cpu-inspection.log",
+    "log_sha256": "50e79038d16ae9d7f4c4a77770c1ba6dc9979705df6fbf47565663d43aeb2cb0",
+    "verifier_sha256": "0e121206d63719803049893787e5c001e3ae370038d92a15a32d86a1d3770369",
+    "same_exponent": true,
+    "same_zero_position": true,
+    "same_run_length": true,
+    "same_context": true
+  },
+  "direct_remainder_certificate": {
+    "command": "direct-certificate-candidate/twozeros_direct certificate 113074005823 24190120868 21",
+    "task_id": "bash-3t10tctn",
+    "method": "Compute 2^(n-m) and its exact remainder modulo 5^m by direct division, replacing the equivalent modular exponentiation; m = zero_position + run_length.",
+    "source": "direct-certificate-candidate/twozeros.cpp",
+    "source_sha256": "5c371a1304abe8b30deb23ff0c6fa21d20d5c5f8e73b6ce8ff7bcc1db54b0000",
+    "binary_sha256": "7681f3af7a55e705831e3b72e83e7c9fc9bc4303ed5c59c7fafd945d47232d50",
+    "library": "/lib/x86_64-linux-gnu/libgmp.so.10",
+    "evaluated_seconds": 1821.38,
+    "result": "true",
+    "exit_code": 0,
+    "log": "results/a21-direct-certificate.log",
+    "log_sha256": "a6cf159ac151d0b0a2dba40350f6262dabee3ae918ae7ca8f661a338992cb8d1"
+  },
+  "implementation_validation": {
+    "small_certificate_boundary_cases": 10,
+    "small_cases_match_exact_decimal_digits": true,
+    "small_cases_match_standard_certificate": true,
+    "benchmark_m_values": [1000000, 10000000],
+    "benchmark_outputs_match_standard_certificate": true,
+    "benchmark_standard_seconds": [0.771301771979779, 10.173551124054939],
+    "benchmark_direct_seconds": [0.021232353057712317, 0.23976673698052764]
+  },
+  "production": {
+    "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+    "log": "shared-interval-0.log",
+    "log_sha256": "3fbd87b64f9ea84e3e70eae92132f2ec93cd7041edf2882acb85477832bd2f3c",
+    "found_records": 1,
+    "found_log_lines": [23066, 23067],
+    "phase": "candidate",
+    "automatic_restart_allowed": false,
+    "production_source_modified_by_certificate_candidate": false
+  },
+  "previous_verified_checkpoint": {
+    "exponent": 113057723864,
+    "limbs": 3781529570,
+    "independent_inspections_per_checkpoint": 2,
+    "additional_independent_inspection": true,
+    "no_candidate_found": true,
+    "third_inspection_timestamp": "2026-12-06T08:47:35Z"
+  },
+  "coverage_note": "Earlier saved checkpoints were independently inspected checkpoint-only. Interval coverage comes from the validated production scanner and its logs; it is not a claim of an independent CPU inspection of every exponent.",
+  "evidence_scope": {
+    "certificate_proves_candidate_existence": true,
+    "certificate_alone_proves_minimality": false,
+    "minimality_evidence": "Validated production scanning, regression records, and interval logs rather than an independent CPU check of every exponent.",
+    "checkpoint_inspection_processes": "Repeated independent processes using the CPU inspector, not two different inspector implementations.",
+    "raw_coverage_complete_flag": false,
+    "raw_coverage_flag_interpretation": "The preserved status contains pending historical audit metadata; it is not overwritten or presented as a clean coverage certificate."
+  },
+  "superseded_certificate_processes": {
+    "first_attempt": "killed_by_900_second_tool_timeout_without_a_certificate_result",
+    "duplicate_standard_powm_task": "bash-80730p6m",
+    "duplicate_standard_powm_stop_reason": "stopped after the equivalent direct-remainder certificate returned true"
+  },
+  "pending_recorded_at": "2026-12-06T15:06:44Z",
+  "validated_at": "2026-12-06T16:04:16Z"
+}

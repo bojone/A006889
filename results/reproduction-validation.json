@@ -1,0 +1,18 @@
+{
+  "state": "passed",
+  "script": "scripts/reproduce_a21_certificate.sh",
+  "command": "./build/twozeros_direct certificate 113074005823 24190120868 21",
+  "result": "true",
+  "evaluated_seconds": 1658.65,
+  "background_task_wall_seconds": 1658.676,
+  "log": "results/a21-rebuild-certificate.log",
+  "log_sha256": "c5a23d96d257f6688f0db3d28a16671bdee23de43a654b37b5ce684d358498c4",
+  "packaged_source_sha256": "5c371a1304abe8b30deb23ff0c6fa21d20d5c5f8e73b6ce8ff7bcc1db54b0000",
+  "packaged_source_matches_original": true,
+  "packaged_binary_sha256": "d3677858edacf5c1541de852f95fb5cb18fdcf0133e42eddd2ba8a3bf017d1e1",
+  "packaged_production_gpu_binary_sha256": "2337cf001229a18291e54e80cb43f222f9d10860d3280a5e249d3776a0175fa1",
+  "cpu_build_passed": true,
+  "gpu_build_passed": true,
+  "a18_gpu_hit_passed": true,
+  "production_workflow_smoke_passed": true
+}

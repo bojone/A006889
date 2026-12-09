@@ -1,0 +1,64 @@
+{
+  "state": "passed",
+  "source_exponent": 1000672,
+  "end_exponent": 51402016,
+  "iterations": 1200032,
+  "batch": 16,
+  "threads": 256,
+  "merged_filter_steps": 16,
+  "history_back_pointer_fix": true,
+  "zero_copy_length_table": true,
+  "host_parameter_deduplication": true,
+  "rebalance_interval": 300000,
+  "legacy_metadata_rebalance_interval": 600000,
+  "checkpoint_interval": 64,
+  "long_checkpoint_interval": 1200000,
+  "forced_checkpoint_rebalance_crossed": true,
+  "gpu_rebalance": true,
+  "non_checkpoint_rebalance_crossed": true,
+  "checkpoint_rebalance_crossed": true,
+  "unused_tail_zeroed": true,
+  "physical_group_validation": "device_rebalance_test.cu",
+  "ordinary_long_checkpoint": "warpskip-final-long-test-data/candidate.chk",
+  "cpu_checkpoint_byte_identical": true,
+  "normal_byte_identical": true,
+  "forced_backtrack_byte_identical": true,
+  "forced_crossings": [
+    {
+      "ordinary": {
+        "crossing": 600000,
+        "source_exponent": 26199328,
+        "end_exponent": 26202016,
+        "iterations": 64,
+        "backtracks": 0,
+        "periodic_checkpoints": [
+          26202016
+        ],
+        "cpu_checkpoint_byte_identical": true,
+        "independent_inspections_per_checkpoint": 2,
+        "checkpoint": "warpskip-final-forced-test-data/candidate-600000.chk"
+      },
+      "forced": {
+        "crossing": 600000,
+        "source_exponent": 26199328,
+        "end_exponent": 26202016,
+        "iterations": 64,
+        "backtracks": 64,
+        "periodic_checkpoints": [
+          26202016
+        ],
+        "cpu_checkpoint_byte_identical": true,
+        "independent_inspections_per_checkpoint": 2,
+        "checkpoint": "warpskip-final-forced-test-data/forced-600000.chk"
+      },
+      "normal_forced_byte_identical": true
+    }
+  ],
+  "independent_inspections_per_checkpoint": 2,
+  "no_candidate_found": true,
+  "candidate_binary_sha256": "cee94034be6dc47cef3b1c9ff3b061f5afaf86298f14f798d547685bc022fa67",
+  "reference_binary_sha256": "709ba738a623f1880587e5e24a1c56141ed7ae650e2e04abc8a438b7aae64536",
+  "speed_unmeasured": true,
+  "production_adopted": false,
+  "production_modified": false
+}

@@ -1,0 +1,36 @@
+{
+  "state": "passed",
+  "target": 18,
+  "exponent": 4627233991,
+  "zero_position": 7346572,
+  "run_length": 18,
+  "candidate_capacity": 16777216,
+  "observed_initial_candidates": 15477779,
+  "capacity_change_is_regression_only": true,
+  "gpu_count": 2,
+  "host_threads": 4,
+  "gpu_backtrack_seconds": 0.0884357,
+  "log": "results/a18-regression.log",
+  "hit_file_byte_identical_to_original": true,
+  "original_hit_file": "a18-earlycarrySync-valid.chk.found",
+  "final_regression": {
+    "command": "BUILD_DIR=build-final-gpu ./scripts/reproduce_a18_gpu.sh build/final-audit/a18-work.chk",
+    "build_directory": "build-final-gpu",
+    "cuda_standard": 20,
+    "log": "results/a18-final-regression.log",
+    "log_sha256": "91db9cd4a28d6a75e0a27f4137bf933fc716c0476fa1e3095811cb270d85261d",
+    "hit_file_byte_identical_to_original": true,
+    "hit_file_sha256": "d03bcd5bc0ef45cfd6633b16e22789c6c461cd42f12213c917b4c34f9bd6de2c"
+  },
+  "cpu_certificate": {
+    "command": "./build/twozeros_direct certificate 4627233991 7346572 18",
+    "result": "true",
+    "evaluated_seconds": 40.9443
+  },
+  "python_reference_certificate": {
+    "command": "python3 src/a006889.py check 4627233991 7346572 18",
+    "result": "True",
+    "wall_seconds": 3650.140,
+    "first_900_second_timeout_produced_no_result": true
+  }
+}

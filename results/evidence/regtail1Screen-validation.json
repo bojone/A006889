@@ -1,0 +1,66 @@
+{
+  "state": "rejected_below_real8_speed_gate",
+  "source_exponent": 106090670456,
+  "end_exponent": 120000000000,
+  "seconds_per_probe": 30,
+  "results": {
+    "reference": {
+      "iterations": 39344,
+      "backtracks": 0,
+      "search_seconds": 30.0213,
+      "iterations_per_second": 1310.5361859746247,
+      "pipeline_slots": 2
+    },
+    "candidate": {
+      "iterations": 38304,
+      "backtracks": 0,
+      "search_seconds": 30.0183,
+      "iterations_per_second": 1276.0216268076474,
+      "pipeline_slots": 2
+    }
+  },
+  "speedup": 0.9736637877409624,
+  "exploratory_speed_gate_exclusive": 1.005,
+  "passed_exploratory_gate": false,
+  "candidate_binary_sha256": "82fd8b1a83a2c547dc2f93a2d693dfee2ea9b66f4b8bc2444ecc507c3d91d62f",
+  "reference_binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "same_start_checkpoint": true,
+  "probe_order": [
+    "reference",
+    "candidate"
+  ],
+  "adoption_grade_long_scan_executed": false,
+  "production_adopted": false,
+  "production_modified": false,
+  "screening_only": true,
+  "long_scan_executed": false,
+  "fused_threads": 256,
+  "compiler_occupancy_target": 7,
+  "reference_blocks_per_sm": 6,
+  "candidate_blocks_per_sm": 7,
+  "block_step_sync": true,
+  "early_carry": true,
+  "prepass": "last_chunk_per_tile",
+  "register_tail": 1,
+  "scalar_tail": 1,
+  "scalar_original_loops": true,
+  "precomputed_candidates": true,
+  "timing_isolated": true,
+  "forced_backtrack_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/regtail1Screen-forced-validation.json",
+  "occupancy_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/regtail1Screen-occupancy-validation.json",
+  "forward_speedup": 0.9736637877409624,
+  "recommendation": "do_not_adopt",
+  "reverse_skipped_after_forward_rejection": true,
+  "production_restored": true,
+  "production_restoration": "regtail1Screen-production-restore.json",
+  "sass_analysis": {
+    "reference_batch_graph_fused_instructions": 3312,
+    "candidate_batch_graph_fused_instructions": 3400,
+    "instruction_delta": 88,
+    "lds_delta": -34,
+    "viadd_delta": 33,
+    "isetp_ne_and_delta": 31,
+    "predicated_p0_delta": 30,
+    "imad_mov_u32_delta": 22
+  }
+}

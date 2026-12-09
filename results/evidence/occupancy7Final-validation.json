@@ -1,0 +1,48 @@
+{
+  "state": "passed_real8_reverse_speed_gate",
+  "source_exponent": 105960151256,
+  "end_exponent": 120000000000,
+  "seconds_per_probe": 30,
+  "results": {
+    "candidate": {
+      "iterations": 39360,
+      "backtracks": 0,
+      "search_seconds": 30.0131,
+      "iterations_per_second": 1311.4273433933847,
+      "pipeline_slots": 2
+    },
+    "reference": {
+      "iterations": 38848,
+      "backtracks": 0,
+      "search_seconds": 30.0178,
+      "iterations_per_second": 1294.1654618259831,
+      "pipeline_slots": 2
+    }
+  },
+  "speedup": 1.0133382338476613,
+  "exploratory_speed_gate_exclusive": 1.005,
+  "passed_exploratory_gate": true,
+  "candidate_binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "reference_binary_sha256": "e9b8f48480ae128a60dd26e8bd1562e303d53da2accc5570e09abab4481551b7",
+  "same_start_checkpoint": true,
+  "probe_order": [
+    "candidate",
+    "reference"
+  ],
+  "adoption_grade_long_scan_executed": true,
+  "production_adopted": false,
+  "production_modified": false,
+  "compiler_occupancy_target": 7,
+  "block_step_sync": true,
+  "early_carry": true,
+  "register_tail": 0,
+  "timing_isolated": true,
+  "audit_paused": true,
+  "audit_pause_record": "occupancy7Final-audit-pause.json",
+  "forward_validation": "occupancy7Speed-validation.json",
+  "long_validation": "occupancy7-long-validation.json",
+  "a18_validation": "occupancy7-a18-validation.json",
+  "reproduction_validation": "occupancy7-repro-validation.json",
+  "recommendation": "defer_adoption_until_history_audit_complete",
+  "prepass": "last_chunk_per_tile"
+}

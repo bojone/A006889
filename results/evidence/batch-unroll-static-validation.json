@@ -1,0 +1,18 @@
+{
+  "state": "rejected_identical_sass",
+  "requested_unroll_factors": [
+    1,
+    2,
+    4
+  ],
+  "main_sass_identical": true,
+  "main_instructions": 3312,
+  "estimated_dynamic_instructions_per_batch": 13248,
+  "candidate_binary_sha256": {
+    "unroll1": "b39f2307270cc7af00a36b5d31c1c3049f9dd5482f08ba2c91eb971adb8e5fbb",
+    "unroll2": "1b4d2284d0e15b70c5e19a1236004e9daf1c740659b41b5d9d5fa0081576cd4a"
+  },
+  "gpu_executed": false,
+  "production_modified": false,
+  "recommendation": "do_not_benchmark_identical_device_kernels"
+}

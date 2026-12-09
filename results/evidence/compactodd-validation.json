@@ -1,0 +1,22 @@
+{
+  "state": "passed",
+  "compact_odd_history": true,
+  "history_capacity_arrays_before": 16,
+  "history_capacity_arrays_after": 10,
+  "unallocated_history_aliases": 6,
+  "main_sass_identical": true,
+  "sass_scope": "batch_graph_fused, chained_graph_fused and graph_fused instruction bodies",
+  "sass_instructions": 12336,
+  "ordinary_long_validation": "compactodd-long-test-data/validation.json",
+  "forced_backtrack_validation": "compactodd-forced-validation.json",
+  "cpu_checkpoint_byte_identical": true,
+  "forced_backtrack_byte_identical": true,
+  "periodic_checkpoint_validated": true,
+  "rebalance_crossings_validated": true,
+  "independent_inspections_per_checkpoint": 2,
+  "no_candidate_found": true,
+  "candidate_binary_sha256": "0a085e8b1ab2d2d670697232c8ccf5b101e13d7f4f1e8d0b3d83b1a12cf46069",
+  "reference_binary_sha256": "4007d8dbf770d197511972e4fd8d9ede67c21d5fca79eb7ae95df3b08c4f138f",
+  "production_adopted": false,
+  "production_modified": false
+}

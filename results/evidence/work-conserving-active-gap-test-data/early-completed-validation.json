@@ -1,0 +1,14 @@
+{
+  "state": "passed",
+  "precompleted_ahead_interval_preserved": true,
+  "recorded_scan_origin_honored": true,
+  "missing_prefix": [
+    1001344,
+    3753184
+  ],
+  "completed_suffix": [
+    3753184,
+    3753856
+  ],
+  "production_changed": false
+}

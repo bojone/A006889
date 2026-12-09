@@ -1,0 +1,34 @@
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+-- Found OpenMP: TRUE (found version "4.5") found components: CXX 
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/moonfs/sujianlin-m4/sci/2power/a006889/build-final-cpu
+[ 16%] Building CXX object CMakeFiles/twozeros.dir/src/twozeros.cpp.o
+[ 33%] Building CXX object CMakeFiles/decimal_digits_test.dir/src/decimal_digits_test.cpp.o
+[ 50%] Building CXX object CMakeFiles/twozeros_direct.dir/src/twozeros_direct.cpp.o
+[ 66%] Linking CXX executable decimal_digits_test
+[ 66%] Built target decimal_digits_test
+[ 83%] Linking CXX executable twozeros_direct
+[100%] Linking CXX executable twozeros
+[100%] Built target twozeros_direct
+[100%] Built target twozeros
+decimal digits tests passed
+compact result metadata verified; no large checkpoint was read
+documentation_verified 11 language pairs
+workflow_custom_configuration_passed 7 99
+workflow_initialization_guard_passed
+certificate evaluated in 41.6382 s
+true
+small_certificate_cases_passed 10
+decimal_digit_cases_passed 78 independent_oracle_cases 14
+python_reference_cases_passed 2
+python_invalid_input_cases_passed 4
+python_search_cases_passed 3 exact_exponents 301
+a18_certificate_passed
+quick_verification_passed

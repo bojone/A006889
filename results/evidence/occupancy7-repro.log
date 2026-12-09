@@ -1,0 +1,9 @@
+tail_threads=256 blocks_per_sm=6
+gpu_backtrack exponent=100055016704 seconds=0.106477
+graph gpus=8 threads=12 pipeline_slots=2
+batch_threads=256 blocks_per_sm=6
+exponent=100058511104 covered_through=100058511116 digits=30120612760 iterations=83200 backtracks=0 graph_updates=2 iter/s=1386.46 elapsed_s=60
+exponent=100062003488 covered_through=100062003500 digits=30121664072 iterations=166352 backtracks=0 graph_updates=2 iter/s=1386.05 elapsed_s=120
+GPU modular verification seconds=0.371177
+stopped at exponent=100064857472 covered_through=100064857484 after 234304 iterations, 0 backtracks, 2 graph updates and 169.114 search seconds, 195.669 total seconds
+host_timing batches=14644 graph_wait_seconds=165.749 between_seconds=0.408279 launch_seconds=2.94475 measured_host_fraction=0.0198271

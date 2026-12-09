@@ -1,0 +1,20 @@
+{
+  "state": "passed",
+  "compact_third_history": true,
+  "history_capacity_arrays_before": 16,
+  "history_capacity_arrays_after": 7,
+  "main_sass_differs_from_compact_odd": true,
+  "sass_instructions": 12336,
+  "ordinary_long_validation": "compactthird-long-test-data/validation.json",
+  "forced_backtrack_validation": "compactthird-forced-validation.json",
+  "cpu_checkpoint_byte_identical": true,
+  "forced_backtrack_byte_identical": true,
+  "periodic_checkpoint_validated": true,
+  "rebalance_crossings_validated": true,
+  "independent_inspections_per_checkpoint": 2,
+  "no_candidate_found": true,
+  "candidate_binary_sha256": "02b2d82c1028f63ee0671e4776a411094d8055eaf933616ebc517161382621d3",
+  "reference_binary_sha256": "0a085e8b1ab2d2d670697232c8ccf5b101e13d7f4f1e8d0b3d83b1a12cf46069",
+  "production_adopted": false,
+  "production_modified": false
+}

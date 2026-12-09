@@ -1,0 +1,32 @@
+{
+  "gpu": {
+    "count": 8,
+    "model": "NVIDIA H20-3e",
+    "memory_per_gpu_mib": 143771,
+    "driver": "580.105.08",
+    "cuda_toolkit": "12.8.93",
+    "architecture_target": "sm_90"
+  },
+  "cpu": {
+    "model": "Intel Xeon Platinum 8575C",
+    "sockets": 2,
+    "physical_cores": 96,
+    "logical_cpus": 192,
+    "max_mhz": 4000,
+    "architecture": "x86_64"
+  },
+  "memory": {
+    "total": "2.0 TiB",
+    "swap": "0 B"
+  },
+  "software": {
+    "distribution": "Ubuntu 22.04.5 LTS",
+    "kernel": "5.10.134-16.3.al8.x86_64",
+    "cxx": "g++ 11.4.0",
+    "cmake": "3.22.1",
+    "python": "3.12.2",
+    "openmp": "4.5",
+    "gmp_library": "libgmp.so.10"
+  },
+  "filesystem_note": "The original computation used a network filesystem. A transient stale-file-handle error was handled with bounded retries in the independent checkpoint watcher."
+}

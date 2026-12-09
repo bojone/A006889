@@ -1,0 +1,113 @@
+{
+  "state": "measured",
+  "reference": {
+    "devices": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "streams": [
+      {
+        "iterations": 185328,
+        "backtracks": 0,
+        "search_seconds": 180.007,
+        "iterations_per_second": 1029.5599615570504
+      },
+      {
+        "iterations": 24624,
+        "backtracks": 0,
+        "search_seconds": 180.012,
+        "iterations_per_second": 136.79088060795948
+      }
+    ],
+    "aggregate_iterations_per_second": 1166.35084216501,
+    "peak_mib_by_gpu": {
+      "0": 22777,
+      "1": 22777,
+      "2": 22777,
+      "3": 22777,
+      "4": 22777,
+      "5": 22777,
+      "6": 22777,
+      "7": 121477
+    },
+    "independent_inspections_per_checkpoint": 2,
+    "binary": "/mnt/moonfs/sujianlin-m4/sci/2power/compactthird-candidate/twozeros_short_exact_third_compact_historyfix_zerolengths_decimalfix",
+    "binary_sha256": "02b2d82c1028f63ee0671e4776a411094d8055eaf933616ebc517161382621d3"
+  },
+  "candidate": {
+    "devices": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "streams": [
+      {
+        "iterations": 206384,
+        "backtracks": 0,
+        "search_seconds": 180.012,
+        "iterations_per_second": 1146.5013443548207
+      },
+      {
+        "iterations": 27552,
+        "backtracks": 0,
+        "search_seconds": 180.011,
+        "iterations_per_second": 153.05731316419553
+      }
+    ],
+    "aggregate_iterations_per_second": 1299.5586575190164,
+    "peak_mib_by_gpu": {
+      "0": 22777,
+      "1": 22777,
+      "2": 22777,
+      "3": 22777,
+      "4": 22777,
+      "5": 22777,
+      "6": 22777,
+      "7": 121477
+    },
+    "independent_inspections_per_checkpoint": 2,
+    "binary": "/mnt/moonfs/sujianlin-m4/sci/2power/precandidate-candidate/twozeros_short_exact_third_precandidate_historyfix_zerolengths_decimalfix",
+    "binary_sha256": "5b537dbff6c278f68b20095795c636c914503f6fe099fe01cf124b05238e8684",
+    "precomputed_candidates": true,
+    "batch_blocks_per_sm": 6
+  },
+  "per_stream_speedups": [
+    1.1135838485996625,
+    1.118914597844102
+  ],
+  "aggregate_speedup": 1.1142090446016593,
+  "independent_inspections_per_checkpoint": 2,
+  "production_checkpoint_preserved_during_probe": true,
+  "graceful_stop_pair": {
+    "convert80.chk": [
+      92947658432,
+      3108892580
+    ],
+    "convert100.chk": [
+      105114746360,
+      3515854627
+    ]
+  },
+  "production_adopted": false,
+  "screening_only": true,
+  "recommendation": "repeat_partition7_precandidate_before_considering_adoption"
+}

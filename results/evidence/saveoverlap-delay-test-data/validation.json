@@ -1,0 +1,8 @@
+{
+  "state": "passed",
+  "rebalance_completed_before_delayed_save": true,
+  "injected_save_delay_ms": 2000,
+  "cpu_checkpoint_byte_identical": true,
+  "independent_inspections_per_checkpoint": 2,
+  "log": "saveoverlap-delay-test-data/candidate.log"
+}

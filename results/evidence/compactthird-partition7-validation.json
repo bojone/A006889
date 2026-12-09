@@ -1,0 +1,112 @@
+{
+  "state": "measured",
+  "reference": {
+    "devices": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "streams": [
+      {
+        "iterations": 168784,
+        "backtracks": 0,
+        "search_seconds": 180.002,
+        "iterations_per_second": 937.6784702392196
+      },
+      {
+        "iterations": 47840,
+        "backtracks": 0,
+        "search_seconds": 180.001,
+        "iterations_per_second": 265.77630124277084
+      }
+    ],
+    "aggregate_iterations_per_second": 1203.4547714819905,
+    "peak_mib_by_gpu": {
+      "0": 34903,
+      "1": 34903,
+      "2": 34903,
+      "3": 34903,
+      "4": 34903,
+      "5": 34903,
+      "6": 91935,
+      "7": 91935
+    },
+    "independent_inspections_per_checkpoint": 2,
+    "binary": "/mnt/moonfs/sujianlin-m4/sci/2power/compactodd-candidate/twozeros_short_exact_odd_compactodd_historyfix_zerolengths_decimalfix",
+    "binary_sha256": "0a085e8b1ab2d2d670697232c8ccf5b101e13d7f4f1e8d0b3d83b1a12cf46069"
+  },
+  "candidate": {
+    "devices": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      [
+        7
+      ]
+    ],
+    "streams": [
+      {
+        "iterations": 196704,
+        "backtracks": 0,
+        "search_seconds": 180.009,
+        "iterations_per_second": 1092.7453627318635
+      },
+      {
+        "iterations": 24752,
+        "backtracks": 0,
+        "search_seconds": 180.088,
+        "iterations_per_second": 137.44391630758295
+      }
+    ],
+    "aggregate_iterations_per_second": 1230.1892790394463,
+    "peak_mib_by_gpu": {
+      "0": 22777,
+      "1": 22777,
+      "2": 22777,
+      "3": 22777,
+      "4": 22777,
+      "5": 22777,
+      "6": 22777,
+      "7": 121477
+    },
+    "independent_inspections_per_checkpoint": 2,
+    "binary": "/mnt/moonfs/sujianlin-m4/sci/2power/compactthird-candidate/twozeros_short_exact_third_compact_historyfix_zerolengths_decimalfix",
+    "binary_sha256": "02b2d82c1028f63ee0671e4776a411094d8055eaf933616ebc517161382621d3",
+    "compact_third_history": true
+  },
+  "per_stream_speedups": [
+    1.1653732035172817,
+    0.5171413540819657
+  ],
+  "aggregate_speedup": 1.0222148004154188,
+  "independent_inspections_per_checkpoint": 2,
+  "production_checkpoint_preserved_during_probe": true,
+  "graceful_stop_pair": {
+    "convert80.chk": [
+      87437458688,
+      2924588646
+    ],
+    "convert100.chk": [
+      104478852248,
+      3494585383
+    ]
+  },
+  "production_adopted": false,
+  "screening_only": true,
+  "recommendation": "retain_partition6_compactodd"
+}

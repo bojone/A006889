@@ -1,0 +1,7 @@
+{
+  "state": "passed",
+  "duplicate_free_devices_deduplicated": true,
+  "insufficient_full_device_request_rejected": true,
+  "small_request_uses_actual_free_devices": true,
+  "production_changed": false
+}

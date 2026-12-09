@@ -1,0 +1,63 @@
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/moonfs/sujianlin-m4/sci/2power/a006889/build
+[ 10%] Building CXX object CMakeFiles/decimal_digits_test.dir/src/decimal_digits_test.cpp.o
+Consolidate compiler generated dependencies of target twozeros
+Consolidate compiler generated dependencies of target twozeros_direct
+Consolidate compiler generated dependencies of target twozeros_gpu
+[ 50%] Built target twozeros_direct
+[ 50%] Built target twozeros
+Consolidate compiler generated dependencies of target twozeros_a18
+[ 70%] Built target twozeros_gpu
+[ 90%] Built target twozeros_a18
+[100%] Linking CXX executable decimal_digits_test
+[100%] Built target decimal_digits_test
+constructing 2^0 with GMP
+converting up to 1 decimal digits
+converted 1 decimal digits
+saved 1 base-10^9 digits to /mnt/moonfs/sujianlin-m4/sci/2power/a006889/build/small-gpu/input.chk in 0.0103729 s
+graph gpus=1 threads=2 pipeline_slots=2
+batch_threads=256 blocks_per_sm=6
+tail_threads=256 blocks_per_sm=6
+gpu_backtrack exponent=672 seconds=0.00593286
+gpu_backtrack exponent=672 seconds=0.00397518
+gpu_backtrack exponent=672 seconds=0.00373788
+gpu_backtrack exponent=672 seconds=0.00356904
+gpu_backtrack exponent=672 seconds=0.00354371
+gpu_backtrack exponent=672 seconds=0.00342809
+gpu_backtrack exponent=672 seconds=0.00340268
+gpu_backtrack exponent=672 seconds=0.00323538
+gpu_backtrack exponent=672 seconds=0.0031377
+gpu_backtrack exponent=672 seconds=0.00307723
+gpu_backtrack exponent=672 seconds=0.00297552
+gpu_backtrack exponent=672 seconds=0.00283811
+gpu_backtrack exponent=672 seconds=0.00273942
+gpu_backtrack exponent=672 seconds=0.00268511
+gpu_backtrack exponent=672 seconds=0.00258719
+gpu_backtrack exponent=672 seconds=0.00240794
+GPU modular verification seconds=0.00012236
+gpu_backtrack exponent=1344 seconds=0.00396508
+gpu_backtrack exponent=1344 seconds=0.00402524
+checkpoint saved at exponent=672 covered_through=684 save_seconds=0.012220
+gpu_backtrack exponent=1344 seconds=0.00373318
+gpu_backtrack exponent=1344 seconds=0.00359103
+gpu_backtrack exponent=1344 seconds=0.00352405
+gpu_backtrack exponent=1344 seconds=0.00347142
+gpu_backtrack exponent=1344 seconds=0.00333799
+gpu_backtrack exponent=1344 seconds=0.00315077
+gpu_backtrack exponent=1344 seconds=0.00311799
+gpu_backtrack exponent=1344 seconds=0.00304691
+gpu_backtrack exponent=1344 seconds=0.00298479
+gpu_backtrack exponent=1344 seconds=0.0028303
+gpu_backtrack exponent=1344 seconds=0.00276546
+gpu_backtrack exponent=1344 seconds=0.00271202
+gpu_backtrack exponent=1344 seconds=0.00261913
+gpu_backtrack exponent=1344 seconds=0.00237259
+GPU modular verification seconds=5.4887e-05
+checkpoint saved at exponent=1344 covered_through=1356 save_seconds=0.010045
+GPU modular verification seconds=6.1872e-05
+stopped at exponent=1344 covered_through=1356 after 32 iterations, 32 backtracks, 2 graph updates and 0.120208 search seconds, 0.130435 total seconds
+host_timing batches=2 graph_wait_seconds=0.000326393 between_seconds=0.0562131 launch_seconds=7.2347e-05 measured_host_fraction=0.468236
+exponent=1344 limbs=45 digits=405
+no run of 21 zeros found
+small_gpu_verification_passed exponent=1344 backtracks=32 exact_exponents=1345

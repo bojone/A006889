@@ -1,0 +1,96 @@
+{
+  "work": "/mnt/moonfs/sujianlin-m4/sci/2power",
+  "binary": "/mnt/moonfs/sujianlin-m4/sci/2power/twozeros_fused16_boundaryfix",
+  "threads": 12,
+  "checkpoint_interval": 1200000,
+  "poll_interval": 1,
+  "sequential": true,
+  "streams": [
+    {
+      "checkpoint": "audit28.chk",
+      "end": 50088376672,
+      "devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "future": [
+    {
+      "checkpoint": "rescan3.chk",
+      "exponent": 50088376672,
+      "end": 60186857504
+    },
+    {
+      "checkpoint": "convert60.chk",
+      "exponent": 60186857504,
+      "end": 73199996111
+    },
+    {
+      "checkpoint": "interval3.chk",
+      "exponent": 73199996111,
+      "end": 80082599456
+    },
+    {
+      "checkpoint": "convert80.chk",
+      "exponent": 80082599456,
+      "end": 100064857208
+    },
+    {
+      "checkpoint": "convert100.chk",
+      "exponent": 100064857208,
+      "end": 120000000000
+    },
+    {
+      "checkpoint": "convert120.chk",
+      "exponent": 120000000000,
+      "end": 140000000000
+    },
+    {
+      "checkpoint": "convert140.chk",
+      "exponent": 140000000000,
+      "end": 160000000000
+    },
+    {
+      "checkpoint": "convert160.chk",
+      "exponent": 160000000000,
+      "end": 180000000000
+    },
+    {
+      "checkpoint": "convert180.chk",
+      "exponent": 180000000000,
+      "end": 200000000000
+    },
+    {
+      "checkpoint": "convert200.chk",
+      "exponent": 200000000000,
+      "end": 220000000000
+    },
+    {
+      "checkpoint": "convert220.chk",
+      "exponent": 220000000000,
+      "end": 240000000000
+    },
+    {
+      "checkpoint": "convert240.chk",
+      "exponent": 240000000000,
+      "end": 260000000000
+    },
+    {
+      "checkpoint": "convert260.chk",
+      "exponent": 260000000000,
+      "end": 280000000000
+    },
+    {
+      "checkpoint": "multi280-8w6-full.chk",
+      "exponent": 280000000000,
+      "end": 300000000000
+    }
+  ]
+}

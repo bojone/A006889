@@ -1,0 +1,59 @@
+{
+  "state": "rejected_below_real8_speed_gate",
+  "source_exponent": 106519999832,
+  "end_exponent": 120000000000,
+  "seconds_per_probe": 30,
+  "results": {
+    "reference": {
+      "iterations": 39216,
+      "backtracks": 0,
+      "search_seconds": 30.0239,
+      "iterations_per_second": 1306.1594263236955,
+      "pipeline_slots": 2
+    },
+    "candidate": {
+      "iterations": 34736,
+      "backtracks": 0,
+      "search_seconds": 30.0206,
+      "iterations_per_second": 1157.0721437945942,
+      "pipeline_slots": 2
+    }
+  },
+  "speedup": 0.8858582807546541,
+  "exploratory_speed_gate_exclusive": 1.005,
+  "passed_exploratory_gate": false,
+  "candidate_binary_sha256": "e242d3236336d4d6fb6e1b92a8417fc11a102d951c1d257cdfb34b2da5b2224b",
+  "reference_binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "same_start_checkpoint": true,
+  "probe_order": [
+    "reference",
+    "candidate"
+  ],
+  "adoption_grade_long_scan_executed": false,
+  "production_adopted": false,
+  "production_modified": false,
+  "screening_only": true,
+  "long_scan_executed": false,
+  "fused_threads": 256,
+  "compiler_occupancy_target": 7,
+  "reference_blocks_per_sm": 6,
+  "candidate_blocks_per_sm": 6,
+  "block_step_sync": true,
+  "early_carry": true,
+  "prepass": "disabled_status_fallback",
+  "register_tail": 0,
+  "scalar_tail": 0,
+  "disable_early_prepare": true,
+  "precomputed_candidates": true,
+  "code_validation": "noprepass-static-validation.json",
+  "timing_isolated": true,
+  "forced_backtrack_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/noprepassScreen-forced-validation.json",
+  "occupancy_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/noprepassScreen-occupancy-validation.json",
+  "forward_speedup": 0.8858582807546541,
+  "recommendation": "do_not_adopt",
+  "reverse_skipped_after_forward_rejection": true,
+  "production_restored": true,
+  "production_restoration": "noprepassScreen-production-restore.json",
+  "main_sass_identical": true,
+  "prepass_required_for_throughput": true
+}

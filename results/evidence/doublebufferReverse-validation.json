@@ -1,0 +1,62 @@
+{
+  "state": "rejected_below_real8_speed_gate",
+  "source_exponent": 108168923864,
+  "end_exponent": 120000000000,
+  "seconds_per_probe": 30,
+  "results": {
+    "candidate": {
+      "iterations": 38736,
+      "backtracks": 0,
+      "search_seconds": 30.024,
+      "iterations_per_second": 1290.167865707434,
+      "pipeline_slots": 2
+    },
+    "reference": {
+      "iterations": 38576,
+      "backtracks": 0,
+      "search_seconds": 30.0236,
+      "iterations_per_second": 1284.8559133481663,
+      "pipeline_slots": 2
+    }
+  },
+  "speedup": 1.004134278640961,
+  "exploratory_speed_gate_exclusive": 1.005,
+  "passed_exploratory_gate": false,
+  "candidate_binary_sha256": "13991c51f690dee8e887a76e003f653a4f71b35cec672503543491250c91c927",
+  "reference_binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "same_start_checkpoint": true,
+  "probe_order": [
+    "candidate",
+    "reference"
+  ],
+  "adoption_grade_long_scan_executed": false,
+  "production_adopted": false,
+  "production_modified": false,
+  "screening_only": true,
+  "long_scan_executed": false,
+  "fused_threads": 256,
+  "compiler_occupancy_target": 7,
+  "reference_blocks_per_sm": 6,
+  "candidate_blocks_per_sm": 6,
+  "early_carry": true,
+  "prepass": "last_chunk_per_tile",
+  "register_tail": 0,
+  "scalar_tail": 0,
+  "precomputed_candidates": true,
+  "code_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/doublebuffer-static-validation.json",
+  "timing_isolated": true,
+  "forced_backtrack_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/doublebufferScreen-forced-validation.json",
+  "occupancy_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/doublebufferScreen-occupancy-validation.json",
+  "warp_carry_buffers": 2,
+  "first_step_barrier_retained": true,
+  "last_step_barrier_removed": true,
+  "dynamic_shared_bytes": 32920,
+  "skew_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/doublebufferScreen-skew-validation.json",
+  "real_hit_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/doublebuffer-a18-validation.json",
+  "purpose": "exclude_measurement_order_bias",
+  "forward_speedup": 1.0038680911613875,
+  "order_effect_excluded": true,
+  "bidirectional_mean_speedup": 1.0040011849011743,
+  "production_restored": true,
+  "production_restoration": "doublebufferReverse-production-restore.json"
+}

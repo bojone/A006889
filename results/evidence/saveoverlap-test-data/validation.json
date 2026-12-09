@@ -1,0 +1,14 @@
+{
+  "state": "static_passed_long_scan_pending",
+  "candidate": "saveoverlap-candidate/twozeros_short_exact_third_saveoverlap_historyfix_zerolengths_decimalfix",
+  "candidate_binary_sha256": "993772658160413e1d57c2dc84b5a75868f602292ea1b04b4a935b1d0d28d547",
+  "reference_binary_sha256": "cee94034be6dc47cef3b1c9ff3b061f5afaf86298f14f798d547685bc022fa67",
+  "normal_cpu_byte_identical": true,
+  "forced_backtrack_cpu_byte_identical": true,
+  "device_sass_identical_to_warpskip": true,
+  "save_rebalance_overlap": true,
+  "delayed_save_order_validation": "saveoverlap-delay-test-data/validation.json",
+  "pipeline_slots": 2,
+  "independent_inspections_per_checkpoint": 2,
+  "production_adopted": false
+}

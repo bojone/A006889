@@ -1,0 +1,9 @@
+{
+  "state": "passed",
+  "main_sass_identical": true,
+  "sass_scope": "batch_graph_fused, chained_graph_fused and graph_fused instruction bodies",
+  "sass_instructions": 12336,
+  "candidate_binary_sha256": "4007d8dbf770d197511972e4fd8d9ede67c21d5fca79eb7ae95df3b08c4f138f",
+  "reference_binary_sha256": "c586726d276e57ac71d9dcacb0c328cf8d7a0f21f1938fed80015c1ea3b85a6f",
+  "production_modified": false
+}

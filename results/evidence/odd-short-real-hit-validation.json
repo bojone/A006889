@@ -1,0 +1,40 @@
+{
+  "state": "passed",
+  "target": 18,
+  "stride": 42,
+  "backward": 12,
+  "forward": 29,
+  "filtered": 9,
+  "threshold": 100000000,
+  "exponent": 4627233991,
+  "zero_position": 7346572,
+  "run_length": 18,
+  "batch_step_zero_based": 1,
+  "extra_backward": 588,
+  "first": 4627233962,
+  "full_last": 4627234591,
+  "short_last": 4627234004,
+  "hit_files": [
+    "a18-full-back84.chk.found",
+    "a18-odd.chk.found",
+    "a18-short-odd.chk.found"
+  ],
+  "hit_files_byte_identical": true,
+  "reference_log": "a18-odd.log",
+  "candidate_log": "a18-short-odd.log",
+  "reference_a18_binary_sha256": "2a1a9fdd7e9cfe6e544d7babe6ac1bef04b44d695978560c5f59ae6ed9cd8912",
+  "candidate_a18_binary_sha256": "e47335b711c28385cefd76af95e56c48a1013259e5b941e934fda662c9c44615",
+  "default_normal_byte_identical": true,
+  "default_forced_backtrack_byte_identical": true,
+  "default_normal_pair": [
+    "full-history-reference.chk",
+    "odd-history-candidate.chk"
+  ],
+  "default_forced_pair": [
+    "full-history-forced-reference.chk",
+    "odd-history-forced-candidate.chk"
+  ],
+  "reference_binary_sha256": "10e46c7d909d23c154f2aa2d18c2bc2c98924c347809b377712d4d4137e949a5",
+  "candidate_binary_sha256": "eb6ba3d91b56485ad518ccf80ae7135e74102f666e68d83db5b9da77c65e1d8a",
+  "current_history_used": false
+}

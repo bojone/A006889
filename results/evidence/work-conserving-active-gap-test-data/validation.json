@@ -1,0 +1,29 @@
+{
+  "state": "passed",
+  "free_device_continuation_started_early": true,
+  "completed_interval_not_adopted_early": true,
+  "completed_interval_not_restarted": true,
+  "partially_scanned_interval_resumed": true,
+  "max_active_streams": 2,
+  "canonical_adoptions_in_order": [
+    1001344,
+    3753184,
+    3753856,
+    6506368,
+    6507040
+  ],
+  "all_final_checkpoints_byte_identical": true,
+  "canonical_checkpoint_byte_identical": true,
+  "independent_inspections_per_completed_checkpoint": 2,
+  "out_of_order_advance_rejected": true,
+  "future_gap_rejected": true,
+  "production_changed": false,
+  "test_binary": "/mnt/moonfs/sujianlin-m4/sci/2power/twozeros_fused16_boundaryfix",
+  "ends": [
+    1001344,
+    3753184,
+    3753856,
+    6506368,
+    6507040
+  ]
+}

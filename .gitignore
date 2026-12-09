@@ -1,0 +1,13 @@
+build/
+build-*/
+*.chk
+*.chk.*
+*.tmp
+*.partial
+*.o
+*.so
+*.nsys-rep
+*.sqlite
+__pycache__/
+.pytest_cache/
+.DS_Store

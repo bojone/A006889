@@ -1,0 +1,83 @@
+backtrack_prepare exponent=4627233907 backward=0 first=4627233878 last=4627233919 seconds=0.00271174
+backtrack_initial exponent=4627233907 seconds=0.00829794
+tail_threads=256 blocks_per_sm=6
+backtrack_step exponent=4627233879 flagged=0 confirmation=0 seconds=0.00546615
+backtrack_step exponent=4627233880 flagged=0 confirmation=0 seconds=0.00185839
+backtrack_step exponent=4627233881 flagged=0 confirmation=0 seconds=0.00184654
+backtrack_step exponent=4627233882 flagged=0 confirmation=0 seconds=0.0018552
+backtrack_step exponent=4627233883 flagged=0 confirmation=0 seconds=0.00184831
+backtrack_step exponent=4627233884 flagged=0 confirmation=0 seconds=0.00185687
+backtrack_step exponent=4627233885 flagged=0 confirmation=0 seconds=0.00185218
+backtrack_step exponent=4627233886 flagged=0 confirmation=0 seconds=0.0018568
+backtrack_step exponent=4627233887 flagged=0 confirmation=0 seconds=0.00184954
+backtrack_step exponent=4627233888 flagged=0 confirmation=0 seconds=0.00184638
+backtrack_step exponent=4627233889 flagged=0 confirmation=0 seconds=0.00183901
+backtrack_step exponent=4627233890 flagged=0 confirmation=0 seconds=0.00185174
+backtrack_step exponent=4627233891 flagged=0 confirmation=0 seconds=0.00184781
+backtrack_step exponent=4627233892 flagged=0 confirmation=0 seconds=0.001849
+backtrack_step exponent=4627233893 flagged=0 confirmation=0 seconds=0.00185025
+backtrack_step exponent=4627233894 flagged=0 confirmation=0 seconds=0.00185135
+backtrack_step exponent=4627233895 flagged=0 confirmation=0 seconds=0.001857
+backtrack_step exponent=4627233896 flagged=0 confirmation=0 seconds=0.00184757
+backtrack_step exponent=4627233897 flagged=0 confirmation=0 seconds=0.00183694
+backtrack_step exponent=4627233898 flagged=0 confirmation=0 seconds=0.00185153
+backtrack_step exponent=4627233899 flagged=0 confirmation=0 seconds=0.00184475
+backtrack_step exponent=4627233900 flagged=0 confirmation=0 seconds=0.00185199
+backtrack_step exponent=4627233901 flagged=0 confirmation=0 seconds=0.00185251
+backtrack_step exponent=4627233902 flagged=0 confirmation=0 seconds=0.00183929
+backtrack_step exponent=4627233903 flagged=0 confirmation=0 seconds=0.00183953
+backtrack_step exponent=4627233904 flagged=0 confirmation=0 seconds=0.00184447
+backtrack_step exponent=4627233905 flagged=0 confirmation=0 seconds=0.0018422
+backtrack_step exponent=4627233906 flagged=0 confirmation=0 seconds=0.00184703
+backtrack_step exponent=4627233907 flagged=0 confirmation=0 seconds=0.00185173
+backtrack_step exponent=4627233908 flagged=0 confirmation=0 seconds=0.00185439
+backtrack_step exponent=4627233909 flagged=0 confirmation=0 seconds=0.00185149
+backtrack_step exponent=4627233910 flagged=0 confirmation=0 seconds=0.00184736
+backtrack_step exponent=4627233911 flagged=0 confirmation=0 seconds=0.0018602
+backtrack_step exponent=4627233912 flagged=0 confirmation=0 seconds=0.0018528
+backtrack_step exponent=4627233913 flagged=0 confirmation=0 seconds=0.00185327
+backtrack_step exponent=4627233914 flagged=0 confirmation=0 seconds=0.00185052
+backtrack_step exponent=4627233915 flagged=0 confirmation=0 seconds=0.00185397
+backtrack_step exponent=4627233916 flagged=0 confirmation=0 seconds=0.00184814
+backtrack_step exponent=4627233917 flagged=0 confirmation=0 seconds=0.00185847
+backtrack_step exponent=4627233918 flagged=0 confirmation=0 seconds=0.00184683
+backtrack_step exponent=4627233919 flagged=0 confirmation=0 seconds=0.00185328
+backtrack_steps exponent=4627233907 seconds=0.0878356
+gpu_backtrack exponent=4627233907 seconds=0.0878405
+graph gpus=2 threads=4
+batch_threads=256 blocks_per_sm=6
+backtrack_prepare exponent=4627234579 backward=588 first=4627233962 last=4627234591 seconds=0.0380319
+backtrack_initial exponent=4627234579 seconds=0.0435847
+backtrack_step exponent=4627233963 flagged=0 confirmation=0 seconds=0.00200623
+backtrack_step exponent=4627233964 flagged=0 confirmation=0 seconds=0.00185199
+backtrack_step exponent=4627233965 flagged=0 confirmation=0 seconds=0.00185552
+backtrack_step exponent=4627233966 flagged=0 confirmation=0 seconds=0.0023658
+backtrack_step exponent=4627233967 flagged=0 confirmation=0 seconds=0.00185867
+backtrack_step exponent=4627233968 flagged=0 confirmation=0 seconds=0.00186317
+backtrack_step exponent=4627233969 flagged=0 confirmation=0 seconds=0.00185045
+backtrack_step exponent=4627233970 flagged=0 confirmation=0 seconds=0.00185414
+backtrack_step exponent=4627233971 flagged=0 confirmation=0 seconds=0.00184303
+backtrack_step exponent=4627233972 flagged=0 confirmation=0 seconds=0.00185358
+backtrack_step exponent=4627233973 flagged=0 confirmation=0 seconds=0.00185004
+backtrack_step exponent=4627233974 flagged=0 confirmation=0 seconds=0.00185944
+backtrack_step exponent=4627233975 flagged=0 confirmation=0 seconds=0.00185843
+backtrack_step exponent=4627233976 flagged=0 confirmation=0 seconds=0.00185649
+backtrack_step exponent=4627233977 flagged=0 confirmation=0 seconds=0.00185297
+backtrack_step exponent=4627233978 flagged=0 confirmation=0 seconds=0.00185479
+backtrack_step exponent=4627233979 flagged=0 confirmation=0 seconds=0.00184434
+backtrack_step exponent=4627233980 flagged=0 confirmation=0 seconds=0.00185065
+backtrack_step exponent=4627233981 flagged=0 confirmation=0 seconds=0.00185654
+backtrack_step exponent=4627233982 flagged=0 confirmation=0 seconds=0.00185648
+backtrack_confirmation exponent=4627233983 seconds=4.4105
+backtrack_step exponent=4627233983 flagged=1 confirmation=1 seconds=4.41237
+backtrack_confirmation exponent=4627233984 seconds=4.09996
+backtrack_step exponent=4627233984 flagged=1 confirmation=1 seconds=4.1025
+backtrack_confirmation exponent=4627233985 seconds=4.151
+backtrack_step exponent=4627233985 flagged=1 confirmation=1 seconds=4.15313
+backtrack_step exponent=4627233986 flagged=0 confirmation=0 seconds=0.00211664
+backtrack_step exponent=4627233987 flagged=0 confirmation=0 seconds=0.00185428
+backtrack_step exponent=4627233988 flagged=0 confirmation=0 seconds=0.00188984
+backtrack_step exponent=4627233989 flagged=0 confirmation=0 seconds=0.00241635
+backtrack_step exponent=4627233990 flagged=0 confirmation=0 seconds=0.00188025
+FOUND exponent=4627233991 zero_position=7346572 run_length=18 context_high_to_low=953926361813000000000000000000538532502922
+certificate: ./twozeros certificate 4627233991 7346572 18

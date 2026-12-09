@@ -1,0 +1,14 @@
+{
+  "state": "passed",
+  "source_exponent": 1000672,
+  "end_exponent": 1003360,
+  "normal_byte_identical": true,
+  "forced_backtrack_byte_identical": true,
+  "unchanged_42_step_regression_byte_identical": true,
+  "independent_inspections_per_checkpoint": 2,
+  "candidate_binary_sha256": "02f4780f81b9713d8aed57c938c76bdcb24b273b09b943bc85a360c32eb84811",
+  "candidate_stride": 42,
+  "filtered_run": 12,
+  "candidate_coverage_cases": 45,
+  "multiplication_path_unchanged": true
+}

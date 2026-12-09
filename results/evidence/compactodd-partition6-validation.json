@@ -1,0 +1,112 @@
+{
+  "state": "measured",
+  "reference": {
+    "devices": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        5,
+        6,
+        7
+      ]
+    ],
+    "streams": [
+      {
+        "iterations": 142288,
+        "backtracks": 0,
+        "search_seconds": 180.019,
+        "iterations_per_second": 790.4054572017398
+      },
+      {
+        "iterations": 71744,
+        "backtracks": 0,
+        "search_seconds": 180.04,
+        "iterations_per_second": 398.48922461675187
+      }
+    ],
+    "aggregate_iterations_per_second": 1188.8946818184916,
+    "peak_mib_by_gpu": {
+      "0": 61653,
+      "1": 61653,
+      "2": 61653,
+      "3": 61653,
+      "4": 61653,
+      "5": 103263,
+      "6": 103263,
+      "7": 103263
+    },
+    "independent_inspections_per_checkpoint": 2,
+    "binary": "/mnt/moonfs/sujianlin-m4/sci/2power/twozeros_short_exact_odd_asyncsave_historyfix_zerolengths_decimalfix",
+    "binary_sha256": "4007d8dbf770d197511972e4fd8d9ede67c21d5fca79eb7ae95df3b08c4f138f"
+  },
+  "candidate": {
+    "devices": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    "streams": [
+      {
+        "iterations": 169936,
+        "backtracks": 0,
+        "search_seconds": 180.013,
+        "iterations_per_second": 944.0207096154166
+      },
+      {
+        "iterations": 47792,
+        "backtracks": 0,
+        "search_seconds": 180.0,
+        "iterations_per_second": 265.5111111111111
+      }
+    ],
+    "aggregate_iterations_per_second": 1209.5318207265277,
+    "peak_mib_by_gpu": {
+      "0": 34903,
+      "1": 34903,
+      "2": 34903,
+      "3": 34903,
+      "4": 34903,
+      "5": 34903,
+      "6": 91935,
+      "7": 91935
+    },
+    "independent_inspections_per_checkpoint": 2,
+    "binary": "/mnt/moonfs/sujianlin-m4/sci/2power/compactodd-candidate/twozeros_short_exact_odd_compactodd_historyfix_zerolengths_decimalfix",
+    "binary_sha256": "0a085e8b1ab2d2d670697232c8ccf5b101e13d7f4f1e8d0b3d83b1a12cf46069",
+    "compact_odd_history": true
+  },
+  "per_stream_speedups": [
+    1.194349939026887,
+    0.6662943304589156
+  ],
+  "aggregate_speedup": 1.0173582565584953,
+  "independent_inspections_per_checkpoint": 2,
+  "production_checkpoint_preserved_during_probe": true,
+  "graceful_stop_pair": {
+    "convert80.chk": [
+      86864044448,
+      2905409214
+    ],
+    "convert100.chk": [
+      104280597464,
+      3487954201
+    ]
+  },
+  "production_adopted": false,
+  "screening_only": true,
+  "recommendation": "retain_partition5"
+}

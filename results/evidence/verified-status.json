@@ -1,0 +1,342 @@
+{
+  "checkpoint": "convert100.chk",
+  "exponent": 113057723864,
+  "inspected_exponent": 113057723864,
+  "covered_through": 113057723864,
+  "inspection_scope": "checkpoint_only",
+  "limbs": 3781529570,
+  "verified": true,
+  "independent_inspections_per_checkpoint": 2,
+  "timestamp": "2026-12-06T08:46:59Z",
+  "boundary_audit": {
+    "state": "running",
+    "pending": true,
+    "checkpoint": "audit28.chk",
+    "from_exponent": 28214843698,
+    "binary": "/mnt/moonfs/sujianlin-m4/sci/2power/occupancy7-sync-candidate/twozeros_occupancy7_sync",
+    "reason": "batch steps shared a cross-device boundary buffer",
+    "started_at": "2026-11-16T06:59:30Z",
+    "coverage_gap_fix": {
+      "initial_end_extended_to": 50088376672,
+      "rescan3_end_extended_to": 60186857504,
+      "included_exponent_counts": [
+        36696672,
+        61099920
+      ],
+      "plan_backup": "interval-audit-plan-pre-gapfix.json",
+      "validated_contiguous": true,
+      "timestamp": "2026-11-17T05:20:58Z"
+    },
+    "rebalance_interval": 300000,
+    "capacity_policy": "two_new_limbs_per_iteration_with_margin",
+    "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+    "validation": [
+      "compact-rebalance-validation.json",
+      "compact-crossing-validation.json"
+    ],
+    "shared_intervals": true,
+    "max_active_streams": 2,
+    "pair_completion_required": true,
+    "shared_validation": [
+      "compact-soak-results.json",
+      "shared-pair-test-data/validation.json",
+      "shared-pair-test-data/runtime-candidate-validation.json"
+    ],
+    "graph_filter42": true,
+    "graph_filter42_speedup": 1.0260203239218866,
+    "graph_filter42_validation": [
+      "graphfilter42-candidate-validation.json",
+      "graphfilter42-prefilter-test-data/validation.json"
+    ],
+    "odd_history": true,
+    "odd_history_speedup": 1.0360526818968456,
+    "odd_history_validation": [
+      "odd-short-candidate-validation.json",
+      "odd-short-reverse-validation.json",
+      "odd-short-real-hit-validation.json"
+    ],
+    "third_stream_not_adopted": {
+      "checkpoint": [
+        60205877792,
+        2013752793
+      ],
+      "reason": "sustained adjacent-sample throughput was lower with three streams",
+      "validation": "third60-sustained-validation.json"
+    },
+    "current_history": false,
+    "full_history": false,
+    "current_history_invalidated": true,
+    "current_history_invalidation": "current-history-invalidation.json",
+    "real_hit_validation": "current-history-invalidation.json",
+    "odd_history_real_hit_validation": "odd-short-real-hit-validation.json",
+    "gap_filling_scheduler": true,
+    "gap_filling_validation": [
+      "work-conserving-gap-test-data/validation.json",
+      "work-conserving-gap-test-data/early-completed-validation.json"
+    ],
+    "gap_filling_source_sha256": {
+      "shared_pair.py": "4501bfdf414f0c39d08dcd84cba3ae87af7b7f8acac933db55496769645783ec",
+      "shared_work_conserving.py": "34707cb8adb1911415aa3d2149c0f8f0eca90e8350e70debb212c10f6d9746fb"
+    },
+    "active_gap_filling_scheduler": true,
+    "active_gap_filling_validation": [
+      "work-conserving-nested-gap-test-data/validation.json",
+      "work-conserving-active-gap-test-data/early-completed-validation.json",
+      "work-conserving-active-gap-test-data/device-pool-validation.json"
+    ],
+    "active_gap_filling_source_sha256": {
+      "shared_pair.py": "4501bfdf414f0c39d08dcd84cba3ae87af7b7f8acac933db55496769645783ec",
+      "shared_work_conserving.py": "d429a0f942c68295a49ded8e5be38f8f45063b081217d30a3de711e491db814d"
+    },
+    "decimal_fix": {
+      "state": "validated",
+      "false_positive_exponent": 48085008250,
+      "true_log10_fraction": "0.999999999697495266173128669215881287672011271307370279323551579903264",
+      "old_expected_digits": 14475029826,
+      "correct_digits": 14475029825,
+      "unit_test": "decimal_digits_test",
+      "crossing_log": "decimal-fix-crossing.log",
+      "crossing_checkpoint": [
+        48085009426,
+        1608336687
+      ],
+      "crossing_independent_inspections": 2,
+      "crossing_no_candidate_found": true,
+      "crossing_checkpoint_adopted": true,
+      "a18_log": "decimal-fix-a18.log",
+      "a18_hit_byte_identical": true,
+      "a18_cpu_certificate": true,
+      "gpu_sass_identical": true,
+      "sass_difference": "additional embedded PTX metadata only",
+      "previous_binary_sha256": "eb6ba3d91b56485ad518ccf80ae7135e74102f666e68d83db5b9da77c65e1d8a",
+      "validated_binary_sha256": "fa42fb70776fc9a222558487e1cb9905f46bd95881097396830ccdce44fc2015",
+      "first_production_checkpoint_pending": false,
+      "timestamp": "2026-11-20T10:28:06Z",
+      "range_validation": {
+        "stride": 42,
+        "ranges": [
+          {
+            "start": 48085009426,
+            "end": 50088376672,
+            "checked": 47699220,
+            "old_formula_mismatches": 0
+          },
+          {
+            "start": 57596816800,
+            "end": 60186857504,
+            "checked": 61667635,
+            "old_formula_mismatches": 1
+          },
+          {
+            "start": 60186857504,
+            "end": 73199996111,
+            "checked": 309836633,
+            "old_formula_mismatches": 1
+          }
+        ],
+        "checked_total": 419203488,
+        "binary128_precision_exceptions": 0,
+        "independent_oracle": "Python decimal, 100 digits",
+        "regression_test": "decimal_digits_test.cpp",
+        "additional_cases": [
+          {
+            "exponent": 58392131446,
+            "old_digits": 17577783077,
+            "corrected_digits": 17577783076,
+            "log10_fraction": "0.99999999859282760587535277475854012982260061251780140058215670197524332396473012432470889"
+          },
+          {
+            "exponent": 66085732766,
+            "old_digits": 19893787849,
+            "corrected_digits": 19893787848,
+            "log10_fraction": "0.99999999854442684846305336183308113585012241592698064527392495475976557239370615396515882"
+          }
+        ]
+      },
+      "first_production_pair": {
+        "audit28.chk": [
+          48135409426,
+          1610022455
+        ],
+        "rescan3.chk": [
+          57647216800,
+          1928171270
+        ]
+      },
+      "first_production_verified_at": "2026-11-20T10:51:49Z",
+      "first_production_independent_inspections": {
+        "audit28.chk": 1,
+        "rescan3.chk": 2
+      },
+      "no_candidate_found": true,
+      "validation_completed_at": "2026-11-20T10:53:00Z"
+    },
+    "zero_copy_length_table": true,
+    "host_parameter_deduplication": true,
+    "zero_lengths_speedup": 1.0513811511854037,
+    "gpu_sass_identical": true,
+    "zero_lengths_validation": [
+      "zero-lengths-candidate-validation.json",
+      "zero-lengths-reverse-validation.json",
+      "zero-lengths-device-validation.json",
+      "zero-lengths-a18-validation.json"
+    ],
+    "merged_filters": true,
+    "merged_filter_steps": 16,
+    "merged_filters_speedup": 1.0232106723113732,
+    "main_sass_identical": true,
+    "merged_filters_validation": [
+      "asyncsave-candidate-validation.json",
+      "asyncsave-reverse-validation.json",
+      "asyncsave-test-data/validation.json",
+      "asyncsave-device-validation.json",
+      "asyncsave-step-test-data/validation.json"
+    ],
+    "merged_filters_active": true,
+    "merged_filters_rescan_in_progress": false,
+    "merged_filters_rollback_reason": "merged filters used the unshifted target for odd steps; all affected ranges must be rescanned from pre-switch checkpoints",
+    "merged_filters_invalidated_ranges": {
+      "source": {
+        "audit28.chk": [
+          50918499442,
+          1703110630
+        ],
+        "rescan3.chk": [
+          60002843584,
+          2006961750
+        ]
+      },
+      "invalid": {
+        "audit28.chk": [
+          50936775826,
+          1703721935
+        ],
+        "rescan3.chk": [
+          60017996512,
+          2007468582
+        ]
+      }
+    },
+    "merged_filters_rolled_back_at": "2026-11-21T06:27:14Z",
+    "merged_filters_rescan_completed_at": "2026-11-21T06:52:32Z",
+    "merged_filters_rescan_completed_pair": {
+      "audit28.chk": [
+        50968899442,
+        1704796398
+      ],
+      "rescan3.chk": [
+        60053243584,
+        2008647518
+      ]
+    },
+    "history_back_pointer_fix": true,
+    "merged_filters_first_checkpoints_verified": true,
+    "merged_filters_first_checkpoint_pair": {
+      "audit28.chk": [
+        51039746386,
+        1707166071
+      ],
+      "rescan3.chk": [
+        60112760608,
+        2010638230
+      ]
+    },
+    "merged_filters_first_checkpoint_verified_at": "2026-11-21T07:32:40Z",
+    "device_rebalance_speedup": 1.0107302816280856,
+    "device_rebalance": true,
+    "gpu_rebalance": true,
+    "device_rebalance_validation": [
+      "device-rebalance-candidate-validation.json",
+      "device-rebalance-reverse-validation.json",
+      "device-rebalance-validation.json",
+      "device-rebalance-device-validation.json",
+      "device-rebalance-step-test-data/validation.json"
+    ],
+    "device_rebalance_first_checkpoints_verified": false,
+    "async_save_long_equivalence_speed_ratio": 1.00067099280818,
+    "async_save_rebalance_decoupled": true,
+    "async_save_wait_scope": "new_snapshot_download_and_exit_only",
+    "async_save_validation": [
+      "asyncsave-candidate-validation.json",
+      "asyncsave-reverse-validation.json",
+      "asyncsave-test-data/validation.json",
+      "asyncsave-device-validation.json",
+      "asyncsave-step-test-data/validation.json"
+    ],
+    "async_save_first_checkpoints_verified": false,
+    "compact_odd_history": true,
+    "history_capacity_arrays": 7,
+    "unallocated_history_aliases": 9,
+    "compactodd_validation": [
+      "compactodd-validation.json",
+      "compactodd-a18-validation.json",
+      "compactodd-partition6-validation.json"
+    ],
+    "compact_third_history": true,
+    "compactthird_validation": [
+      "compactthird-validation.json",
+      "compactthird-a18-validation.json",
+      "compactthird-partition7-validation.json"
+    ],
+    "precomputed_candidates": true,
+    "precandidate_validation": [
+      "precandidate-validation.json",
+      "precandidate-a18-validation.json",
+      "precandidate-partition7-validation.json",
+      "precandidate-reverse-partition7-validation.json"
+    ],
+    "direct_peer_window": true,
+    "pipeline_slots": 2,
+    "always_pipeline_validation": [
+      "peerpipe-final-validation.json",
+      "peerpipe-final-forced-validation.json",
+      "peerpipe-a18-validation.json",
+      "peerpipe-validation.json",
+      "peerpipereverse-validation.json",
+      "alwayspipe-test-data/validation.json"
+    ],
+    "warp_skip_step_sync": false,
+    "warp_skip_validation": [
+      "warpskip-long-validation.json",
+      "warpskip-final-forced-validation.json",
+      "warpskip-a18-validation.json",
+      "warpskip-validation.json",
+      "warpskipfinal-validation.json",
+      "warpskip-test-data/validation.json"
+    ],
+    "save_rebalance_overlap": true,
+    "save_overlap_validation": [
+      "savecontrolled-validation.json",
+      "saveoverlap-validation.json",
+      "saveoverlapreverse-validation.json",
+      "saveoverlap-test-data/validation.json",
+      "saveoverlap-delay-test-data/validation.json"
+    ],
+    "early_carry": true,
+    "prepass": "last_chunk_per_tile",
+    "early_carry_validation": [
+      "occupancy7Speed-validation.json",
+      "occupancy7Final-validation.json",
+      "occupancy7-long-validation.json",
+      "occupancy7-a18-validation.json",
+      "occupancy7Final-static-validation.json",
+      "occupancy7-final-forced-validation.json",
+      "earlycarry-model-validation.json",
+      "occupancy7-long-test-data/validation.json",
+      "occupancy7-repro-validation.json",
+      "warpcarryAudit-validation.json"
+    ],
+    "hotfix_sync": true,
+    "block_step_sync": true,
+    "register_tail": 0,
+    "warp_carry_audit": {
+      "state": "passed",
+      "start": 99279751136,
+      "end": 105960151256,
+      "validation": "/mnt/moonfs/sujianlin-m4/sci/2power/warpcarryAudit-validation.json",
+      "completed_at": "2026-12-04T18:06:15Z"
+    },
+    "compiler_occupancy_target": 7
+  },
+  "coverage_complete": false
+}

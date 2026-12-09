@@ -1,0 +1,15 @@
+name: CPU verification
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  quickstart:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build dependencies
+        run: sudo apt-get update && sudo apt-get install -y g++ cmake libgmp-dev
+      - name: Build and verify
+        run: ./scripts/quickstart.sh

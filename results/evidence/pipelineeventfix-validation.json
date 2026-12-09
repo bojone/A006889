@@ -1,0 +1,38 @@
+{
+  "state": "rejected_insufficient_full8_speed_headroom",
+  "source_exponent": 98175652448,
+  "end_exponent": 100064857208,
+  "seconds_per_probe": 30,
+  "results": {
+    "reference": {
+      "iterations": 37088,
+      "backtracks": 0,
+      "search_seconds": 30.0056,
+      "iterations_per_second": 1236.0359399578745,
+      "pipeline_slots": 1
+    },
+    "candidate": {
+      "iterations": 37296,
+      "backtracks": 0,
+      "search_seconds": 30.0242,
+      "iterations_per_second": 1242.1979603120149,
+      "pipeline_slots": 2
+    }
+  },
+  "speedup": 1.004985308399973,
+  "exploratory_speed_gate_exclusive": 1.005,
+  "passed_exploratory_gate": false,
+  "candidate_binary_sha256": "84a2dbfbfb42d71b209a0a5a6e24a38659c55b5ac6c3d7584877d8f23b522af2",
+  "reference_binary_sha256": "5b537dbff6c278f68b20095795c636c914503f6fe099fe01cf124b05238e8684",
+  "same_start_checkpoint": true,
+  "adoption_grade_long_scan_executed": false,
+  "production_adopted": false,
+  "production_modified": false,
+  "throughput_measured": true,
+  "production_restored": true,
+  "production_restore": "pipelineeventfix-production-restore.json",
+  "initial_multidevice_event_failure_fixed": true,
+  "combined24plus8_estimate": 1.0961750221229725,
+  "required24plus8_multiplier": 1.008492090158166,
+  "recommendation": "do_not_run_long_or_adopt; pipeline cannot lift 24+8 over the real-layout adoption gate"
+}

@@ -1,0 +1,12 @@
+exponent=113057168120 covered_through=113057168132 digits=34033598425 iterations=116386768 backtracks=0 graph_updates=2 iter/s=1249.71 elapsed_s=93131
+GPU modular verification seconds=0.418179
+rebalance_direct completed exponent=113057723864 iterations=116400000
+exponent=113060185400 covered_through=113060185412 digits=34034506717 iterations=116458608 backtracks=0 graph_updates=2 iter/s=1249.68 elapsed_s=93191
+checkpoint saved at exponent=113057723864 covered_through=113057723876 save_seconds=74.448812
+exponent=113063273912 covered_through=113063273924 digits=34035436451 iterations=116532144 backtracks=0 graph_updates=2 iter/s=1249.66 elapsed_s=93251
+exponent=113066363096 covered_through=113066363108 digits=34036366388 iterations=116605696 backtracks=0 graph_updates=2 iter/s=1249.64 elapsed_s=93311
+exponent=113069451608 covered_through=113069451620 digits=34037296123 iterations=116679232 backtracks=0 graph_updates=2 iter/s=1249.63 elapsed_s=93371
+rebalance_direct completed exponent=113070323864 iterations=116700000
+exponent=113072540792 covered_through=113072540804 digits=34038226060 iterations=116752784 backtracks=0 graph_updates=2 iter/s=1249.61 elapsed_s=93431
+FOUND exponent=113074005823 zero_position=24190120868 run_length=21 context_high_to_low=304109684485000000000000000000000243660648211
+certificate: ./twozeros certificate 113074005823 24190120868 21

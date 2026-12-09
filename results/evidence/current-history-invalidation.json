@@ -1,0 +1,47 @@
+{
+  "state": "invalidated",
+  "withdrawn_optimization": "CURRENT_HISTORY",
+  "reason": "early-step candidates were checked against the final batch state, not their own full history",
+  "real_hit": {
+    "target": 18,
+    "exponent": 4627233991,
+    "zero_position": 7346572,
+    "run_length": 18
+  },
+  "reference_binary": "/mnt/moonfs/sujianlin-m4/sci/2power/twozeros_full_history_graphfilter42",
+  "reference_binary_sha256": "122579d7fd22c975a74ff7eaa77a698cbb3d3a2617c68d9eb026e748eb91581e",
+  "candidate_binary": "/mnt/moonfs/sujianlin-m4/sci/2power/twozeros_short_exact_full_history_graphfilter42",
+  "candidate_binary_sha256": "10e46c7d909d23c154f2aa2d18c2bc2c98924c347809b377712d4d4137e949a5",
+  "reference_log": "a18-full-history.log",
+  "candidate_log": "a18-short-full-history.log",
+  "normal_checkpoint_pair_byte_identical": true,
+  "forced_first_backtrack_checkpoint_pair_byte_identical": true,
+  "default_validation_checkpoints": [
+    "full-history-reference.chk",
+    "full-history-candidate.chk",
+    "full-history-forced-reference.chk",
+    "full-history-forced-candidate.chk"
+  ],
+  "coverage_restart_pair": {
+    "audit28.chk": [
+      44896445362,
+      1501686306
+    ],
+    "rescan3.chk": [
+      54937791424,
+      1837547013
+    ]
+  },
+  "stopped_pair": {
+    "audit28.chk": [
+      45915624082,
+      1535775569
+    ],
+    "rescan3.chk": [
+      55831861888,
+      1867451683
+    ]
+  },
+  "checkpoint_scope": "checkpoint values retained for forensics; intervening search coverage is not certified",
+  "future_plan_preserved": true
+}

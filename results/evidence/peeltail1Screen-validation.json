@@ -1,0 +1,60 @@
+{
+  "state": "rejected_below_real8_speed_gate",
+  "source_exponent": 106364444600,
+  "end_exponent": 120000000000,
+  "seconds_per_probe": 30,
+  "results": {
+    "reference": {
+      "iterations": 39232,
+      "backtracks": 0,
+      "search_seconds": 30.0238,
+      "iterations_per_second": 1306.6966872947462,
+      "pipeline_slots": 2
+    },
+    "candidate": {
+      "iterations": 38768,
+      "backtracks": 0,
+      "search_seconds": 30.0146,
+      "iterations_per_second": 1291.6380694728564,
+      "pipeline_slots": 2
+    }
+  },
+  "speedup": 0.9884758123531593,
+  "exploratory_speed_gate_exclusive": 1.005,
+  "passed_exploratory_gate": false,
+  "candidate_binary_sha256": "021594ce3634314b91bc34a6c0a68568ee290b723549e1ff4319400b3821aabe",
+  "reference_binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "same_start_checkpoint": true,
+  "probe_order": [
+    "reference",
+    "candidate"
+  ],
+  "adoption_grade_long_scan_executed": false,
+  "production_adopted": false,
+  "production_modified": false,
+  "screening_only": true,
+  "long_scan_executed": false,
+  "fused_threads": 256,
+  "compiler_occupancy_target": 7,
+  "reference_blocks_per_sm": 6,
+  "candidate_blocks_per_sm": 7,
+  "block_step_sync": true,
+  "early_carry": true,
+  "prepass": "last_chunk_per_tile",
+  "register_tail": 1,
+  "scalar_tail": 1,
+  "scalar_original_loops": false,
+  "precomputed_candidates": true,
+  "timing_isolated": true,
+  "forced_backtrack_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/peeltail1Screen-forced-validation.json",
+  "occupancy_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/peeltail1Screen-occupancy-validation.json",
+  "forward_speedup": 0.9884758123531593,
+  "recommendation": "do_not_adopt",
+  "reverse_skipped_after_forward_rejection": true,
+  "production_restored": true,
+  "production_restoration": "peeltail1Screen-production-restore.json",
+  "arithmetic_model": "peeltail1-model-validation.json",
+  "model_cases": 84,
+  "static_validation": "peeltail1-static-validation.json",
+  "generic_tail_speedup": 0.9736637877409624
+}

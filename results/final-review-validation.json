@@ -1,0 +1,124 @@
+{
+  "state": "passed",
+  "review_completed_at": "2026-12-08T18:46:20.406156Z",
+  "mathematical_review": {
+    "certificate_formula_and_preconditions_reviewed": true,
+    "direct_remainder_source_sha256": "5c371a1304abe8b30deb23ff0c6fa21d20d5c5f8e73b6ce8ff7bcc1db54b0000",
+    "certificate_source_unchanged": true,
+    "original_and_rebuilt_certificate_logs_verified": true,
+    "full_a21_certificate_rerun_in_this_review": false,
+    "scope": "The exact certificate proves existence at the candidate, not minimality by itself."
+  },
+  "documentation_review": {
+    "language_pairs": 11,
+    "markdown_files": 22,
+    "formula_delimiters_and_blank_lines": "passed",
+    "formulas_numbers_code_blocks_and_project_paths_aligned": "passed",
+    "language_switch_and_local_links": "passed"
+  },
+  "source_identity": {
+    "production_source_files_byte_identical_to_original": 22,
+    "cpu_inspector_source_byte_identical_to_original": true,
+    "production_source_files_sha256_verified": true,
+    "production_cuda_source_changed": false,
+    "cuda_standard": 20,
+    "actual_cuda_flags": {
+      "twozeros_gpu": "-O3 -DNDEBUG --generate-code=arch=compute_90,code=[compute_90,sm_90] -O3 -maxrregcount=32 -Xcompiler=-fopenmp -Xcompiler=-fext-numeric-literals -std=c++20",
+      "twozeros_a18": "-O3 -DNDEBUG --generate-code=arch=compute_90,code=[compute_90,sm_90] -O3 -maxrregcount=32 -Xcompiler=-fopenmp -Xcompiler=-fext-numeric-literals -std=c++20"
+    }
+  },
+  "fixes": {
+    "python_invalid_exponents_positions_and_run_lengths_rejected": true,
+    "python_search_certificate_cannot_be_disabled_by_optimize": true,
+    "watcher_uses_actual_threads_and_checkpoint_interval": true,
+    "custom_workflow_test": {
+      "threads": 7,
+      "checkpoint_interval": 99,
+      "passed": true
+    },
+    "cuda_structured_binding_capture_warning_resolved_by_build_standard": true
+  },
+  "fresh_build_validation": {
+    "cpu": {
+      "build_directory": "build-final-cpu",
+      "command": "BUILD_DIR=build-final-cpu ./scripts/quickstart.sh --with-a18",
+      "passed": true,
+      "a18_certificate_result": "true",
+      "a18_certificate_evaluated_seconds": 41.6382,
+      "log": "results/final-quickstart.log",
+      "log_sha256": "350eab2a6fd371b3f8372808ae5bc4d5af5b7c3ebae55a35f8452fa940e7a52f"
+    },
+    "gpu": {
+      "build_directory": "build-final-gpu",
+      "cuda_standard": 20,
+      "structured_binding_capture_warnings_present": false,
+      "small_gpu_final_exponent": 1344,
+      "forced_backtracks": 32,
+      "exact_reference_exponents_checked": 1345,
+      "small_gpu_search_seconds": 0.12983,
+      "small_gpu_scanner_total_seconds": 0.140438,
+      "log": "results/final-small-gpu-regression.log",
+      "log_sha256": "b43dcae283a0041996ca3dc3d7cc1b485e253be87dbbfcc19b6461e3ff48db99",
+      "a18_hit_byte_identical_to_original": true,
+      "a18_hit_sha256": "d03bcd5bc0ef45cfd6633b16e22789c6c461cd42f12213c917b4c34f9bd6de2c",
+      "a18_backtrack_seconds": 0.0895816,
+      "a18_log": "results/a18-final-regression.log",
+      "a18_log_sha256": "91db9cd4a28d6a75e0a27f4137bf933fc716c0476fa1e3095811cb270d85261d"
+    }
+  },
+  "test_counts": {
+    "small_certificate_cases": 10,
+    "decimal_digit_cases": 78,
+    "independent_decimal_oracle_cases": 14,
+    "decimal_oracle_precision_digits": 100,
+    "python_valid_certificate_cases": 2,
+    "python_invalid_input_cases": 4,
+    "python_first_hits": 3,
+    "python_exact_search_exponents": 301,
+    "workflow_initialization_guard": "passed",
+    "initial_small_gpu_record": {
+      "state": "passed",
+      "input_exponent": 0,
+      "requested_end": 1000,
+      "final_exponent": 1344,
+      "stride": 42,
+      "batch": 16,
+      "devices": 1,
+      "host_threads": 2,
+      "forced_backtracks": 32,
+      "final_limbs": 45,
+      "final_decimal_digits": 405,
+      "exact_reference_exponents_checked": 1345,
+      "gpu_modular_verification_passed": true,
+      "cpu_inspection_no_21_zero_run": true,
+      "python_exact_reference_no_21_zero_run": true,
+      "log": "results/small-gpu-regression.log",
+      "log_sha256": "c3ca3affd612149cfd700b648b76a3ebf63bfb15e25cf1a9e64bf4a5fefbe388",
+      "note": "The 16-step, 42-stride batch can advance beyond END; 1344 is the expected completed sample, not an unintended extra search."
+    }
+  },
+  "original_candidate": {
+    "exponent": 113074005823,
+    "inspection_log": "results/a21-cpu-inspection.log",
+    "inspection_log_sha256": "50e79038d16ae9d7f4c4a77770c1ba6dc9979705df6fbf47565663d43aeb2cb0",
+    "inspection_wall_seconds": 69.84973300504498,
+    "original_checkpoint_sha256_verified_again": true,
+    "verification_output": "result metadata and original checkpoint hash verified"
+  },
+  "original_evidence": {
+    "file_count": 103,
+    "copies_byte_identical_to_original": true,
+    "manifest": "results/evidence/manifest.json",
+    "manifest_sha256": "4e29e8045bf9160d2ba5d0dc7be2494ed8563ef4022817995c44a4dd2190ccf9",
+    "unavailable_references": [
+      "shared-pair-test-data/runtime-candidate-validation.json"
+    ],
+    "historical_records_rewritten": false
+  },
+  "limitations": [
+    "Checkpoint double and third inspections are independent processes of the same CPU inspector, not independent implementations.",
+    "The exact candidate certificate does not independently prove minimality; production scan coverage and regression records are still required.",
+    "Original coverage_complete=false and pending audit metadata are preserved and are not a clean final coverage certificate.",
+    "Large original checkpoints and one unavailable referenced historical record are not fabricated or silently replaced."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "state": "rejected_instruction_and_conversion_cost",
+  "integer_quotient_instructions": 40,
+  "fp64_quotient_instructions": 56,
+  "instruction_delta": 16,
+  "integer_registers": 14,
+  "fp64_registers": 18,
+  "fp64_operations": [
+    "I2F.F64.U64",
+    "DMUL",
+    "F2I.U64.F64.TRUNC"
+  ],
+  "exact_model": "fp64-quotient-model-validation.json",
+  "model_cases": 1170075,
+  "maximum_q0_error": 1,
+  "integer_correction_required": true,
+  "full_kernel_built": false,
+  "recommendation": "do_not_replace_integer_quotient_with_fp64",
+  "production_modified": false
+}

@@ -1,0 +1,43 @@
+{
+  "state": "rejected_below_real8_reverse_speed_gate",
+  "source_exponent": 106420072760,
+  "end_exponent": 120000000000,
+  "seconds_per_probe": 30,
+  "results": {
+    "candidate": {
+      "iterations": 38752,
+      "backtracks": 0,
+      "search_seconds": 30.0202,
+      "iterations_per_second": 1290.8641514713427,
+      "pipeline_slots": 2
+    },
+    "reference": {
+      "iterations": 39200,
+      "backtracks": 0,
+      "search_seconds": 30.0211,
+      "iterations_per_second": 1305.748290369107,
+      "pipeline_slots": 2
+    }
+  },
+  "speedup": 0.9886010657585798,
+  "exploratory_speed_gate_exclusive": 1.005,
+  "passed_exploratory_gate": false,
+  "candidate_binary_sha256": "ef34c800063d4934e0f535ba9afac777fbc5741a5835a320066631497461f945",
+  "reference_binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "same_start_checkpoint": true,
+  "probe_order": [
+    "candidate",
+    "reference"
+  ],
+  "adoption_grade_long_scan_executed": false,
+  "production_adopted": false,
+  "production_modified": false,
+  "peel_small_carry": true,
+  "main_instructions": 2416,
+  "forward_validation": "peelcarryScreen-validation.json",
+  "forced_backtrack_validation": "peelcarryScreen-forced-validation.json",
+  "code_validation": "peelcarry-static-validation.json",
+  "timing_isolated": true,
+  "production_restored": true,
+  "production_restoration": "/mnt/moonfs/sujianlin-m4/sci/2power/peelcarryReverseCheck-production-restore.json"
+}

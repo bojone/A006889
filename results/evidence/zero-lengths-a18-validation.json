@@ -1,0 +1,15 @@
+{
+  "state": "passed",
+  "target": 18,
+  "exponent": 4627233991,
+  "zero_position": 7346572,
+  "run_length": 18,
+  "candidate_binary_sha256": "4ee2e255c333302da0a9991710ae4e54500cf6e272755788cef83422d781bff1",
+  "hit_log": "a18-zero-lengths.log",
+  "hit_file_byte_identical": true,
+  "reference_hit_file": "a18-short-odd.chk.found",
+  "cpu_certificate": true,
+  "zero_copy_length_table_read": true,
+  "production_adopted": false,
+  "production_modified": false
+}

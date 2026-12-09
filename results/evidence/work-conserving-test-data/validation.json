@@ -1,0 +1,41 @@
+{
+  "state": "passed",
+  "early_continuation_observed": true,
+  "max_active_streams": 2,
+  "completed_later_interval_not_adopted_early": true,
+  "real_resume_completed": true,
+  "completed_interval_not_restarted_after_resume": true,
+  "canonical_adoptions_in_order": [
+    1001344,
+    1002016,
+    51002176,
+    51002848,
+    51003520
+  ],
+  "backward_adoption_rejected": true,
+  "out_of_order_advance_rejected": true,
+  "future_gap_rejected": true,
+  "candidate_file_rejected_before_launch": true,
+  "all_final_checkpoints_byte_identical": true,
+  "canonical_checkpoint_byte_identical": true,
+  "independent_inspections_per_completed_checkpoint": 2,
+  "production_a21_unchanged": true,
+  "legacy_status_unchanged": true,
+  "test_driver_timeout_removed": true,
+  "resume_orphan_cleanup_checkpoint": 18451840,
+  "production_changed": false,
+  "test_binary": "twozeros_fused16_boundaryfix",
+  "timestamp": "2026-11-18T12:30:43Z",
+  "post_test_production_throughput": {
+    "instantaneous_rates": [
+      1032.0,
+      908.0
+    ],
+    "aggregate_iterations_per_second": 1940.0,
+    "two_stream_baseline": 1970.1333333333332,
+    "ratio": 0.9847049269085003,
+    "timestamp": "2026-11-18T12:31:39Z",
+    "production_manager_unchanged": true,
+    "production_binary_sha256": "cd6c70a670295845d3411464e73f857330f4f1da3b13f1ab8233f07244d0f6a3"
+  }
+}

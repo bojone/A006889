@@ -1,0 +1,31 @@
+{
+  "state": "passed",
+  "production_plan_dry_run": true,
+  "small_manager_completed": true,
+  "small_manager_final_exponent": 2344,
+  "small_manager_independent_inspections": 2,
+  "metadata_synchronization": "verified boundaries synchronized",
+  "third_checkpoint": {
+    "exponent": 1000,
+    "limbs": 34,
+    "previous_independent_inspections": 2,
+    "additional_independent_inspection": true,
+    "no_candidate_found": true,
+    "binary_sha256": "2337cf001229a18291e54e80cb43f222f9d10860d3280a5e249d3776a0175fa1",
+    "timestamp": "2026-12-08T14:58:49Z"
+  },
+  "controlled_stop": "SIGINT after the third checkpoint was confirmed",
+  "quickstart_small_certificate_cases": 10,
+  "quickstart_python_reference_cases": 2,
+  "quickstart_a18_certificate": {
+    "result": "true",
+    "evaluated_seconds": 40.6535
+  },
+  "missing_binaries_leave_no_partial_workdir": true,
+  "resume_preserves_custom_metadata": true,
+  "boundary_audit_preserved": true,
+  "controlled_stop_state": "stopped",
+  "controlled_stop_reason": "keyboard_interrupt",
+  "legacy_second_checkpoint_is_optional_for_new_workdirs": true,
+  "canonical_checkpoint_initialized_from_input": true
+}

@@ -1,0 +1,15 @@
+{
+  "state": "passed",
+  "source": "twozeros_short_exact_odd_devicerebalance_historyfix_zerolengths_decimalfix.cu",
+  "gpu_rebalance": true,
+  "main_sass_identical": true,
+  "main_sass_scope": "batch_graph_fused instruction bodies including inline opcode words; one instantiated function per binary",
+  "main_sass_instructions": 3496,
+  "main_sass_sha256": "83c88064aefb935cbc02112dd3475042991f3e0d77aacd42b0c1ee3321f2fc3f",
+  "zero_tail_kernel_present": true,
+  "unused_tail_zeroed": true,
+  "capacity_checks": true,
+  "reference_binary_sha256": "e2ed4f2581a3ed971ee79834e9baad5c613e3c5bc1cfa3f5959ea371b9688d6f",
+  "candidate_binary_sha256": "c586726d276e57ac71d9dcacb0c328cf8d7a0f21f1938fed80015c1ea3b85a6f",
+  "production_modified": false
+}

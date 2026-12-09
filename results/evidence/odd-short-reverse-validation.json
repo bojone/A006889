@@ -1,0 +1,41 @@
+{
+  "state": "measured",
+  "source_exponent": 39006181906,
+  "end_exponent": 39019622578,
+  "iterations": 320016,
+  "byte_identical": true,
+  "probe_order": [
+    "candidate",
+    "reference"
+  ],
+  "reference": {
+    "iterations": 320016,
+    "backtracks": 0,
+    "graph_updates": 1,
+    "search_seconds": 135.572
+  },
+  "candidate": {
+    "iterations": 320016,
+    "backtracks": 0,
+    "graph_updates": 1,
+    "search_seconds": 130.759
+  },
+  "speedup": 1.0368081738159516,
+  "reference_binary_sha256": "10e46c7d909d23c154f2aa2d18c2bc2c98924c347809b377712d4d4137e949a5",
+  "candidate_binary_sha256": "eb6ba3d91b56485ad518ccf80ae7135e74102f666e68d83db5b9da77c65e1d8a",
+  "independent_inspections_per_checkpoint": 2,
+  "production_checkpoint_preserved_during_probe": true,
+  "graceful_stop_pair": {
+    "audit28.chk": [
+      44969624818,
+      1504133996
+    ],
+    "rescan3.chk": [
+      54995510176,
+      1839477577
+    ]
+  },
+  "production_adopted": false,
+  "screening_only": true,
+  "recommendation": "repeat_in_reverse_order_if_above_threshold"
+}

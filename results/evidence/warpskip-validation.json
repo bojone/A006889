@@ -1,0 +1,31 @@
+{
+  "state": "passed_real8_speed_gate",
+  "source_exponent": 99267761984,
+  "end_exponent": 100064857208,
+  "seconds_per_probe": 30,
+  "results": {
+    "reference": {
+      "iterations": 36992,
+      "search_seconds": 30.0257,
+      "iterations_per_second": 1232.0112437012292
+    },
+    "candidate": {
+      "iterations": 37216,
+      "search_seconds": 30.0184,
+      "iterations_per_second": 1239.772939263918
+    }
+  },
+  "speedup": 1.0063000200707348,
+  "speed_gate_exclusive": 1.005,
+  "candidate_binary_sha256": "cee94034be6dc47cef3b1c9ff3b061f5afaf86298f14f798d547685bc022fa67",
+  "reference_binary_sha256": "0f8e91ef98c0cdf313643df87a6a1d8dd1e6e2dba70048e3733eb754c1c25a34",
+  "same_start_checkpoint": true,
+  "long_scan_executed": false,
+  "screening_only": true,
+  "production_adopted": false,
+  "production_modified": false,
+  "baseline": "alwayspipe",
+  "both_pipeline_slots": 2,
+  "warp_skip_step_sync": true,
+  "ordinary_and_forced_validation": "warpskip-test-data/validation.json"
+}

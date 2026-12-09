@@ -1,0 +1,31 @@
+{
+  "state": "benchmark_completed",
+  "seconds_per_run": 180,
+  "results": [
+    {
+      "index": 0,
+      "iterations": 195600,
+      "backtracks": 0,
+      "graph_updates": 1,
+      "search_seconds": 180.341,
+      "iterations_per_second": 1084.6119296222157
+    },
+    {
+      "index": 1,
+      "iterations": 162432,
+      "backtracks": 0,
+      "graph_updates": 1,
+      "search_seconds": 180.006,
+      "iterations_per_second": 902.3699210026332
+    }
+  ],
+  "single_reference_rates": [
+    2058.4977250884685,
+    1801.2732908903035
+  ],
+  "normalized_sequential_seconds": 185.19696191868854,
+  "normalized_speedup": 1.0269265553517422,
+  "independent_inspections_per_checkpoint": 2,
+  "production_checkpoint_unchanged": true,
+  "production_adopted": false
+}

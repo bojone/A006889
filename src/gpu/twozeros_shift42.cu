@@ -1,0 +1,10 @@
+#ifndef TWOZEROS_MULTIPLIER
+#define TWOZEROS_MULTIPLIER (1ULL << 42)
+#endif
+#ifndef TWOZEROS_STRIDE
+#define TWOZEROS_STRIDE 42
+#endif
+#ifndef TWOZEROS_CANDIDATE_CAPACITY
+#define TWOZEROS_CANDIDATE_CAPACITY (1ULL << 22)
+#endif
+#include "twozeros_shift.cu"

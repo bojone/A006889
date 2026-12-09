@@ -1,0 +1,21 @@
+{
+  "state": "passed",
+  "precomputed_candidates": true,
+  "iterations": 1200032,
+  "candidate_backtracks": 0,
+  "candidate_search_seconds": 134.006,
+  "reference_search_seconds": 157.81,
+  "speedup": 1.1776338372908677,
+  "speed_gate_exclusive": 1.005,
+  "ordinary_long_validation": "precandidate-long-test-data/validation.json",
+  "candidate_binary_sha256": "5b537dbff6c278f68b20095795c636c914503f6fe099fe01cf124b05238e8684",
+  "reference_binary_sha256": "02b2d82c1028f63ee0671e4776a411094d8055eaf933616ebc517161382621d3",
+  "batch_registers": 40,
+  "production_adopted": true,
+  "batch_blocks_per_sm": 6,
+  "forced_backtrack_validation": "precandidate-forced-validation.json",
+  "independent_inspections_per_checkpoint": 2,
+  "no_candidate_found": true,
+  "production_modified": false,
+  "production_first_checkpoint_validation": "precandidate-first-checkpoints.json"
+}

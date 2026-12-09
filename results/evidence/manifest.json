@@ -1,0 +1,527 @@
+{
+  "description": "Byte-identical copies of original evidence; this generated index is not itself a historical record.",
+  "original_workdir": "/mnt/moonfs/sujianlin-m4/sci/2power",
+  "copies_byte_identical": true,
+  "file_count": 103,
+  "files": {
+    "alwayspipe-test-data/validation.json": {
+      "original_path": "alwayspipe-test-data/validation.json",
+      "size_bytes": 756,
+      "sha256": "4b63bcf2bddf4c18c4e2ccd1caa84a60c88b3903cf4be1b1eb24f98d119f76b8"
+    },
+    "asyncsave-candidate-validation.json": {
+      "original_path": "asyncsave-candidate-validation.json",
+      "size_bytes": 1180,
+      "sha256": "4511b909755c160d3c66d05f2f0021c24f2940ebbf18e18b4b69350bc7d4b2d1"
+    },
+    "asyncsave-device-validation.json": {
+      "original_path": "asyncsave-device-validation.json",
+      "size_bytes": 404,
+      "sha256": "e8087d497cd96dc25680e70ad5f90ce11a4abcd39db3f8a6bf023799a8dafc22"
+    },
+    "asyncsave-reverse-validation.json": {
+      "original_path": "asyncsave-reverse-validation.json",
+      "size_bytes": 1180,
+      "sha256": "dc9c895875bea150c0a8618d20cd815b49ea85e58670e210e9fe5713de8e77db"
+    },
+    "asyncsave-step-test-data/validation.json": {
+      "original_path": "asyncsave-step-test-data/validation.json",
+      "size_bytes": 4288,
+      "sha256": "fda86ce779ec38222f17c0be3b962f788197108c3eb3e9d0aa6ebfc9d249e355"
+    },
+    "asyncsave-test-data/validation.json": {
+      "original_path": "asyncsave-test-data/validation.json",
+      "size_bytes": 15043,
+      "sha256": "72fccbaff9d31290d3573bdc4f9c182e912b1569ed89311ae994fdfdcdf16c13"
+    },
+    "base18-static-validation.json": {
+      "original_path": "base18-static-validation.json",
+      "size_bytes": 569,
+      "sha256": "e4a4263f407b0e1fe2d658cb88172a0e3ae34ceee0bbcbd347996e1cea629487"
+    },
+    "batch-unroll-static-validation.json": {
+      "original_path": "batch-unroll-static-validation.json",
+      "size_bytes": 534,
+      "sha256": "edfd2c0b9266117b2a856ba367c547f0539d80266c7e1611730fb7c73af3e974"
+    },
+    "boundary-audit-status.json": {
+      "original_path": "boundary-audit-status.json",
+      "size_bytes": 11194,
+      "sha256": "2b9cfa220b595934ad411c38c2b57b399fdd21c2165430a5e9e63b2f5a9c5f42"
+    },
+    "compact-crossing-validation.json": {
+      "original_path": "compact-crossing-validation.json",
+      "size_bytes": 787,
+      "sha256": "ea4010972b01d0af6df374fa2d86a6f3100f41baa5507031c746c21a3407a6a8"
+    },
+    "compact-rebalance-validation.json": {
+      "original_path": "compact-rebalance-validation.json",
+      "size_bytes": 791,
+      "sha256": "ad4601a87f1141eaf82db4c81fe43509366bf63dc5cf3685d4dfdbd86ea198e1"
+    },
+    "compact-soak-results.json": {
+      "original_path": "compact-soak-results.json",
+      "size_bytes": 765,
+      "sha256": "63ef863e6e141b1c5e018eecb7f22cf13a7beec4c96e1a6dce185e4243ca3b60"
+    },
+    "compactodd-a18-validation.json": {
+      "original_path": "compactodd-a18-validation.json",
+      "size_bytes": 459,
+      "sha256": "137329a37ed409e3ca1fa3130886a75b329d85d0c54e274e1be74423b5d8de41"
+    },
+    "compactodd-partition6-validation.json": {
+      "original_path": "compactodd-partition6-validation.json",
+      "size_bytes": 2560,
+      "sha256": "7c84dc9de198f2134bc8427749daed29f133fd1b78b0a2dc95656e132feae90f"
+    },
+    "compactodd-validation.json": {
+      "original_path": "compactodd-validation.json",
+      "size_bytes": 969,
+      "sha256": "c5d32829bc0180b80a4b4056d8eabdab8f55f6232c459aecc35f4612a35285c0"
+    },
+    "compactthird-a18-validation.json": {
+      "original_path": "compactthird-a18-validation.json",
+      "size_bytes": 463,
+      "sha256": "0f1bcecb02fae3ed23d76265f455d54dfd429ae4878f4acf5354863fbc057639"
+    },
+    "compactthird-partition7-validation.json": {
+      "original_path": "compactthird-partition7-validation.json",
+      "size_bytes": 2600,
+      "sha256": "08496f506bf5bd3c3b52b4541dff1bef948bdcb53bfe135ad62c3888517fcc56"
+    },
+    "compactthird-validation.json": {
+      "original_path": "compactthird-validation.json",
+      "size_bytes": 860,
+      "sha256": "e75d61c00dd5e9f2a0ea25da5b103b5fb7c16a1be759a1277fafaa9529882899"
+    },
+    "current-history-invalidation.json": {
+      "original_path": "current-history-invalidation.json",
+      "size_bytes": 1558,
+      "sha256": "6fe28c4769ef766d8abd925011d2075e6167ffcae0fa3d3a159bbdfe53a63d6a"
+    },
+    "decimal-fix-a18.log": {
+      "original_path": "decimal-fix-a18.log",
+      "size_bytes": 6300,
+      "sha256": "e5031728881cacbfb71ff8419a8518cda681bd194c1a32303234e424d65e4f45"
+    },
+    "decimal-fix-crossing.log": {
+      "original_path": "decimal-fix-crossing.log",
+      "size_bytes": 1357,
+      "sha256": "476faae38ffd98172abe6a458baf0c2f93c5bbadef3220639f84ce9432553073"
+    },
+    "decimal_digits_test.cpp": {
+      "original_path": "decimal_digits_test.cpp",
+      "size_bytes": 2591,
+      "sha256": "78e3fa7df06109eab9edec19710ec3533268ae37efc91209d4d2daaebbed5568"
+    },
+    "device-rebalance-candidate-validation.json": {
+      "original_path": "device-rebalance-candidate-validation.json",
+      "size_bytes": 1060,
+      "sha256": "2d25077cd4875f8dd172e03e5298d0b712014380e574c24e9fc901bc181c6d06"
+    },
+    "device-rebalance-device-validation.json": {
+      "original_path": "device-rebalance-device-validation.json",
+      "size_bytes": 745,
+      "sha256": "a42c9c50f638b8e4b3e795c6c43bfc46b58299134819650664ec4b29735c5f54"
+    },
+    "device-rebalance-reverse-validation.json": {
+      "original_path": "device-rebalance-reverse-validation.json",
+      "size_bytes": 1059,
+      "sha256": "808d17d57fa5aedce97fb0a8a025d13bbb03316b6b9ed0e3ad52cab73d3631d6"
+    },
+    "device-rebalance-step-test-data/validation.json": {
+      "original_path": "device-rebalance-step-test-data/validation.json",
+      "size_bytes": 4400,
+      "sha256": "1942d82e5771726c826b4121b7483a65e5ada5895cf3f47bc0d9409dca6bd074"
+    },
+    "device-rebalance-validation.json": {
+      "original_path": "device-rebalance-validation.json",
+      "size_bytes": 2159,
+      "sha256": "668f5eba615fa3d46325bddc0d6fce99604876bfb6318c3871e7824b45fc04b9"
+    },
+    "doublebufferReverse-validation.json": {
+      "original_path": "doublebufferReverse-validation.json",
+      "size_bytes": 2311,
+      "sha256": "91e5c2cfbacc724a912df4cde062d6a61eff95d598fa367094664e89a7bb1c0d"
+    },
+    "doublebufferScreen-validation.json": {
+      "original_path": "doublebufferScreen-validation.json",
+      "size_bytes": 2658,
+      "sha256": "8c841f43ce20b4ebce56c8907583b55796e0e618312627885b9fd6099a38c557"
+    },
+    "dualtileScreenR3-validation.json": {
+      "original_path": "dualtileScreenR3-validation.json",
+      "size_bytes": 2344,
+      "sha256": "d384cb7635566dd30eeb67a20fbf473c86087d94ec6c2269b764bca08ed34775"
+    },
+    "early-online-review-validation.json": {
+      "original_path": "early-online-review-validation.json",
+      "size_bytes": 685,
+      "sha256": "f3d77d0306fd8ec795f0ca4b567628656dffeecafdeee7de0d8da7ebdc2902dd"
+    },
+    "earlycarry-model-validation.json": {
+      "original_path": "earlycarry-model-validation.json",
+      "size_bytes": 688,
+      "sha256": "7cfc135ea49bf6194821c178b72a45dd81d2b565e6b7f0eeb96325421468f753"
+    },
+    "fp64-static-validation.json": {
+      "original_path": "fp64-static-validation.json",
+      "size_bytes": 567,
+      "sha256": "f09abe8a371885ca842c4cecc142f62235d22131cc4cf2847dc9584685c33e33"
+    },
+    "full8-validation.json": {
+      "original_path": "full8-validation.json",
+      "size_bytes": 2694,
+      "sha256": "d90b45ac891a4385d4072b705d306f0e3e76a29abe07ca2f53fbcd02585c024f"
+    },
+    "graphfilter42-candidate-validation.json": {
+      "original_path": "graphfilter42-candidate-validation.json",
+      "size_bytes": 471,
+      "sha256": "7fb722bb24079d0b195bb0840d4fc2635a96c70cc3fc7889ff5a1ea065d82f88"
+    },
+    "graphfilter42-prefilter-validation.json": {
+      "original_path": "graphfilter42-prefilter-test-data/validation.json",
+      "size_bytes": 479,
+      "sha256": "0929e7d8ef65aed8572a6497c318b24c0c777dd046e93ce64649db7eea6168e4"
+    },
+    "group8Micro-validation.json": {
+      "original_path": "group8Micro-validation.json",
+      "size_bytes": 746,
+      "sha256": "86e7ed0f2b4d40545c81d3f7de1969592a3571f663e64c4c4f88b6e9f75971df"
+    },
+    "interval-audit-plan-pre-gapfix.json": {
+      "original_path": "interval-audit-plan-pre-gapfix.json",
+      "size_bytes": 1972,
+      "sha256": "16c681ab3859cf9b4dcebac530f754ef3d0b99d90b6e2ee0c1668cf648a89ef7"
+    },
+    "interval-audit-plan.json": {
+      "original_path": "interval-audit-plan.json",
+      "size_bytes": 4372,
+      "sha256": "a23df6bd4477f7f918942259d5f49b078187b6f4a0ba8ff94d7871262ecbe64b"
+    },
+    "noprepassScreen-validation.json": {
+      "original_path": "noprepassScreen-validation.json",
+      "size_bytes": 2026,
+      "sha256": "667c212f8de7c7dd829abf6e07856fa3e86431c1bc8589284267975211930d16"
+    },
+    "occupancy7-a18-validation.json": {
+      "original_path": "occupancy7-a18-validation.json",
+      "size_bytes": 688,
+      "sha256": "bdf96b50dfc3ec05a2c707f874aef874ebbed3e31ba2e0c43a71ecfc0cf8714f"
+    },
+    "occupancy7-final-forced-validation.json": {
+      "original_path": "occupancy7-final-forced-validation.json",
+      "size_bytes": 2148,
+      "sha256": "d3eb22fe50c52d13e1b5e9290bb608926f611c855bab031a828f6d5a6a18a473"
+    },
+    "occupancy7-long-test-data/validation.json": {
+      "original_path": "occupancy7-long-test-data/validation.json",
+      "size_bytes": 1032,
+      "sha256": "a65414de58223761ea41cfdf9b064667925aed71acf9f5ce50e4b8e43e141a6b"
+    },
+    "occupancy7-long-validation.json": {
+      "original_path": "occupancy7-long-validation.json",
+      "size_bytes": 1305,
+      "sha256": "47d4bae64bb931b73024e70f2c14d19f4ff9802a6037daccbda8cca2c4b55057"
+    },
+    "occupancy7-repro-validation.json": {
+      "original_path": "occupancy7-repro-validation.json",
+      "size_bytes": 581,
+      "sha256": "eb938108a327e848e9c911df9b7c7bad0aae19458f576fb9a481c9f3b35de1e0"
+    },
+    "occupancy7-repro.log": {
+      "original_path": "occupancy7-repro.log",
+      "size_bytes": 794,
+      "sha256": "aa7b5c333eb662bfb142382dc7df921fe102938c73c3d0c305f935d57bd114e1"
+    },
+    "occupancy7Final-static-validation.json": {
+      "original_path": "occupancy7Final-static-validation.json",
+      "size_bytes": 931,
+      "sha256": "877efc1f1a2df113c16e543beaf29046e6ec186fc36a1e942a75de8e84aa882c"
+    },
+    "occupancy7Final-validation.json": {
+      "original_path": "occupancy7Final-validation.json",
+      "size_bytes": 1593,
+      "sha256": "39c09cd30a299e8e7ce4176a0c59a85fb8273bd70efe3ee70f56f158a5aa3ac5"
+    },
+    "occupancy7Speed-validation.json": {
+      "original_path": "occupancy7Speed-validation.json",
+      "size_bytes": 1268,
+      "sha256": "3ea37f386bed715866624c799e3d951a5ba8f4281e668949a9ba7f33c39c73fe"
+    },
+    "odd-candidate-validation.json": {
+      "original_path": "odd-candidate-validation.json",
+      "size_bytes": 471,
+      "sha256": "424df22f2fed6f2d75354f0f351521dc2f75d8d9389f63b6029e0edd7f99184e"
+    },
+    "odd-prefix-prefilter-test-data/validation.json": {
+      "original_path": "odd-prefix-prefilter-test-data/validation.json",
+      "size_bytes": 479,
+      "sha256": "1499a98e65317c9b71a8fefa203437bd44a1205a660f33e0079918432340c73f"
+    },
+    "odd-short-candidate-validation.json": {
+      "original_path": "odd-short-candidate-validation.json",
+      "size_bytes": 1054,
+      "sha256": "5950a9c15771f91983b473f90d264c6260c06b4a3c1cf79a8c47e18660260509"
+    },
+    "odd-short-real-hit-validation.json": {
+      "original_path": "odd-short-real-hit-validation.json",
+      "size_bytes": 1292,
+      "sha256": "5a64dbb8d77725c37211b8ce8d03ca766b705ee6792eb3cd5977dd4ac9d4f66c"
+    },
+    "odd-short-reverse-validation.json": {
+      "original_path": "odd-short-reverse-validation.json",
+      "size_bytes": 1055,
+      "sha256": "a8f4a53a8328d80c2ef80249bb75e7c4b56eddf30dbcfd07fadd322b0d9d7448"
+    },
+    "peelcarryReverseCheck-validation.json": {
+      "original_path": "peelcarryReverseCheck-validation.json",
+      "size_bytes": 1467,
+      "sha256": "eb8e5a44fdbf0cb710647c0754a75d3dde9367b94774f3a0fc5cc8ef96fe0ce2"
+    },
+    "peelcarryScreen-validation.json": {
+      "original_path": "peelcarryScreen-validation.json",
+      "size_bytes": 2031,
+      "sha256": "b6b2fbf2864d4a70abaf6e491a5ef3d42d9475f704538d73ba0a6d08884635fe"
+    },
+    "peeltail1Screen-validation.json": {
+      "original_path": "peeltail1Screen-validation.json",
+      "size_bytes": 2074,
+      "sha256": "fa323a55a0affc968ffc2ccb98790dc17b216a0142437f70d8f43fe6232f884a"
+    },
+    "peerpipe-a18-validation.json": {
+      "original_path": "peerpipe-a18-validation.json",
+      "size_bytes": 623,
+      "sha256": "f1d9273be4aebda5de69df0db50a1ccd9193e1a2845f957efa5623cc18d2ea68"
+    },
+    "peerpipe-final-forced-validation.json": {
+      "original_path": "peerpipe-final-forced-validation.json",
+      "size_bytes": 2148,
+      "sha256": "657630d3b73ce3988da33f7cd120ecb67ee134770c7f3566389b8956c59b6790"
+    },
+    "peerpipe-final-validation.json": {
+      "original_path": "peerpipe-final-validation.json",
+      "size_bytes": 989,
+      "sha256": "afd03b88a660cb61f5a44522f6847c012ad9e1e17f75db336e0d0a5d2979f2b2"
+    },
+    "peerpipe-validation.json": {
+      "original_path": "peerpipe-validation.json",
+      "size_bytes": 1158,
+      "sha256": "f2f0fcec2fe025259fac08ea5b69534b6efac784cddd28202f2115b2ab900403"
+    },
+    "peerpipereverse-validation.json": {
+      "original_path": "peerpipereverse-validation.json",
+      "size_bytes": 1188,
+      "sha256": "d67d363ce232f08fa44c83c02562ea1b28d30726e819e7b2497855465c57114b"
+    },
+    "pipelineeventfix-validation.json": {
+      "original_path": "pipelineeventfix-validation.json",
+      "size_bytes": 1385,
+      "sha256": "582e326a2c2994583992cda81a7f6e85a8999c5f952faba0b2d78b290f44fd6a"
+    },
+    "precandidate-a18-validation.json": {
+      "original_path": "precandidate-a18-validation.json",
+      "size_bytes": 525,
+      "sha256": "6c211c431356e3ac61b29c177cf64467c350ca85f818724ffa2d5bf80c57d4a5"
+    },
+    "precandidate-partition7-validation.json": {
+      "original_path": "precandidate-partition7-validation.json",
+      "size_bytes": 2666,
+      "sha256": "93d8d823ae3b7ae0b9ad272e06224273dd2767ad7ced2efdc43f1278e2b43cb8"
+    },
+    "precandidate-reverse-partition7-validation.json": {
+      "original_path": "precandidate-reverse-partition7-validation.json",
+      "size_bytes": 2666,
+      "sha256": "bd02fc7ef503dd65c169ceaa13380496af505773b0f44bdce6aeadd32ad4d648"
+    },
+    "precandidate-validation.json": {
+      "original_path": "precandidate-validation.json",
+      "size_bytes": 873,
+      "sha256": "805fed85b065c69f8c72ea88b420b9efa325c288aca169b12a6380d984cda0a2"
+    },
+    "prepass6Screen-validation.json": {
+      "original_path": "prepass6Screen-validation.json",
+      "size_bytes": 1947,
+      "sha256": "7220f1a975500ddab1e4a0f2ecacbd2222c8c2332823eb21282bd0427407999a"
+    },
+    "regtail1Screen-validation.json": {
+      "original_path": "regtail1Screen-validation.json",
+      "size_bytes": 2185,
+      "sha256": "99c84268b65e83fbce84e9634033bb07ac936049a629320ea8f1100b9c352060"
+    },
+    "savecontrolled-validation.json": {
+      "original_path": "savecontrolled-validation.json",
+      "size_bytes": 1836,
+      "sha256": "01cd3245a32e7febb5f4ccd033b9583d1d2111ba19f702de8d94b42088e8b91c"
+    },
+    "saveoverlap-delay-test-data/validation.json": {
+      "original_path": "saveoverlap-delay-test-data/validation.json",
+      "size_bytes": 251,
+      "sha256": "b0c1b2c78784be6b43c0858dd5776a40495e0bca1db92879302170ac45d95418"
+    },
+    "saveoverlap-test-data/validation.json": {
+      "original_path": "saveoverlap-test-data/validation.json",
+      "size_bytes": 702,
+      "sha256": "2ce2a56b9d09feec0b5bd5424205bf1bbdc5cc82b04cf6c8f18832069316029a"
+    },
+    "saveoverlap-validation.json": {
+      "original_path": "saveoverlap-validation.json",
+      "size_bytes": 1671,
+      "sha256": "7e353732b65c4ca57a090afa7aab1895cce8b7b8781d0ff3ab71ed22a0742ecf"
+    },
+    "saveoverlapreverse-validation.json": {
+      "original_path": "saveoverlapreverse-validation.json",
+      "size_bytes": 1677,
+      "sha256": "3ecdaa9be96a0cb588fb16b5a62d2c29ba6cb6d1c28cdde0669181db73c767b7"
+    },
+    "shared-interval-0.log": {
+      "original_path": "shared-interval-0.log",
+      "size_bytes": 3020088,
+      "sha256": "3fbd87b64f9ea84e3e70eae92132f2ec93cd7041edf2882acb85477832bd2f3c"
+    },
+    "shared-interval-1.log": {
+      "original_path": "shared-interval-1.log",
+      "size_bytes": 2323700,
+      "sha256": "2638cf8928fb6719f7e0c182f4523cb897422ff86ffcb2b9032c03843a4822bb"
+    },
+    "shared-interval-status.json": {
+      "original_path": "shared-interval-status.json",
+      "size_bytes": 4657,
+      "sha256": "da7d76dbb8bf88b225355cf20950f96080f910010302279b8cdac782838f970e"
+    },
+    "shared-pair-test-data/validation.json": {
+      "original_path": "shared-pair-test-data/validation.json",
+      "size_bytes": 437,
+      "sha256": "2387879266de5417bfbc0f7ec8464266dbb4fe404d8063b99bc6e1a00256c61f"
+    },
+    "shared600-production.json": {
+      "original_path": "shared600-production.json",
+      "size_bytes": 29612,
+      "sha256": "eca42316d28d85fcd61affa4c176b2326906071ad70223cef7f93cffa7122968"
+    },
+    "stride48O7Screen-validation.json": {
+      "original_path": "stride48O7Screen-validation.json",
+      "size_bytes": 2384,
+      "sha256": "19fc7f8a4dcc1845feb102683489d85f9bdf0ed0f6144ec68ce8d0089ab266a0"
+    },
+    "third60-sustained-validation.json": {
+      "original_path": "third60-sustained-validation.json",
+      "size_bytes": 3505,
+      "sha256": "8b89625a32807e51a5477383a42116f31931397e848bbcf9dd18723b6f008e32"
+    },
+    "vectorhistory8tail24-partition7-validation.json": {
+      "original_path": "vectorhistory8tail24-partition7-validation.json",
+      "size_bytes": 2926,
+      "sha256": "899f872ba5d1b0c221255c3527d4c8f250138dd3afc28ed42fea11e58b0cb925"
+    },
+    "verified-status.json": {
+      "original_path": "verified-status.json",
+      "size_bytes": 12211,
+      "sha256": "1be3247d98b80c4a1c2f2bea1d8cbc90007f5dcfa701047c6f8bb4684353c0f6"
+    },
+    "warpcarryAudit-validation.json": {
+      "original_path": "warpcarryAudit-validation.json",
+      "size_bytes": 20358,
+      "sha256": "598e35c78f652e727926921b6b45583c76f89b79616d6708cdb6cb786b0b506c"
+    },
+    "warpskip-a18-validation.json": {
+      "original_path": "warpskip-a18-validation.json",
+      "size_bytes": 588,
+      "sha256": "3aee5b9067cb4d1b749bc3db42f27d4e8f6e387e57cff544630ce7a0f9c62e90"
+    },
+    "warpskip-final-forced-validation.json": {
+      "original_path": "warpskip-final-forced-validation.json",
+      "size_bytes": 2148,
+      "sha256": "d69a9d1bd48acdd7e6ffd19b9bdce1b1c73da907bae346f677a6b231f19c14d6"
+    },
+    "warpskip-long-validation.json": {
+      "original_path": "warpskip-long-validation.json",
+      "size_bytes": 1086,
+      "sha256": "6174e4471de77cd6160ce25c4fc825bb344e0bb7e4cf355768c3c952300978af"
+    },
+    "warpskip-test-data/validation.json": {
+      "original_path": "warpskip-test-data/validation.json",
+      "size_bytes": 676,
+      "sha256": "23b05c3456904f10bdd8620b4ba8d5f742742a9d9804fb1ecab38ad154dbdf78"
+    },
+    "warpskip-validation.json": {
+      "original_path": "warpskip-validation.json",
+      "size_bytes": 998,
+      "sha256": "0e5e2e93b9713eccf34258f044dccfd1aa6e3109f594114e42110fa9cd580310"
+    },
+    "warpskipfinal-validation.json": {
+      "original_path": "warpskipfinal-validation.json",
+      "size_bytes": 1039,
+      "sha256": "dcaf7f0782a3fb6230dde1bc14903bb46fe3864b9eb483ca0dbd2d5cf63c7dce"
+    },
+    "watch_third_checkpoint.log": {
+      "original_path": "watch_third_checkpoint.log",
+      "size_bytes": 67722,
+      "sha256": "666c75ab42faf69444d7ff5cb8493dcc6e993caed35ed66e938a5879cd6743dc"
+    },
+    "watch_verified_sync.log": {
+      "original_path": "watch_verified_sync.log",
+      "size_bytes": 7370,
+      "sha256": "0edc6a28604d56d384d9d09c66d7f597a3957968047c64966eb52208b287da3f"
+    },
+    "work-conserving-active-gap-test-data/device-pool-validation.json": {
+      "original_path": "work-conserving-active-gap-test-data/device-pool-validation.json",
+      "size_bytes": 205,
+      "sha256": "b6218478bccc301bbb4cc512ae301de40c4a4ac48527bbe41bd7f3a1583b4a06"
+    },
+    "work-conserving-active-gap-test-data/early-completed-validation.json": {
+      "original_path": "work-conserving-active-gap-test-data/early-completed-validation.json",
+      "size_bytes": 250,
+      "sha256": "516a4018249c9121746bebab8adeca75676b70d77fe374eda0b955e2d8707512"
+    },
+    "work-conserving-active-gap-test-data/validation.json": {
+      "original_path": "work-conserving-active-gap-test-data/validation.json",
+      "size_bytes": 765,
+      "sha256": "43f639bab1cf340db5ef8d3fbd1e7105570bef841d96d05b4bf163eb2364208e"
+    },
+    "work-conserving-gap-test-data/early-completed-validation.json": {
+      "original_path": "work-conserving-gap-test-data/early-completed-validation.json",
+      "size_bytes": 250,
+      "sha256": "516a4018249c9121746bebab8adeca75676b70d77fe374eda0b955e2d8707512"
+    },
+    "work-conserving-gap-test-data/validation.json": {
+      "original_path": "work-conserving-gap-test-data/validation.json",
+      "size_bytes": 747,
+      "sha256": "7aaeba7e8944bb32f51ce1fbe0c45627915753f977439471d45caf36bf441c12"
+    },
+    "work-conserving-nested-gap-test-data/validation.json": {
+      "original_path": "work-conserving-nested-gap-test-data/validation.json",
+      "size_bytes": 900,
+      "sha256": "42a7419ff67c843a3bafaff84108826a2d31dbe5fe8c19ed694d16db116c86a0"
+    },
+    "work-conserving-test-data/validation.json": {
+      "original_path": "work-conserving-test-data/validation.json",
+      "size_bytes": 1345,
+      "sha256": "8915c22e3c41d5ecfd7327af84fcaf0a195a451c217d0db344e6837cd81e72a6"
+    },
+    "zero-lengths-a18-validation.json": {
+      "original_path": "zero-lengths-a18-validation.json",
+      "size_bytes": 463,
+      "sha256": "a65d6fedb3c8170c49d7a4a3143311b8a21fecea822a168dad0146314df5f72c"
+    },
+    "zero-lengths-candidate-validation.json": {
+      "original_path": "zero-lengths-candidate-validation.json",
+      "size_bytes": 1052,
+      "sha256": "07472fd36c84040b17abb9edacf7d9671e90dbb66b61a8b2d68ec62d7b0c57c2"
+    },
+    "zero-lengths-device-validation.json": {
+      "original_path": "zero-lengths-device-validation.json",
+      "size_bytes": 590,
+      "sha256": "93a20866131e2857275697fb1ac21abaafae5204fb56dac1b7cffe6fd3942814"
+    },
+    "zero-lengths-reverse-validation.json": {
+      "original_path": "zero-lengths-reverse-validation.json",
+      "size_bytes": 1055,
+      "sha256": "3466f277db1710508fd64f6dfc6c97ea9e8ce9c05616b345c107c3fadf50f602"
+    }
+  },
+  "unavailable_references": [
+    "shared-pair-test-data/runtime-candidate-validation.json"
+  ],
+  "note": "An unavailable historical reference is not asserted to have been rerun or replaced."
+}

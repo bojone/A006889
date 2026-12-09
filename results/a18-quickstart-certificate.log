@@ -1,0 +1,18 @@
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /mnt/moonfs/sujianlin-m4/sci/2power/a006889/build
+Consolidate compiler generated dependencies of target twozeros
+Consolidate compiler generated dependencies of target twozeros_direct
+Consolidate compiler generated dependencies of target twozeros_a18
+Consolidate compiler generated dependencies of target twozeros_gpu
+[ 37%] Built target twozeros
+[ 75%] Built target twozeros_a18
+[ 75%] Built target twozeros_direct
+[100%] Built target twozeros_gpu
+compact result metadata verified; no large checkpoint was read
+certificate evaluated in 40.6535 s
+true
+small_certificate_cases_passed 10
+python_reference_cases_passed 2
+a18_certificate_passed
+quick_verification_passed

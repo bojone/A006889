@@ -1,0 +1,17 @@
+{
+  "state": "rejected_instruction_cost",
+  "base9_instructions_per_limb": 40,
+  "base18_instructions_per_limb": 88,
+  "base9_wide_u32_per_limb": 2,
+  "base18_wide_u32_per_limb": 6,
+  "normalized_instruction_ratio": 1.1,
+  "normalized_wide_multiply_ratio": 1.5,
+  "base9_registers": 12,
+  "base18_registers": 20,
+  "arithmetic_model": "base18-arithmetic-model-validation.json",
+  "source": "base18-candidate/base18_micro.cu",
+  "gpu_executed": false,
+  "full_kernel_built": false,
+  "recommendation": "do_not_build_full_base18_kernel",
+  "production_modified": false
+}

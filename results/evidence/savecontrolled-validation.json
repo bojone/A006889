@@ -1,0 +1,59 @@
+{
+  "state": "passed_controlled_delay_gate",
+  "source_exponent": 99378809984,
+  "end_exponent": 99381329984,
+  "iterations_per_scan": 60000,
+  "checkpoint_interval": 30000,
+  "rebalance_interval": 30000,
+  "results": {
+    "reference": {
+      "iterations": 60000,
+      "search_seconds": 123.126,
+      "iterations_per_second": 487.30568685736563,
+      "save_seconds": [
+        29.586504,
+        39.204168
+      ],
+      "candidate_binary_sha256": "c0e3ef94bcc71b8fbe55e9a561d3c41303890cd44daa6cbafd1d289393f07a39"
+    },
+    "overlap_positions": [
+      [
+        202,
+        267
+      ],
+      [
+        401,
+        466
+      ]
+    ],
+    "candidate": {
+      "iterations": 60000,
+      "search_seconds": 111.413,
+      "iterations_per_second": 538.5367955265543,
+      "save_seconds": [
+        67.857129,
+        13.257986
+      ],
+      "candidate_binary_sha256": "c070a41399307097d165f2cc908b1ef526ef32cdb86d8e7233776cef1e6a3ce8"
+    }
+  },
+  "speedup": 1.1051313581000424,
+  "probe_order": [
+    "reference",
+    "candidate"
+  ],
+  "speed_gate_exclusive": 1.005,
+  "final_checkpoint_byte_identical": true,
+  "independent_inspections_per_checkpoint": 2,
+  "no_candidate_found": true,
+  "save_rebalance_overlap": true,
+  "ordinary_and_forced_validation": "saveoverlap-test-data/validation.json",
+  "delayed_save_order_validation": "saveoverlap-delay-test-data/validation.json",
+  "production_adopted": false,
+  "production_modified": false,
+  "controlled_delay_ms": 5000,
+  "raw_disk_forward_validation": "saveoverlap-validation.json",
+  "raw_disk_reverse_validation": "saveoverlapreverse-validation.json",
+  "production_candidate_binary_sha256": "993772658160413e1d57c2dc84b5a75868f602292ea1b04b4a935b1d0d28d547",
+  "production_reference_binary_sha256": "cee94034be6dc47cef3b1c9ff3b061f5afaf86298f14f798d547685bc022fa67"
+}

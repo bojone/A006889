@@ -1,0 +1,670 @@
+no run of 21 zeros found
+exponent=107848163480 limbs=3607281354 digits=32465532185
+no run of 21 zeros found
+exponent=107848163480 limbs=3607281354 digits=32465532185
+Traceback (most recent call last):
+  File "/mnt/moonfs/sujianlin-m4/sci/2power/watch_third_checkpoint.py", line 82, in <module>
+    main()
+  File "/mnt/moonfs/sujianlin-m4/sci/2power/watch_third_checkpoint.py", line 67, in main
+    key, changed = poll(last)
+                   ^^^^^^^^^^
+  File "/mnt/moonfs/sujianlin-m4/sci/2power/watch_third_checkpoint.py", line 44, in poll
+    print(json.dumps({'state': 'checkpoint_independently_reconfirmed', 'checkpoint': name,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/json/__init__.py", line 234, in dumps
+    return cls(
+           ^^^^
+TypeError: JSONEncoder.__init__() got an unexpected keyword argument 'flush'
+no run of 21 zeros found
+exponent=107848163480 limbs=3607281354 digits=32465532185
+no run of 21 zeros found
+exponent=107848163480 limbs=3607281354 digits=32465532185
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 107848163480, "limbs": 3607281354, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T05:11:22Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=107898563480 limbs=3608967122 digits=32480704097
+no run of 21 zeros found
+exponent=107898563480 limbs=3608967122 digits=32480704097
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 107898563480, "limbs": 3608967122, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T05:21:33Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=107948963480 limbs=3610652890 digits=32495876009
+no run of 21 zeros found
+exponent=107948963480 limbs=3610652890 digits=32495876009
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 107948963480, "limbs": 3610652890, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T05:36:33Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=107999363480 limbs=3612338658 digits=32511047921
+no run of 21 zeros found
+exponent=107999363480 limbs=3612338658 digits=32511047921
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 107999363480, "limbs": 3612338658, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T05:52:09Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108049763480 limbs=3614024426 digits=32526219832
+no run of 21 zeros found
+exponent=108049763480 limbs=3614024426 digits=32526219832
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108049763480, "limbs": 3614024426, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T06:08:07Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108100163480 limbs=3615710194 digits=32541391744
+no run of 21 zeros found
+exponent=108100163480 limbs=3615710194 digits=32541391744
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108100163480, "limbs": 3615710194, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T06:23:40Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108150563480 limbs=3617395962 digits=32556563656
+no run of 21 zeros found
+exponent=108150563480 limbs=3617395962 digits=32556563656
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108150563480, "limbs": 3617395962, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T06:38:36Z"}
+waiting for a stable verified checkpoint: production is not in a stable running state
+no run of 21 zeros found
+exponent=108164047832 limbs=3617846984 digits=32560622850
+no run of 21 zeros found
+exponent=108164047832 limbs=3617846984 digits=32560622850
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108164047832, "limbs": 3617846984, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T06:46:53Z"}
+waiting for a stable verified checkpoint: production is not in a stable running state
+no run of 21 zeros found
+exponent=108168923864 limbs=3618010076 digits=32562090682
+no run of 21 zeros found
+exponent=108168923864 limbs=3618010076 digits=32562090682
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108168923864, "limbs": 3618010076, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T06:52:41Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108219323864 limbs=3619695844 digits=32577262594
+no run of 21 zeros found
+exponent=108219323864 limbs=3619695844 digits=32577262594
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108219323864, "limbs": 3619695844, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T07:10:33Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108269723864 limbs=3621381612 digits=32592434506
+no run of 21 zeros found
+exponent=108269723864 limbs=3621381612 digits=32592434506
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108269723864, "limbs": 3621381612, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T07:26:13Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108320123864 limbs=3623067380 digits=32607606418
+no run of 21 zeros found
+exponent=108320123864 limbs=3623067380 digits=32607606418
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108320123864, "limbs": 3623067380, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T07:40:57Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108370523864 limbs=3624753148 digits=32622778329
+no run of 21 zeros found
+exponent=108370523864 limbs=3624753148 digits=32622778329
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108370523864, "limbs": 3624753148, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T07:57:20Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108420923864 limbs=3626438916 digits=32637950241
+no run of 21 zeros found
+exponent=108420923864 limbs=3626438916 digits=32637950241
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108420923864, "limbs": 3626438916, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T08:12:12Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108471323864 limbs=3628124684 digits=32653122153
+no run of 21 zeros found
+exponent=108471323864 limbs=3628124684 digits=32653122153
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108471323864, "limbs": 3628124684, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T08:28:46Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108521723864 limbs=3629810452 digits=32668294065
+no run of 21 zeros found
+exponent=108521723864 limbs=3629810452 digits=32668294065
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108521723864, "limbs": 3629810452, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T08:44:28Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108572123864 limbs=3631496220 digits=32683465977
+no run of 21 zeros found
+exponent=108572123864 limbs=3631496220 digits=32683465977
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108572123864, "limbs": 3631496220, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T08:59:46Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108622523864 limbs=3633181988 digits=32698637888
+no run of 21 zeros found
+exponent=108622523864 limbs=3633181988 digits=32698637888
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108622523864, "limbs": 3633181988, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T09:15:56Z"}
+no run of 21 zeros found
+exponent=108622523864 limbs=3633181988 digits=32698637888
+no run of 21 zeros found
+exponent=108622523864 limbs=3633181988 digits=32698637888
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108622523864, "limbs": 3633181988, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T09:22:22Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108672923864 limbs=3634867756 digits=32713809800
+no run of 21 zeros found
+exponent=108672923864 limbs=3634867756 digits=32713809800
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108672923864, "limbs": 3634867756, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T09:31:31Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108723323864 limbs=3636553524 digits=32728981712
+no run of 21 zeros found
+exponent=108723323864 limbs=3636553524 digits=32728981712
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108723323864, "limbs": 3636553524, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T09:47:13Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108773723864 limbs=3638239292 digits=32744153624
+no run of 21 zeros found
+exponent=108773723864 limbs=3638239292 digits=32744153624
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108773723864, "limbs": 3638239292, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T10:03:08Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108824123864 limbs=3639925060 digits=32759325535
+no run of 21 zeros found
+exponent=108824123864 limbs=3639925060 digits=32759325535
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108824123864, "limbs": 3639925060, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T10:18:28Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108874523864 limbs=3641610828 digits=32774497447
+no run of 21 zeros found
+exponent=108874523864 limbs=3641610828 digits=32774497447
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108874523864, "limbs": 3641610828, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T10:34:15Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108924923864 limbs=3643296596 digits=32789669359
+no run of 21 zeros found
+exponent=108924923864 limbs=3643296596 digits=32789669359
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108924923864, "limbs": 3643296596, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T10:49:46Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=108975323864 limbs=3644982364 digits=32804841271
+no run of 21 zeros found
+exponent=108975323864 limbs=3644982364 digits=32804841271
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 108975323864, "limbs": 3644982364, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T11:05:46Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109025723864 limbs=3646668132 digits=32820013183
+no run of 21 zeros found
+exponent=109025723864 limbs=3646668132 digits=32820013183
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109025723864, "limbs": 3646668132, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T11:22:03Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109076123864 limbs=3648353900 digits=32835185094
+no run of 21 zeros found
+exponent=109076123864 limbs=3648353900 digits=32835185094
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109076123864, "limbs": 3648353900, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T11:37:25Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109126523864 limbs=3650039668 digits=32850357006
+no run of 21 zeros found
+exponent=109126523864 limbs=3650039668 digits=32850357006
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109126523864, "limbs": 3650039668, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T11:53:13Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109176923864 limbs=3651725436 digits=32865528918
+no run of 21 zeros found
+exponent=109176923864 limbs=3651725436 digits=32865528918
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109176923864, "limbs": 3651725436, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T12:08:46Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109227323864 limbs=3653411204 digits=32880700830
+no run of 21 zeros found
+exponent=109227323864 limbs=3653411204 digits=32880700830
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109227323864, "limbs": 3653411204, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T12:24:09Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109277723864 limbs=3655096972 digits=32895872741
+no run of 21 zeros found
+exponent=109277723864 limbs=3655096972 digits=32895872741
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109277723864, "limbs": 3655096972, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T12:40:30Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109328123864 limbs=3656782740 digits=32911044653
+no run of 21 zeros found
+exponent=109328123864 limbs=3656782740 digits=32911044653
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109328123864, "limbs": 3656782740, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T12:56:31Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109378523864 limbs=3658468508 digits=32926216565
+no run of 21 zeros found
+exponent=109378523864 limbs=3658468508 digits=32926216565
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109378523864, "limbs": 3658468508, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T13:12:07Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109428923864 limbs=3660154276 digits=32941388477
+no run of 21 zeros found
+exponent=109428923864 limbs=3660154276 digits=32941388477
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109428923864, "limbs": 3660154276, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T13:27:44Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109479323864 limbs=3661840044 digits=32956560389
+no run of 21 zeros found
+exponent=109479323864 limbs=3661840044 digits=32956560389
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109479323864, "limbs": 3661840044, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T13:43:59Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109529723864 limbs=3663525812 digits=32971732300
+no run of 21 zeros found
+exponent=109529723864 limbs=3663525812 digits=32971732300
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109529723864, "limbs": 3663525812, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T13:59:11Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109580123864 limbs=3665211580 digits=32986904212
+no run of 21 zeros found
+exponent=109580123864 limbs=3665211580 digits=32986904212
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109580123864, "limbs": 3665211580, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T14:15:49Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109630523864 limbs=3666897348 digits=33002076124
+no run of 21 zeros found
+exponent=109630523864 limbs=3666897348 digits=33002076124
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109630523864, "limbs": 3666897348, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T14:31:11Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109680923864 limbs=3668583116 digits=33017248036
+no run of 21 zeros found
+exponent=109680923864 limbs=3668583116 digits=33017248036
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109680923864, "limbs": 3668583116, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T14:46:50Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109731323864 limbs=3670268883 digits=33032419947
+no run of 21 zeros found
+exponent=109731323864 limbs=3670268883 digits=33032419947
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109731323864, "limbs": 3670268883, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T15:02:39Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109781723864 limbs=3671954651 digits=33047591859
+no run of 21 zeros found
+exponent=109781723864 limbs=3671954651 digits=33047591859
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109781723864, "limbs": 3671954651, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T15:18:33Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109832123864 limbs=3673640419 digits=33062763771
+no run of 21 zeros found
+exponent=109832123864 limbs=3673640419 digits=33062763771
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109832123864, "limbs": 3673640419, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T15:34:26Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109882523864 limbs=3675326187 digits=33077935683
+no run of 21 zeros found
+exponent=109882523864 limbs=3675326187 digits=33077935683
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109882523864, "limbs": 3675326187, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T15:50:10Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109932923864 limbs=3677011955 digits=33093107595
+no run of 21 zeros found
+exponent=109932923864 limbs=3677011955 digits=33093107595
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109932923864, "limbs": 3677011955, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T16:06:34Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=109983323864 limbs=3678697723 digits=33108279506
+no run of 21 zeros found
+exponent=109983323864 limbs=3678697723 digits=33108279506
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 109983323864, "limbs": 3678697723, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T16:22:15Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110033723864 limbs=3680383491 digits=33123451418
+no run of 21 zeros found
+exponent=110033723864 limbs=3680383491 digits=33123451418
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110033723864, "limbs": 3680383491, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T16:38:01Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110084123864 limbs=3682069259 digits=33138623330
+no run of 21 zeros found
+exponent=110084123864 limbs=3682069259 digits=33138623330
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110084123864, "limbs": 3682069259, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T16:53:57Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110134523864 limbs=3683755027 digits=33153795242
+no run of 21 zeros found
+exponent=110134523864 limbs=3683755027 digits=33153795242
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110134523864, "limbs": 3683755027, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T17:10:16Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110184923864 limbs=3685440795 digits=33168967154
+no run of 21 zeros found
+exponent=110184923864 limbs=3685440795 digits=33168967154
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110184923864, "limbs": 3685440795, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T17:26:12Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110235323864 limbs=3687126563 digits=33184139065
+no run of 21 zeros found
+exponent=110235323864 limbs=3687126563 digits=33184139065
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110235323864, "limbs": 3687126563, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T17:42:13Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110285723864 limbs=3688812331 digits=33199310977
+no run of 21 zeros found
+exponent=110285723864 limbs=3688812331 digits=33199310977
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110285723864, "limbs": 3688812331, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T17:58:52Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110336123864 limbs=3690498099 digits=33214482889
+no run of 21 zeros found
+exponent=110336123864 limbs=3690498099 digits=33214482889
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110336123864, "limbs": 3690498099, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T18:14:33Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110386523864 limbs=3692183867 digits=33229654801
+no run of 21 zeros found
+exponent=110386523864 limbs=3692183867 digits=33229654801
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110386523864, "limbs": 3692183867, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T18:29:55Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110436923864 limbs=3693869635 digits=33244826712
+no run of 21 zeros found
+exponent=110436923864 limbs=3693869635 digits=33244826712
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110436923864, "limbs": 3693869635, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T18:45:46Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110487323864 limbs=3695555403 digits=33259998624
+no run of 21 zeros found
+exponent=110487323864 limbs=3695555403 digits=33259998624
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110487323864, "limbs": 3695555403, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T19:02:39Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110537723864 limbs=3697241171 digits=33275170536
+no run of 21 zeros found
+exponent=110537723864 limbs=3697241171 digits=33275170536
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110537723864, "limbs": 3697241171, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T19:18:05Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110588123864 limbs=3698926939 digits=33290342448
+no run of 21 zeros found
+exponent=110588123864 limbs=3698926939 digits=33290342448
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110588123864, "limbs": 3698926939, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T19:34:23Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110638523864 limbs=3700612707 digits=33305514360
+no run of 21 zeros found
+exponent=110638523864 limbs=3700612707 digits=33305514360
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110638523864, "limbs": 3700612707, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T19:49:45Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110688923864 limbs=3702298475 digits=33320686271
+no run of 21 zeros found
+exponent=110688923864 limbs=3702298475 digits=33320686271
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110688923864, "limbs": 3702298475, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T20:06:26Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110739323864 limbs=3703984243 digits=33335858183
+no run of 21 zeros found
+exponent=110739323864 limbs=3703984243 digits=33335858183
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110739323864, "limbs": 3703984243, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T20:21:59Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110789723864 limbs=3705670011 digits=33351030095
+no run of 21 zeros found
+exponent=110789723864 limbs=3705670011 digits=33351030095
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110789723864, "limbs": 3705670011, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T20:38:31Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110840123864 limbs=3707355779 digits=33366202007
+no run of 21 zeros found
+exponent=110840123864 limbs=3707355779 digits=33366202007
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110840123864, "limbs": 3707355779, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T20:54:10Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110890523864 limbs=3709041547 digits=33381373918
+no run of 21 zeros found
+exponent=110890523864 limbs=3709041547 digits=33381373918
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110890523864, "limbs": 3709041547, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T21:10:55Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110940923864 limbs=3710727315 digits=33396545830
+no run of 21 zeros found
+exponent=110940923864 limbs=3710727315 digits=33396545830
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110940923864, "limbs": 3710727315, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T21:26:02Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=110991323864 limbs=3712413083 digits=33411717742
+no run of 21 zeros found
+exponent=110991323864 limbs=3712413083 digits=33411717742
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 110991323864, "limbs": 3712413083, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T21:42:12Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111041723864 limbs=3714098851 digits=33426889654
+no run of 21 zeros found
+exponent=111041723864 limbs=3714098851 digits=33426889654
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111041723864, "limbs": 3714098851, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T21:59:05Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111092123864 limbs=3715784619 digits=33442061566
+no run of 21 zeros found
+exponent=111092123864 limbs=3715784619 digits=33442061566
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111092123864, "limbs": 3715784619, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T22:14:23Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111142523864 limbs=3717470387 digits=33457233477
+no run of 21 zeros found
+exponent=111142523864 limbs=3717470387 digits=33457233477
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111142523864, "limbs": 3717470387, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T22:31:26Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111192923864 limbs=3719156155 digits=33472405389
+no run of 21 zeros found
+exponent=111192923864 limbs=3719156155 digits=33472405389
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111192923864, "limbs": 3719156155, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T22:46:55Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111243323864 limbs=3720841923 digits=33487577301
+no run of 21 zeros found
+exponent=111243323864 limbs=3720841923 digits=33487577301
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111243323864, "limbs": 3720841923, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T23:03:20Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+Traceback (most recent call last):
+  File "/mnt/moonfs/sujianlin-m4/sci/2power/watch_third_checkpoint.py", line 82, in <module>
+    main()
+  File "/mnt/moonfs/sujianlin-m4/sci/2power/watch_third_checkpoint.py", line 67, in main
+    key, changed = poll(last)
+                   ^^^^^^^^^^
+  File "/mnt/moonfs/sujianlin-m4/sci/2power/watch_third_checkpoint.py", line 16, in poll
+    production = json.loads(Path('shared600-production.json').read_text())
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.12/pathlib.py", line 1028, in read_text
+    return f.read()
+           ^^^^^^^^
+OSError: [Errno 116] Stale file handle
+no run of 21 zeros found
+exponent=111293723864 limbs=3722527691 digits=33502749213
+no run of 21 zeros found
+exponent=111293723864 limbs=3722527691 digits=33502749213
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111293723864, "limbs": 3722527691, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T23:24:00Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111344123864 limbs=3724213459 digits=33517921124
+no run of 21 zeros found
+exponent=111344123864 limbs=3724213459 digits=33517921124
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111344123864, "limbs": 3724213459, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T23:35:40Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111394523864 limbs=3725899227 digits=33533093036
+no run of 21 zeros found
+exponent=111394523864 limbs=3725899227 digits=33533093036
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111394523864, "limbs": 3725899227, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-05T23:51:30Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111444923864 limbs=3727584995 digits=33548264948
+no run of 21 zeros found
+exponent=111444923864 limbs=3727584995 digits=33548264948
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111444923864, "limbs": 3727584995, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T00:07:14Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111495323864 limbs=3729270763 digits=33563436860
+no run of 21 zeros found
+exponent=111495323864 limbs=3729270763 digits=33563436860
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111495323864, "limbs": 3729270763, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T00:23:09Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111545723864 limbs=3730956531 digits=33578608772
+no run of 21 zeros found
+exponent=111545723864 limbs=3730956531 digits=33578608772
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111545723864, "limbs": 3730956531, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T00:39:51Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111596123864 limbs=3732642299 digits=33593780683
+no run of 21 zeros found
+exponent=111596123864 limbs=3732642299 digits=33593780683
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111596123864, "limbs": 3732642299, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T00:55:56Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111646523864 limbs=3734328067 digits=33608952595
+no run of 21 zeros found
+exponent=111646523864 limbs=3734328067 digits=33608952595
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111646523864, "limbs": 3734328067, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T01:11:49Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111696923864 limbs=3736013835 digits=33624124507
+no run of 21 zeros found
+exponent=111696923864 limbs=3736013835 digits=33624124507
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111696923864, "limbs": 3736013835, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T01:28:21Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111747323864 limbs=3737699603 digits=33639296419
+no run of 21 zeros found
+exponent=111747323864 limbs=3737699603 digits=33639296419
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111747323864, "limbs": 3737699603, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T01:44:21Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111797723864 limbs=3739385371 digits=33654468331
+no run of 21 zeros found
+exponent=111797723864 limbs=3739385371 digits=33654468331
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111797723864, "limbs": 3739385371, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T02:00:30Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111848123864 limbs=3741071138 digits=33669640242
+no run of 21 zeros found
+exponent=111848123864 limbs=3741071138 digits=33669640242
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111848123864, "limbs": 3741071138, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T02:16:39Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111898523864 limbs=3742756906 digits=33684812154
+no run of 21 zeros found
+exponent=111898523864 limbs=3742756906 digits=33684812154
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111898523864, "limbs": 3742756906, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T02:32:52Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111948923864 limbs=3744442674 digits=33699984066
+no run of 21 zeros found
+exponent=111948923864 limbs=3744442674 digits=33699984066
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111948923864, "limbs": 3744442674, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T02:49:00Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=111999323864 limbs=3746128442 digits=33715155978
+no run of 21 zeros found
+exponent=111999323864 limbs=3746128442 digits=33715155978
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 111999323864, "limbs": 3746128442, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T03:05:23Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112049723864 limbs=3747814210 digits=33730327889
+no run of 21 zeros found
+exponent=112049723864 limbs=3747814210 digits=33730327889
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112049723864, "limbs": 3747814210, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T03:21:38Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112100123864 limbs=3749499978 digits=33745499801
+no run of 21 zeros found
+exponent=112100123864 limbs=3749499978 digits=33745499801
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112100123864, "limbs": 3749499978, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T03:37:54Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112150523864 limbs=3751185746 digits=33760671713
+no run of 21 zeros found
+exponent=112150523864 limbs=3751185746 digits=33760671713
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112150523864, "limbs": 3751185746, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T03:53:45Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112200923864 limbs=3752871514 digits=33775843625
+no run of 21 zeros found
+exponent=112200923864 limbs=3752871514 digits=33775843625
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112200923864, "limbs": 3752871514, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T04:10:14Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112251323864 limbs=3754557282 digits=33791015537
+no run of 21 zeros found
+exponent=112251323864 limbs=3754557282 digits=33791015537
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112251323864, "limbs": 3754557282, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T04:26:36Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112301723864 limbs=3756243050 digits=33806187448
+no run of 21 zeros found
+exponent=112301723864 limbs=3756243050 digits=33806187448
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112301723864, "limbs": 3756243050, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T04:42:57Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112352123864 limbs=3757928818 digits=33821359360
+no run of 21 zeros found
+exponent=112352123864 limbs=3757928818 digits=33821359360
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112352123864, "limbs": 3757928818, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T04:58:16Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112402523864 limbs=3759614586 digits=33836531272
+no run of 21 zeros found
+exponent=112402523864 limbs=3759614586 digits=33836531272
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112402523864, "limbs": 3759614586, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T05:14:54Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112452923864 limbs=3761300354 digits=33851703184
+no run of 21 zeros found
+exponent=112452923864 limbs=3761300354 digits=33851703184
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112452923864, "limbs": 3761300354, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T05:31:35Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112503323864 limbs=3762986122 digits=33866875095
+no run of 21 zeros found
+exponent=112503323864 limbs=3762986122 digits=33866875095
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112503323864, "limbs": 3762986122, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T05:48:02Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112553723864 limbs=3764671890 digits=33882047007
+no run of 21 zeros found
+exponent=112553723864 limbs=3764671890 digits=33882047007
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112553723864, "limbs": 3764671890, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T06:04:18Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112604123864 limbs=3766357658 digits=33897218919
+no run of 21 zeros found
+exponent=112604123864 limbs=3766357658 digits=33897218919
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112604123864, "limbs": 3766357658, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T06:20:24Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112654523864 limbs=3768043426 digits=33912390831
+no run of 21 zeros found
+exponent=112654523864 limbs=3768043426 digits=33912390831
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112654523864, "limbs": 3768043426, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T06:36:45Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112704923864 limbs=3769729194 digits=33927562743
+no run of 21 zeros found
+exponent=112704923864 limbs=3769729194 digits=33927562743
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112704923864, "limbs": 3769729194, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T06:52:57Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112755323864 limbs=3771414962 digits=33942734654
+no run of 21 zeros found
+exponent=112755323864 limbs=3771414962 digits=33942734654
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112755323864, "limbs": 3771414962, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T07:09:25Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112805723864 limbs=3773100730 digits=33957906566
+no run of 21 zeros found
+exponent=112805723864 limbs=3773100730 digits=33957906566
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112805723864, "limbs": 3773100730, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T07:25:50Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112856123864 limbs=3774786498 digits=33973078478
+no run of 21 zeros found
+exponent=112856123864 limbs=3774786498 digits=33973078478
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112856123864, "limbs": 3774786498, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T07:41:44Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112906523864 limbs=3776472266 digits=33988250390
+no run of 21 zeros found
+exponent=112906523864 limbs=3776472266 digits=33988250390
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112906523864, "limbs": 3776472266, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T07:58:16Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=112956923864 limbs=3778158034 digits=34003422301
+no run of 21 zeros found
+exponent=112956923864 limbs=3778158034 digits=34003422301
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 112956923864, "limbs": 3778158034, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T08:14:28Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=113007323864 limbs=3779843802 digits=34018594213
+no run of 21 zeros found
+exponent=113007323864 limbs=3779843802 digits=34018594213
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 113007323864, "limbs": 3779843802, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T08:30:51Z"}
+waiting for a stable verified checkpoint: verified record is not aligned with its checkpoint
+no run of 21 zeros found
+exponent=113057723864 limbs=3781529570 digits=34033766125
+no run of 21 zeros found
+exponent=113057723864 limbs=3781529570 digits=34033766125
+{"state": "checkpoint_independently_reconfirmed", "checkpoint": "convert100.chk", "exponent": 113057723864, "limbs": 3781529570, "previous_independent_inspections": 2, "additional_independent_inspection": true, "no_candidate_found": true, "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3", "timestamp": "2026-12-06T08:47:35Z"}

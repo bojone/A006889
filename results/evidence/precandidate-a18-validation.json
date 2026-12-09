@@ -1,0 +1,17 @@
+{
+  "state": "passed",
+  "target": 18,
+  "exponent": 4627233991,
+  "zero_position": 7346572,
+  "run_length": 18,
+  "candidate_binary_sha256": "9f96ea54c030ae6833e9c693f84aa06d718ed207278c0665051aa7530f63c7f8",
+  "hit_log": "a18-precandidate-valid.log",
+  "hit_file_byte_identical": true,
+  "reference_hit_file": "a18-short-odd.chk.found",
+  "cpu_certificate": true,
+  "compact_third_history": true,
+  "production_adopted": false,
+  "production_modified": false,
+  "precomputed_candidates": true,
+  "batch_blocks_per_sm": 6
+}

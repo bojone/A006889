@@ -1,0 +1,147 @@
+{
+  "state": "measured",
+  "method": "adjacent 60-second iteration differences",
+  "third_pid": 538675,
+  "third_start_time": 3497208512,
+  "two_stream_samples": {
+    "0": [
+      {
+        "from_elapsed": 600,
+        "to_elapsed": 660,
+        "iterations": 63872,
+        "iterations_per_second": 1064.5333333333333,
+        "backtracks": 0
+      },
+      {
+        "from_elapsed": 660,
+        "to_elapsed": 720,
+        "iterations": 64096,
+        "iterations_per_second": 1068.2666666666667,
+        "backtracks": 0
+      },
+      {
+        "from_elapsed": 720,
+        "to_elapsed": 780,
+        "iterations": 60608,
+        "iterations_per_second": 1010.1333333333333,
+        "backtracks": 0
+      }
+    ],
+    "1": [
+      {
+        "from_elapsed": 600,
+        "to_elapsed": 660,
+        "iterations": 54288,
+        "iterations_per_second": 904.8,
+        "backtracks": 0
+      },
+      {
+        "from_elapsed": 660,
+        "to_elapsed": 720,
+        "iterations": 54336,
+        "iterations_per_second": 905.6,
+        "backtracks": 0
+      },
+      {
+        "from_elapsed": 720,
+        "to_elapsed": 780,
+        "iterations": 57424,
+        "iterations_per_second": 957.0666666666667,
+        "backtracks": 0
+      }
+    ]
+  },
+  "three_stream_samples": {
+    "0": [
+      {
+        "from_elapsed": 840,
+        "to_elapsed": 900,
+        "iterations": 41952,
+        "iterations_per_second": 699.2,
+        "backtracks": 0
+      },
+      {
+        "from_elapsed": 900,
+        "to_elapsed": 960,
+        "iterations": 43488,
+        "iterations_per_second": 724.8,
+        "backtracks": 0
+      },
+      {
+        "from_elapsed": 960,
+        "to_elapsed": 1020,
+        "iterations": 41456,
+        "iterations_per_second": 690.9333333333333,
+        "backtracks": 0
+      }
+    ],
+    "1": [
+      {
+        "from_elapsed": 840,
+        "to_elapsed": 900,
+        "iterations": 31744,
+        "iterations_per_second": 529.0666666666667,
+        "backtracks": 0
+      },
+      {
+        "from_elapsed": 900,
+        "to_elapsed": 960,
+        "iterations": 35872,
+        "iterations_per_second": 597.8666666666667,
+        "backtracks": 0
+      },
+      {
+        "from_elapsed": 960,
+        "to_elapsed": 1020,
+        "iterations": 35936,
+        "iterations_per_second": 598.9333333333333,
+        "backtracks": 0
+      }
+    ],
+    "2": [
+      {
+        "from_elapsed": 840,
+        "to_elapsed": 900,
+        "iterations": 32608,
+        "iterations_per_second": 543.4666666666667,
+        "backtracks": 0
+      },
+      {
+        "from_elapsed": 900,
+        "to_elapsed": 960,
+        "iterations": 31104,
+        "iterations_per_second": 518.4,
+        "backtracks": 0
+      },
+      {
+        "from_elapsed": 960,
+        "to_elapsed": 1020,
+        "iterations": 31040,
+        "iterations_per_second": 517.3333333333334,
+        "backtracks": 0
+      }
+    ]
+  },
+  "median_instantaneous_rates": {
+    "two_streams": {
+      "0": 1064.5333333333333,
+      "1": 905.6
+    },
+    "three_streams": {
+      "0": 699.2,
+      "1": 597.8666666666667,
+      "2": 518.4
+    }
+  },
+  "two_stream_total": 1970.1333333333332,
+  "three_stream_total": 1815.4666666666667,
+  "three_over_two_ratio": 0.9214943151055767,
+  "recommendation": "do_not_adopt",
+  "third_checkpoint": [
+    60186857504,
+    2013116606
+  ],
+  "original_probe_issue": "cumulative process averages were used as instantaneous rates",
+  "checkpoint_writes_by_probe": false,
+  "production_manager_pid": 538605
+}

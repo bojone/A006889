@@ -1,0 +1,29 @@
+{
+  "state": "static_passed_long_scan_pending",
+  "candidate": "occupancy7-sync-candidate/twozeros_occupancy7_sync",
+  "candidate_binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "reference_binary_sha256": "e9b8f48480ae128a60dd26e8bd1562e303d53da2accc5570e09abab4481551b7",
+  "cpu_model": "earlycarry-model-validation.json",
+  "kernel_unit_cases": [
+    -1,
+    0,
+    1,
+    3,
+    7,
+    15
+  ],
+  "kernel_unit_passed": true,
+  "kernel_unit_validation": "occupancy7-kernel-unit-validation.json",
+  "ordinary_cpu_byte_identical": true,
+  "forced_backtrack_cpu_byte_identical": true,
+  "independent_inspections_per_checkpoint": 2,
+  "pipeline_slots": 2,
+  "save_rebalance_overlap": true,
+  "compiler_occupancy_target": 7,
+  "block_step_sync": true,
+  "hotfix_sync": true,
+  "register_tail": 0,
+  "production_adopted": false,
+  "production_modified": false,
+  "prepass": "last_chunk_per_tile"
+}

@@ -1,0 +1,56 @@
+{
+  "state": "rejected_below_checkpoint_overlap_gate",
+  "source_exponent": 99372235808,
+  "end_exponent": 99374755808,
+  "iterations_per_scan": 60000,
+  "checkpoint_interval": 30000,
+  "rebalance_interval": 30000,
+  "results": {
+    "overlap_positions": [
+      [
+        202,
+        267
+      ],
+      [
+        401,
+        466
+      ]
+    ],
+    "candidate": {
+      "iterations": 60000,
+      "search_seconds": 120.197,
+      "iterations_per_second": 499.1805119928118,
+      "save_seconds": [
+        12.795665,
+        64.131572
+      ],
+      "candidate_binary_sha256": "a472829b5ffa3f442b292806e9fab8fe0fee49c24c6828df8979e36dc06a7bdc"
+    },
+    "reference": {
+      "iterations": 60000,
+      "search_seconds": 96.6933,
+      "iterations_per_second": 620.518691574287,
+      "save_seconds": [
+        23.865989,
+        18.32217
+      ],
+      "candidate_binary_sha256": "4a302699877e0f984a94feb3dfd0a8500cc16bedcfd801b217a6798b3fe57b41"
+    }
+  },
+  "speedup": 0.8044568500045758,
+  "probe_order": [
+    "candidate",
+    "reference"
+  ],
+  "speed_gate_exclusive": 1.005,
+  "final_checkpoint_byte_identical": true,
+  "independent_inspections_per_checkpoint": 2,
+  "no_candidate_found": true,
+  "save_rebalance_overlap": true,
+  "ordinary_and_forced_validation": "saveoverlap-test-data/validation.json",
+  "delayed_save_order_validation": "saveoverlap-delay-test-data/validation.json",
+  "production_adopted": false,
+  "production_modified": false,
+  "production_candidate_binary_sha256": "993772658160413e1d57c2dc84b5a75868f602292ea1b04b4a935b1d0d28d547",
+  "production_reference_binary_sha256": "cee94034be6dc47cef3b1c9ff3b061f5afaf86298f14f798d547685bc022fa67"
+}

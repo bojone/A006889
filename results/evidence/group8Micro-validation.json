@@ -1,0 +1,23 @@
+{
+  "state": "rejected_micro_speed_gate",
+  "micro_only": true,
+  "baseline_median_ms": 1.688928,
+  "candidate_median_ms": 2.828224,
+  "speedup": 0.597169122,
+  "speed_gate_exclusive": 1.05,
+  "gpu_correctness_passed": true,
+  "random_and_all_nines_cases": true,
+  "incoming_values": [
+    0,
+    2199023255552,
+    4398046511104
+  ],
+  "exact_model": "group-carry-model-validation.json",
+  "candidate_binary_sha256": "cfd093febef2cfa191b1cce11bb852a1b9ddd032120d6391e7aaf8c5f5926e2f",
+  "reference_binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "baseline_stack_bytes": 0,
+  "candidate_stack_bytes": 0,
+  "production_adopted": false,
+  "production_modified": false,
+  "recommendation": "do_not_integrate"
+}

@@ -1,0 +1,843 @@
+{
+  "state": "passed",
+  "start": 99279751136,
+  "second_origin": 100064857208,
+  "source": "/mnt/moonfs/sujianlin-m4/sci/2power/convert80-pre-warpskip.chk",
+  "origin_validation": "warpcarry-audit-origin-validation.json",
+  "second_origin_source": "/mnt/moonfs/sujianlin-m4/sci/2power/warpcarry-audit-second-origin.chk",
+  "stride": 42,
+  "second_origin_record": "prefix-adoption-105792457016.json",
+  "end_exponent": 105960151256,
+  "binary": "/mnt/moonfs/sujianlin-m4/sci/2power/earlycarry-sync-candidate/twozeros_earlycarry_sync",
+  "binary_sha256": "e9b8f48480ae128a60dd26e8bd1562e303d53da2accc5570e09abab4481551b7",
+  "hotfix_sync": true,
+  "block_step_sync": true,
+  "segments": [
+    {
+      "end": 99380729888,
+      "reference": "/mnt/moonfs/sujianlin-m4/sci/2power/convert80-pre-saveoverlap.chk",
+      "checkpoint_byte_identical": true
+    },
+    {
+      "end": 100055016704,
+      "reference": "/mnt/moonfs/sujianlin-m4/sci/2power/earlyvector-repro.chk",
+      "checkpoint_byte_identical": true
+    },
+    {
+      "end": 100064857472,
+      "reference": "/mnt/moonfs/sujianlin-m4/sci/2power/earlycarry-sync-repro.chk",
+      "checkpoint_byte_identical": true
+    },
+    {
+      "end": 105960151256,
+      "reference": "/mnt/moonfs/sujianlin-m4/sci/2power/warpcarry-audit-frontier.chk",
+      "checkpoint_byte_identical": true
+    }
+  ],
+  "checkpoint_inspections": [
+    {
+      "exponent": 99279751136,
+      "limbs": 3320687006,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 99330151136,
+      "limbs": 3322372774,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 99380729888,
+      "limbs": 3324064521,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 99641881184,
+      "limbs": 3332799452,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 99692281184,
+      "limbs": 3334485220,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 99742681184,
+      "limbs": 3336170988,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 99793081184,
+      "limbs": 3337856756,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 99843481184,
+      "limbs": 3339542524,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 99893881184,
+      "limbs": 3341228292,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 99944281184,
+      "limbs": 3342914060,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 99994681184,
+      "limbs": 3344599828,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100045081184,
+      "limbs": 3346285596,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100055016704,
+      "limbs": 3346617917,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100055016704,
+      "limbs": 3346617917,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100064857472,
+      "limbs": 3346947068,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100064857208,
+      "limbs": 3346947060,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100115257208,
+      "limbs": 3348632828,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100165657208,
+      "limbs": 3350318596,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100216057208,
+      "limbs": 3352004363,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100266457208,
+      "limbs": 3353690131,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100316857208,
+      "limbs": 3355375899,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100367257208,
+      "limbs": 3357061667,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100417657208,
+      "limbs": 3358747435,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100468057208,
+      "limbs": 3360433203,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100518457208,
+      "limbs": 3362118971,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100568857208,
+      "limbs": 3363804739,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100619257208,
+      "limbs": 3365490507,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100669657208,
+      "limbs": 3367176275,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100720057208,
+      "limbs": 3368862043,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100770457208,
+      "limbs": 3370547811,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100820857208,
+      "limbs": 3372233579,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100871257208,
+      "limbs": 3373919347,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100921657208,
+      "limbs": 3375605115,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 100972057208,
+      "limbs": 3377290883,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101022457208,
+      "limbs": 3378976651,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101072857208,
+      "limbs": 3380662419,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101123257208,
+      "limbs": 3382348187,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101173657208,
+      "limbs": 3384033955,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101224057208,
+      "limbs": 3385719723,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101274457208,
+      "limbs": 3387405491,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101324857208,
+      "limbs": 3389091259,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101375257208,
+      "limbs": 3390777027,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101425657208,
+      "limbs": 3392462795,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101476057208,
+      "limbs": 3394148563,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101526457208,
+      "limbs": 3395834331,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101576857208,
+      "limbs": 3397520099,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101627257208,
+      "limbs": 3399205867,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101677657208,
+      "limbs": 3400891635,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101728057208,
+      "limbs": 3402577403,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101778457208,
+      "limbs": 3404263171,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101828857208,
+      "limbs": 3405948939,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101879257208,
+      "limbs": 3407634707,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101929657208,
+      "limbs": 3409320475,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 101980057208,
+      "limbs": 3411006243,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102030457208,
+      "limbs": 3412692011,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102080857208,
+      "limbs": 3414377779,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102131257208,
+      "limbs": 3416063547,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102181657208,
+      "limbs": 3417749315,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102232057208,
+      "limbs": 3419435083,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102282457208,
+      "limbs": 3421120850,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102332857208,
+      "limbs": 3422806618,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102383257208,
+      "limbs": 3424492386,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102433657208,
+      "limbs": 3426178154,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102484057208,
+      "limbs": 3427863922,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102534457208,
+      "limbs": 3429549690,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102584857208,
+      "limbs": 3431235458,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102635257208,
+      "limbs": 3432921226,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102685657208,
+      "limbs": 3434606994,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102736057208,
+      "limbs": 3436292762,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102786457208,
+      "limbs": 3437978530,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102836857208,
+      "limbs": 3439664298,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102887257208,
+      "limbs": 3441350066,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102937657208,
+      "limbs": 3443035834,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 102988057208,
+      "limbs": 3444721602,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103038457208,
+      "limbs": 3446407370,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103088857208,
+      "limbs": 3448093138,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103139257208,
+      "limbs": 3449778906,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103189657208,
+      "limbs": 3451464674,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103240057208,
+      "limbs": 3453150442,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103290457208,
+      "limbs": 3454836210,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103340857208,
+      "limbs": 3456521978,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103391257208,
+      "limbs": 3458207746,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103441657208,
+      "limbs": 3459893514,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103492057208,
+      "limbs": 3461579282,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103542457208,
+      "limbs": 3463265050,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103592857208,
+      "limbs": 3464950818,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103643257208,
+      "limbs": 3466636586,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103693657208,
+      "limbs": 3468322354,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103744057208,
+      "limbs": 3470008122,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103794457208,
+      "limbs": 3471693890,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103844857208,
+      "limbs": 3473379658,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103895257208,
+      "limbs": 3475065426,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103945657208,
+      "limbs": 3476751194,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 103996057208,
+      "limbs": 3478436962,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104046457208,
+      "limbs": 3480122730,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104096857208,
+      "limbs": 3481808498,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104147257208,
+      "limbs": 3483494266,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104197657208,
+      "limbs": 3485180034,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104248057208,
+      "limbs": 3486865802,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104298457208,
+      "limbs": 3488551570,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104348857208,
+      "limbs": 3490237337,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104399257208,
+      "limbs": 3491923105,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104449657208,
+      "limbs": 3493608873,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104500057208,
+      "limbs": 3495294641,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104550457208,
+      "limbs": 3496980409,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104600857208,
+      "limbs": 3498666177,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104651257208,
+      "limbs": 3500351945,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104701657208,
+      "limbs": 3502037713,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104752057208,
+      "limbs": 3503723481,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104802457208,
+      "limbs": 3505409249,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104852857208,
+      "limbs": 3507095017,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104903257208,
+      "limbs": 3508780785,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 104953657208,
+      "limbs": 3510466553,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105004057208,
+      "limbs": 3512152321,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105054457208,
+      "limbs": 3513838089,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105104857208,
+      "limbs": 3515523857,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105155257208,
+      "limbs": 3517209625,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105205657208,
+      "limbs": 3518895393,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105256057208,
+      "limbs": 3520581161,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105306457208,
+      "limbs": 3522266929,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105356857208,
+      "limbs": 3523952697,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105407257208,
+      "limbs": 3525638465,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105457657208,
+      "limbs": 3527324233,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105508057208,
+      "limbs": 3529010001,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105558457208,
+      "limbs": 3530695769,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105608857208,
+      "limbs": 3532381537,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105659257208,
+      "limbs": 3534067305,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105709657208,
+      "limbs": 3535753073,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105760057208,
+      "limbs": 3537438841,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105810457208,
+      "limbs": 3539124609,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105860857208,
+      "limbs": 3540810377,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105911257208,
+      "limbs": 3542496145,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    },
+    {
+      "exponent": 105960151256,
+      "limbs": 3544131542,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    }
+  ],
+  "independent_inspections_per_checkpoint": 2,
+  "inspection_scope": "checkpoint_only",
+  "no_candidate_found": true,
+  "production_checkpoint_unchanged": true,
+  "timestamp": "2026-12-04T18:06:15Z",
+  "production_restored": true
+}

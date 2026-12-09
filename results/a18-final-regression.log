@@ -1,0 +1,6 @@
+tail_threads=256 blocks_per_sm=6
+gpu_backtrack exponent=4627233907 seconds=0.0895816
+graph gpus=2 threads=4 pipeline_slots=2
+batch_threads=256 blocks_per_sm=6
+FOUND exponent=4627233991 zero_position=7346572 run_length=18 context_high_to_low=953926361813000000000000000000538532502922
+certificate: ./twozeros certificate 4627233991 7346572 18

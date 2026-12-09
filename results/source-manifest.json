@@ -1,0 +1,69 @@
+{
+  "original_production": {
+    "binary": "occupancy7-sync-candidate/twozeros_occupancy7_sync",
+    "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+    "packaged_entrypoint": "src/gpu/twozeros_short_exact_third_earlycarry.cu",
+    "source_comparison": {
+      "original_source_directory": "occupancy7-sync-candidate",
+      "files_compared": 22,
+      "byte_identical": true,
+      "scope": "The production entrypoint and all of its recursive CUDA/CPU include dependencies.",
+      "binary_identity": "Compiler options and embedded build metadata may differ; this comparison establishes source identity, not byte-identical binaries."
+    },
+    "source_files_sha256": {
+      "src/gpu/twozeros.cpp": "c18aacb37c7fe0e97432f84e0ec326759c4a8bf21835ec4c27ba43234c710aa4",
+      "src/gpu/twozeros_gpu.cu": "68dd289d4957eb060f221df73319ba004157421288cc537b2c89e2aa244c358d",
+      "src/gpu/twozeros_mgpu.cu": "5f3f8cc306c1051dfbe092d97c1379591fa8e7a45b5ebdb689c5e9a61f4d37c4",
+      "src/gpu/twozeros_micro.cu": "37e18fc73be36939c3391770599d08cea1fdb431da8ca70d8c4b69485c0951d2",
+      "src/gpu/twozeros_async2.cu": "5f10106b9ad80d8403a30a644a770464eff8ed3aff7c8c696bd01635e8d83abe",
+      "src/gpu/twozeros_tail.cu": "cb01fb2e56992bfe841b71f98d6d041ec3cdaacaf7336f39ef856842f7e6aa95",
+      "src/gpu/twozeros_local.cu": "9bc62b0aba0c647f29b2343278151c3dc06b1eb928f0e98c765b59160e1f56f0",
+      "src/gpu/twozeros_shift.cu": "3381b7f0971e66eef23ac934f4169d81afbedc7697c7a87ef15c103308014490",
+      "src/gpu/twozeros_shift42.cu": "9a9f5838358f730062e815542f9cb826d44c508e3298c69dbcc12279dd915366",
+      "src/gpu/twozeros_peer42.cu": "667774a0547942d660b3be1ed6431de3eb0f37c3f92b453cbf2ab371707eef29",
+      "src/gpu/twozeros_group42.cu": "b3a3f3ec005c1660ab9eea500f492354414c3129f51ed21e444ff2637e1ce23a",
+      "src/gpu/twozeros_transpose42.cu": "ddb6a5e311e533a4f8df878b95e9614f980ca8d72c1a27e6373733f56eb8ceee",
+      "src/gpu/twozeros_fused16_t256.cu": "6f18f8ad2e5c5d9cae489af035d87ccdd5770e4d5e821f3906db8aa83a02fdbf",
+      "src/gpu/twozeros_fused16_batchresults.cu": "50e9768393bed6e4c76ace3979ee5042b7cce35a7eb3c6afefc807a4b7972934",
+      "src/gpu/twozeros_early_carry.cuh": "dabd109f9adadb511f1934a5dced9d0297e6c832063e63d0ac5ebd00f165cdbc",
+      "src/gpu/twozeros_packed_history.cuh": "e325b5ce119135c7c71e2aca166a6bcd4a2c8d0096ed74b7aa3f34be5b4fbae4",
+      "src/gpu/twozeros_pair_backtrack.cuh": "bd04df11fa899ea5c6e08a90e90486b29643baeed2bd3e6ebae0ee7c2e7cb859",
+      "src/gpu/twozeros_pair_filter.cuh": "69df135a8b5326302cbbbd3513990ab1d6c56008c305ea31ccf9e2560455b311",
+      "src/gpu/twozeros_pipeline.cuh": "bb77acdfdef5a8e6aef25e9269ef7fad4213945f1e2f9598c0fa977907570959",
+      "src/gpu/twozeros_decimal.cuh": "08e76d0e6d268b17446fe401a07a98acdc587b292387ed4cfa26c53a4d6b1265",
+      "src/gpu/twozeros_short_exact_third_precandidate_historyfix_zerolengths_decimalfix.cu": "71a0de2d2be03032f1c683d8904c4203701d1b1872e5ad434db0bebb61dd23f6",
+      "src/gpu/twozeros_short_exact_third_earlycarry.cu": "6dae45e48e27475b99ea86808bfd9943d4ae3dcf257da7b7614805efd1237fae"
+    }
+  },
+  "original_cpu_verifier": {
+    "binary_sha256": "cb735050b00dbfa04157154f56146e0efd93c54f3d2cf3e2cd8513c289b98a33",
+    "packaged_source": "src/twozeros.cpp",
+    "packaged_source_sha256": "c18aacb37c7fe0e97432f84e0ec326759c4a8bf21835ec4c27ba43234c710aa4",
+    "packaged_source_matches_original": true
+  },
+  "original_direct_remainder_certificate": {
+    "source_sha256": "5c371a1304abe8b30deb23ff0c6fa21d20d5c5f8e73b6ce8ff7bcc1db54b0000",
+    "binary_sha256": "7681f3af7a55e705831e3b72e83e7c9fc9bc4303ed5c59c7fafd945d47232d50",
+    "packaged_source": "src/twozeros_direct.cpp"
+  },
+  "packaged_a18_regression": {
+    "source": "src/gpu/twozeros_a18_earlycarry.cu",
+    "source_sha256": "b101612829d01793f46fd489e2ce0e2042fdc6d9eedf7017d96c72b9ff1fdff4",
+    "binary_sha256": "69ad7881dd948f92458d7395f710569c9fabe32641f5b843afb68a37c9a530be",
+    "candidate_capacity": 16777216,
+    "production_target_unchanged": true
+  },
+  "packaging_notes": [
+    "The production CUDA sources are retained under src/gpu/. The only regression-specific source change is the a18 candidate capacity.",
+    "CMake and shell/Python entry points provide a standalone build instead of relying on the original directory layout.",
+    "make_production_plan.py initializes the canonical a21.chk from the supplied input checkpoint.",
+    "start_production.py writes runtime metadata rather than reusing stale manager PIDs.",
+    "watch_verified_sync.py permits a new workdir without a legacy rescan3-verified-status.json; existing legacy records are still accepted when present.",
+    "watch_third_checkpoint.py includes bounded retries for transient operating-system I/O errors.",
+    "start_production.py preserves prior verification metadata and cleans up its own manager/watchers on startup failures or controlled stops.",
+    "make_production_plan.py checks required binaries before creating a workdir and initializes a21.chk from the input checkpoint.",
+    "start_production.py records the actual thread count and checkpoint interval, and watch_future_checkpoints.py checks that same configuration.",
+    "The Python reference rejects negative exponents/positions and nonpositive run lengths without changing any accepted mathematical case.",
+    "results/evidence/ contains unmodified raw logs, configuration, and validation records from the actual computation; manifest.json is a generated index of those copies."
+  ]
+}

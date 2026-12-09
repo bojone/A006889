@@ -1,0 +1,146 @@
+{
+  "state": "passed",
+  "target": 18,
+  "hit_exponent": 4627233991,
+  "zero_position": 7346572,
+  "run_length": 18,
+  "batch_steps": [
+    {
+      "step": 0,
+      "source_exponent": 4627233949,
+      "end_exponent": 4627234621,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step00/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 1,
+      "source_exponent": 4627233907,
+      "end_exponent": 4627234579,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step01/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 2,
+      "source_exponent": 4627233865,
+      "end_exponent": 4627234537,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step02/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 3,
+      "source_exponent": 4627233823,
+      "end_exponent": 4627234495,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step03/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 4,
+      "source_exponent": 4627233781,
+      "end_exponent": 4627234453,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step04/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 5,
+      "source_exponent": 4627233739,
+      "end_exponent": 4627234411,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step05/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 6,
+      "source_exponent": 4627233697,
+      "end_exponent": 4627234369,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step06/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 7,
+      "source_exponent": 4627233655,
+      "end_exponent": 4627234327,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step07/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 8,
+      "source_exponent": 4627233613,
+      "end_exponent": 4627234285,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step08/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 9,
+      "source_exponent": 4627233571,
+      "end_exponent": 4627234243,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step09/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 10,
+      "source_exponent": 4627233529,
+      "end_exponent": 4627234201,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step10/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 11,
+      "source_exponent": 4627233487,
+      "end_exponent": 4627234159,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step11/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 12,
+      "source_exponent": 4627233445,
+      "end_exponent": 4627234117,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step12/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 13,
+      "source_exponent": 4627233403,
+      "end_exponent": 4627234075,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step13/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 14,
+      "source_exponent": 4627233361,
+      "end_exponent": 4627234033,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step14/candidate.log",
+      "hit_file_byte_identical": true
+    },
+    {
+      "step": 15,
+      "source_exponent": 4627233319,
+      "end_exponent": 4627233991,
+      "hit_exponent": 4627233991,
+      "log": "asyncsave-step-test-data/step15/candidate.log",
+      "hit_file_byte_identical": true
+    }
+  ],
+  "all_16_batch_steps_found": true,
+  "all_hit_files_byte_identical": true,
+  "cpu_certificate": true,
+  "history_back_pointer_fix": true,
+  "merged_filter_steps": 16,
+  "candidate_binary_sha256": "5e233e53026be087e2840027af287419228a76c0796d1e37f9311308a17ac492",
+  "production_modified": false,
+  "gpu_rebalance": true,
+  "physical_group_validation": "device_rebalance_test.cu"
+}

@@ -1,0 +1,29 @@
+{
+  "state": "measured",
+  "source_exponent": 39006181906,
+  "end_exponent": 39033061906,
+  "results": [
+    {
+      "variant": "base",
+      "iterations": 640000,
+      "backtracks": 0,
+      "graph_updates": 1,
+      "search_seconds": 275.5,
+      "iterations_per_second": 2323.049001814882
+    },
+    {
+      "variant": "rebalance600",
+      "iterations": 640000,
+      "backtracks": 0,
+      "graph_updates": 1,
+      "search_seconds": 274.486,
+      "iterations_per_second": 2331.630757124225
+    }
+  ],
+  "byte_identical": true,
+  "speedup": 1.0036941774808188,
+  "independent_inspections_per_checkpoint": 2,
+  "candidate_binary_sha256": "abc6096bb045b0eca64b9d3ba31f44fad512402b44b10d796aa5fa585d84e3c4",
+  "production_checkpoint_unchanged": true,
+  "production_adopted": false
+}

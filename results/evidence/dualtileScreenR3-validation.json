@@ -1,0 +1,73 @@
+{
+  "state": "rejected_below_real8_speed_gate",
+  "source_exponent": 106320485048,
+  "end_exponent": 120000000000,
+  "seconds_per_probe": 30,
+  "results": {
+    "reference": {
+      "iterations": 39232,
+      "backtracks": 0,
+      "search_seconds": 30.0203,
+      "iterations_per_second": 1306.8490321549086,
+      "pipeline_slots": 2
+    },
+    "candidate": {
+      "iterations": 37472,
+      "backtracks": 0,
+      "search_seconds": 30.0247,
+      "iterations_per_second": 1248.039114462426,
+      "pipeline_slots": 2
+    }
+  },
+  "speedup": 0.9549986905560859,
+  "exploratory_speed_gate_exclusive": 1.005,
+  "passed_exploratory_gate": false,
+  "candidate_binary_sha256": "2aabc70fddbb5873da6b9bf866808fc241b3c1113ff16d3e43e1117e4de3e621",
+  "reference_binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "same_start_checkpoint": true,
+  "probe_order": [
+    "reference",
+    "candidate"
+  ],
+  "adoption_grade_long_scan_executed": false,
+  "production_adopted": false,
+  "production_modified": false,
+  "screening_only": true,
+  "long_scan_executed": false,
+  "fused_threads": 128,
+  "logical_threads": 256,
+  "tiles_per_thread": 2,
+  "dual_tile": true,
+  "compiler_occupancy_target": 7,
+  "prepass_compiler_occupancy_target": 7,
+  "reference_blocks_per_sm": 6,
+  "candidate_blocks_per_sm": 6,
+  "block_step_sync": true,
+  "early_carry": true,
+  "prepass": "dual_last_chunk_per_tile",
+  "register_tail": 0,
+  "precomputed_candidates": true,
+  "arithmetic_model": "dualtile-model-validation.json",
+  "timing_isolated": true,
+  "forced_backtrack_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/dualtileScreenR3-forced-validation.json",
+  "occupancy_validation": "/mnt/moonfs/sujianlin-m4/sci/2power/dualtileScreenR3-occupancy-validation.json",
+  "forward_speedup": 0.9549986905560859,
+  "recommendation": "do_not_adopt",
+  "reverse_skipped_after_forward_rejection": true,
+  "production_restored": true,
+  "production_restoration": "dualtileScreenR3-production-restore.json",
+  "resident_warps_per_sm": {
+    "reference": 48,
+    "candidate": 24
+  },
+  "register_counts": {
+    "reference_main": 32,
+    "candidate_main": 61,
+    "candidate_prepass": 72
+  },
+  "causal_profiling_performed": false,
+  "superseded_attempts": [
+    "dualtileScreen stop-race",
+    "dualtileScreenR2 prepass-unit failure"
+  ]
+}

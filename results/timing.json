@@ -1,0 +1,43 @@
+{
+  "whole_effort": {
+    "elapsed_seconds": 1388700,
+    "elapsed_human": "385 h 45 min",
+    "includes": "algorithm research, implementation changes, correctness validation, GPU scanning, checkpoint audits, and certificate verification",
+    "is_single_uninterrupted_kernel_benchmark": false,
+    "scope_note": "Recorded through the original result and certificate work; subsequent open-source packaging, translation, and release review are not included."
+  },
+  "last_production_timing_sample": {
+    "source": "shared-interval-0.log, immediately before the hit",
+    "elapsed_s": 93431,
+    "iterations_per_second": 1249.61,
+    "stride": 42,
+    "approximate_exponents_per_second": 52483.62,
+    "note": "This is a local throughput sample from one production segment, not the total project duration."
+  },
+  "direct_remainder_certificate": {
+    "evaluated_seconds": 1821.38,
+    "background_task_wall_seconds": 1821.413,
+    "result": "true"
+  },
+  "standard_powm_attempt": {
+    "first_tool_timeout_seconds": 900,
+    "later_stopped_after_direct_remainder_succeeded": true,
+    "complete_result": null
+  },
+  "open_source_rebuild_certificate": {
+    "evaluated_seconds": 1658.65,
+    "background_task_wall_seconds": 1658.676,
+    "result": "true"
+  },
+  "final_review_measurements": {
+    "original_candidate_cpu_inspection_wall_seconds": 69.84973300504498,
+    "fresh_cpu_a18_certificate_evaluated_seconds": 41.6382,
+    "fresh_gpu_a18_backtrack_seconds": 0.0895816,
+    "fresh_gpu_small_search_seconds": 0.12983,
+    "fresh_gpu_small_scanner_total_seconds": 0.140438,
+    "note": "These are final-review measurements, not replacements for the original production timings or a full a18 GPU wall-clock duration."
+  },
+  "previous_a20_exponent": 27042795698,
+  "candidate_excess_over_a20": 86031210125,
+  "last_verified_checkpoint_before_hit": 113057723864
+}

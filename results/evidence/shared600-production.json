@@ -1,0 +1,902 @@
+{
+  "state": "running",
+  "previous_manager_pid": 136020,
+  "previous_checkpoint": [
+    54407094034,
+    1819796365
+  ],
+  "binary": "/mnt/moonfs/sujianlin-m4/sci/2power/occupancy7-sync-candidate/twozeros_occupancy7_sync",
+  "binary_sha256": "81fed9c5388224b5358370ff5323a8d01e5f8abc4183e78d116d73d0984ee6f3",
+  "rebalance_interval": 300000,
+  "max_active_streams": 2,
+  "pair_completion_required": false,
+  "benchmark_normalized_speedup": 1.0269265553517422,
+  "timestamp": "2026-12-05T06:52:06Z",
+  "first_checkpoints": {
+    "audit28.chk": [
+      40125868306,
+      1342121107
+    ],
+    "rescan3.chk": [
+      50820522016,
+      1699833503
+    ]
+  },
+  "independent_inspections_per_checkpoint": 2,
+  "scanner_start_times": {
+    "audit28.chk": 3494567150,
+    "rescan3.chk": 3494567150
+  },
+  "verification": [
+    "odd-candidate-validation.json",
+    "odd-prefix-prefilter-test-data/validation.json",
+    "shared-interval-0.log",
+    "shared-interval-1.log"
+  ],
+  "future_merge_enabled": true,
+  "latest_second_checkpoint": [
+    60186858016,
+    2013116624
+  ],
+  "latest_second_checkpoint_independently_verified": true,
+  "manager_pid": 136212,
+  "restart_reason": "restored precomputed-candidate production after isolated doublebufferReverse validation",
+  "timeout_restart_inspections": {
+    "audit28.chk": {
+      "exponent": 40276384210,
+      "limbs": 1347155530,
+      "verified": true
+    },
+    "rescan3.chk": {
+      "exponent": 50936979616,
+      "limbs": 1703728751,
+      "verified": true
+    }
+  },
+  "restarted_at": "2026-12-05T06:52:06Z",
+  "graph_filter42_speedup": 1.0260203239218866,
+  "first_checkpoint_targets": {
+    "convert100.chk": 106010917496
+  },
+  "graph_filter42_first_checkpoints_verified": true,
+  "limb4_speedup_vs_graphfilter": 0.9681947986833213,
+  "limb4_validation": "limb4-candidate-validation.json",
+  "odd_history_speedup": 1.0360526818968456,
+  "odd_history_first_checkpoints_verified": true,
+  "latest_checkpoint_pair": {
+    "audit28.chk": [
+      55011894034,
+      1840025581
+    ],
+    "rescan3.chk": [
+      60189655552,
+      2013210195
+    ],
+    "convert60.chk": [
+      73199996384,
+      2448377178
+    ],
+    "convert80.chk": [
+      100056767264,
+      3346676469
+    ],
+    "convert100.chk": [
+      113057723864,
+      3781529570
+    ]
+  },
+  "latest_checkpoint_verified_at": "2026-12-06T08:46:59Z",
+  "third_stream_pending_verification": false,
+  "main_handoff_checkpoints": {
+    "audit28.chk": [
+      40996045138,
+      1371226588
+    ],
+    "rescan3.chk": [
+      51538688416,
+      1723854573
+    ]
+  },
+  "third_stream_started_at": "2026-11-18T01:57:04Z",
+  "third_stream_adopted": false,
+  "third_stream_validation": "third60-sustained-validation.json",
+  "third_stream_saved_checkpoint": [
+    60205877792,
+    2013752793
+  ],
+  "post_rollback_first_checkpoints": {
+    "audit28.chk": [
+      41082149170,
+      1374106577
+    ],
+    "rescan3.chk": [
+      51619006528,
+      1726541035
+    ]
+  },
+  "post_rollback_validation": "two-stream-restore-validation.json",
+  "threadconfig_validation": "threadconfig-paired-validation.json",
+  "threadconfig_adopted": false,
+  "threadconfig_handoff_checkpoints": {
+    "audit28.chk": [
+      41184036466,
+      1377514480
+    ],
+    "rescan3.chk": [
+      51698009536,
+      1729183510
+    ]
+  },
+  "threadconfig_handoff_inspections": 2,
+  "threadconfig_handoff_verified_at": "2026-11-18T03:26:02Z",
+  "flat_filter_validation": "flat-full-validation.json",
+  "flat_filter_adopted": false,
+  "flat_filter_handoff_checkpoints": {
+    "audit28.chk": [
+      41223071602,
+      1378820119
+    ],
+    "rescan3.chk": [
+      51731076640,
+      1730289531
+    ]
+  },
+  "flat_filter_handoff_inspections": 2,
+  "flat_filter_handoff_verified_at": "2026-11-18T03:55:29Z",
+  "latest_second_checkpoint_verified_at": "2026-11-21T08:17:06Z",
+  "second_checkpoint_verifier": "watch_rescan_checkpoints.py",
+  "second_checkpoint_verifier_pid": null,
+  "second_checkpoint_verifier_state": "completed",
+  "scheduler": "work_conserving_active_gap_filling",
+  "work_conserving_validation": "work-conserving-test-data/validation.json",
+  "switch_started_at": "2026-11-18T12:37:24Z",
+  "work_conserving_switch": "work-conserving-switch.json",
+  "work_conserving_active": true,
+  "work_conserving_switched_at": "2026-11-18T12:39:27Z",
+  "work_conserving_first_checkpoint_targets": {
+    "audit28.chk": 42646619602,
+    "rescan3.chk": 52983489088
+  },
+  "work_conserving_first_checkpoint_validation_pending": false,
+  "work_conserving_throughput": {
+    "timestamp": "2026-11-18T13:01:37Z",
+    "instantaneous_rates": [
+      1051.7333333333333,
+      911.4666666666667
+    ],
+    "aggregate_iterations_per_second": 1963.2,
+    "two_stream_baseline": 1970.1333333333332,
+    "ratio": 0.9964807796426639,
+    "recovered_at_least_97_percent": true
+  },
+  "work_conserving_first_validation": "work-conserving-first-checkpoints.json",
+  "metadata_sync_watcher_pid": 137153,
+  "metadata_sync_watcher_state": "watching",
+  "metadata_sync_watcher": "watch_verified_sync.py",
+  "batch24_probe_error": null,
+  "diagnostic_probe_error": null,
+  "gpu_partition_validation": "vectorhistory8tail24-partition7-validation.json",
+  "device_partition": {
+    "mode": "single_full8_preserve_ahead",
+    "proofs": [
+      "occupancy7Speed-validation.json",
+      "occupancy7Final-validation.json",
+      "occupancy7-long-validation.json",
+      "occupancy7-a18-validation.json",
+      "occupancy7Final-static-validation.json",
+      "occupancy7-final-forced-validation.json",
+      "earlycarry-model-validation.json",
+      "occupancy7-long-test-data/validation.json",
+      "occupancy7-repro-validation.json",
+      "warpcarryAudit-validation.json"
+    ],
+    "first_checkpoint_pending": false
+  },
+  "current_history": false,
+  "previous_binary": "/mnt/moonfs/sujianlin-m4/sci/2power/earlycarry-sync-candidate/twozeros_earlycarry_sync",
+  "previous_binary_sha256": "e9b8f48480ae128a60dd26e8bd1562e303d53da2accc5570e09abab4481551b7",
+  "previous_checkpoint_pair": {
+    "convert100.chk": {
+      "exponent": 105960517496,
+      "limbs": 3544143792,
+      "independent_inspections": 2,
+      "no_candidate_found": true
+    }
+  },
+  "odd_history": true,
+  "full_history": false,
+  "current_history_invalidated": true,
+  "current_history_invalidation": "current-history-invalidation.json",
+  "real_hit_validation": "current-history-invalidation.json",
+  "full_history_first_checkpoints_verified": true,
+  "latest_verified_primary_checkpoint": {
+    "exponent": 113057723864,
+    "covered_through": 113057723864,
+    "inspection_scope": "checkpoint_only",
+    "limbs": 3781529570,
+    "timestamp": "2026-12-06T08:46:59Z",
+    "independent_inspections": 2,
+    "auditor": "verify_checkpoints.py",
+    "no_candidate_found": true
+  },
+  "full_history_verified_pair": {
+    "audit28.chk": [
+      44946845362,
+      1503372074
+    ],
+    "rescan3.chk": [
+      54988191424,
+      1839232781
+    ]
+  },
+  "full_history_verified_at": "2026-11-19T14:18:26Z",
+  "odd_history_validation": [
+    "odd-short-candidate-validation.json",
+    "odd-short-reverse-validation.json",
+    "odd-short-real-hit-validation.json"
+  ],
+  "odd_history_real_hit_validation": "odd-short-real-hit-validation.json",
+  "odd_short_first_checkpoints_verified": true,
+  "odd_short_verified_pair": {
+    "audit28.chk": [
+      45045268498,
+      1506664109
+    ],
+    "rescan3.chk": [
+      55065920992,
+      1841832662
+    ]
+  },
+  "odd_short_verified_at": "2026-11-19T15:14:58Z",
+  "gap_filling_switch_started_at": "2026-11-19T20:19:18Z",
+  "gap_filling_validation": [
+    "work-conserving-gap-test-data/validation.json",
+    "work-conserving-gap-test-data/early-completed-validation.json"
+  ],
+  "gap_filling_switch": "gap-filling-scheduler.json",
+  "gap_filling_first_checkpoint_pending": false,
+  "gap_filling_first_checkpoint_targets": {
+    "audit28.chk": 45996520786,
+    "rescan3.chk": 55849739104
+  },
+  "gap_filling_previous_checkpoint_pair": {
+    "audit28.chk": [
+      45946120786,
+      1536795616
+    ],
+    "rescan3.chk": [
+      55799339104,
+      1866363868
+    ]
+  },
+  "gap_filling_active": true,
+  "gap_filling_first_checkpoint_pair": {
+    "audit28.chk": [
+      45996520786,
+      1538481384
+    ],
+    "rescan3.chk": [
+      55849739104,
+      1868049636
+    ]
+  },
+  "gap_filling_first_verified_at": "2026-11-19T20:43:05Z",
+  "active_gap_filling_switch_started_at": "2026-11-19T21:13:40Z",
+  "active_gap_filling_validation": [
+    "work-conserving-nested-gap-test-data/validation.json",
+    "work-conserving-active-gap-test-data/early-completed-validation.json",
+    "work-conserving-active-gap-test-data/device-pool-validation.json"
+  ],
+  "active_gap_filling_switch": "nested-gap-filling-scheduler.json",
+  "active_gap_filling_first_checkpoint_pending": false,
+  "active_gap_filling_first_checkpoint_targets": {
+    "audit28.chk": 46140340882,
+    "rescan3.chk": 55970076160
+  },
+  "active_gap_filling_previous_checkpoint_pair": {
+    "audit28.chk": [
+      46089940882,
+      1541606079
+    ],
+    "rescan3.chk": [
+      55919676160,
+      1870388875
+    ]
+  },
+  "active_gap_filling_active": true,
+  "active_gap_filling_first_checkpoint_pair": {
+    "audit28.chk": [
+      46140340882,
+      1543291847
+    ],
+    "rescan3.chk": [
+      55970076160,
+      1872074643
+    ]
+  },
+  "active_gap_filling_first_verified_at": "2026-11-19T21:37:28Z",
+  "decimal_fix": {
+    "state": "validated",
+    "false_positive_exponent": 48085008250,
+    "true_log10_fraction": "0.999999999697495266173128669215881287672011271307370279323551579903264",
+    "old_expected_digits": 14475029826,
+    "correct_digits": 14475029825,
+    "unit_test": "decimal_digits_test",
+    "crossing_log": "decimal-fix-crossing.log",
+    "crossing_checkpoint": [
+      48085009426,
+      1608336687
+    ],
+    "crossing_independent_inspections": 2,
+    "crossing_no_candidate_found": true,
+    "crossing_checkpoint_adopted": true,
+    "a18_log": "decimal-fix-a18.log",
+    "a18_hit_byte_identical": true,
+    "a18_cpu_certificate": true,
+    "gpu_sass_identical": true,
+    "sass_difference": "additional embedded PTX metadata only",
+    "previous_binary_sha256": "eb6ba3d91b56485ad518ccf80ae7135e74102f666e68d83db5b9da77c65e1d8a",
+    "validated_binary_sha256": "fa42fb70776fc9a222558487e1cb9905f46bd95881097396830ccdce44fc2015",
+    "first_production_checkpoint_pending": false,
+    "timestamp": "2026-11-20T10:28:06Z",
+    "range_validation": {
+      "stride": 42,
+      "ranges": [
+        {
+          "start": 48085009426,
+          "end": 50088376672,
+          "checked": 47699220,
+          "old_formula_mismatches": 0
+        },
+        {
+          "start": 57596816800,
+          "end": 60186857504,
+          "checked": 61667635,
+          "old_formula_mismatches": 1
+        },
+        {
+          "start": 60186857504,
+          "end": 73199996111,
+          "checked": 309836633,
+          "old_formula_mismatches": 1
+        }
+      ],
+      "checked_total": 419203488,
+      "binary128_precision_exceptions": 0,
+      "independent_oracle": "Python decimal, 100 digits",
+      "regression_test": "decimal_digits_test.cpp",
+      "additional_cases": [
+        {
+          "exponent": 58392131446,
+          "old_digits": 17577783077,
+          "corrected_digits": 17577783076,
+          "log10_fraction": "0.99999999859282760587535277475854012982260061251780140058215670197524332396473012432470889"
+        },
+        {
+          "exponent": 66085732766,
+          "old_digits": 19893787849,
+          "corrected_digits": 19893787848,
+          "log10_fraction": "0.99999999854442684846305336183308113585012241592698064527392495475976557239370615396515882"
+        }
+      ]
+    },
+    "first_production_pair": {
+      "audit28.chk": [
+        48135409426,
+        1610022455
+      ],
+      "rescan3.chk": [
+        57647216800,
+        1928171270
+      ]
+    },
+    "first_production_verified_at": "2026-11-20T10:51:49Z",
+    "first_production_independent_inspections": {
+      "audit28.chk": 1,
+      "rescan3.chk": 2
+    },
+    "no_candidate_found": true,
+    "validation_completed_at": "2026-11-20T10:53:00Z"
+  },
+  "handoff_source_sha256": "f2f04be06e429a675fd3c59fa1afcd8de424956f1ceb7f499586b890eb0e5dcb",
+  "zero_copy_length_table": true,
+  "host_parameter_deduplication": true,
+  "zero_lengths_speedup": 1.0513811511854037,
+  "gpu_sass_identical": true,
+  "zero_lengths_validation": [
+    "zero-lengths-candidate-validation.json",
+    "zero-lengths-reverse-validation.json",
+    "zero-lengths-device-validation.json",
+    "zero-lengths-a18-validation.json"
+  ],
+  "zero_lengths_first_checkpoints_verified": true,
+  "first_checkpoint_pending": false,
+  "merged_filters": true,
+  "merged_filter_steps": 16,
+  "merged_filters_speedup": 1.0232106723113732,
+  "main_sass_identical": true,
+  "merged_filters_validation": [
+    "asyncsave-candidate-validation.json",
+    "asyncsave-reverse-validation.json",
+    "asyncsave-test-data/validation.json",
+    "asyncsave-device-validation.json",
+    "asyncsave-step-test-data/validation.json"
+  ],
+  "merged_filters_first_checkpoints_verified": false,
+  "merged_filters_active": true,
+  "merged_filters_rescan_in_progress": false,
+  "merged_filters_rollback_reason": "merged filters used the unshifted target for odd steps; all affected ranges must be rescanned from pre-switch checkpoints",
+  "merged_filters_invalidated_ranges": {
+    "source": {
+      "audit28.chk": [
+        50918499442,
+        1703110630
+      ],
+      "rescan3.chk": [
+        60002843584,
+        2006961750
+      ]
+    },
+    "invalid": {
+      "audit28.chk": [
+        50936775826,
+        1703721935
+      ],
+      "rescan3.chk": [
+        60017996512,
+        2007468582
+      ]
+    }
+  },
+  "merged_filters_rolled_back_at": "2026-11-21T06:27:14Z",
+  "merged_filters_rescan_completed_at": "2026-11-21T06:52:32Z",
+  "merged_filters_rescan_completed_pair": {
+    "audit28.chk": [
+      50968899442,
+      1704796398
+    ],
+    "rescan3.chk": [
+      60053243584,
+      2008647518
+    ]
+  },
+  "history_back_pointer_fix": true,
+  "device_rebalance_speedup": 1.0107302816280856,
+  "device_rebalance": true,
+  "gpu_rebalance": true,
+  "device_rebalance_validation": [
+    "device-rebalance-candidate-validation.json",
+    "device-rebalance-reverse-validation.json",
+    "device-rebalance-validation.json",
+    "device-rebalance-device-validation.json",
+    "device-rebalance-step-test-data/validation.json"
+  ],
+  "device_rebalance_first_checkpoints_verified": true,
+  "device_rebalance_first_checkpoint_pair": {
+    "audit28.chk": [
+      54457494034,
+      1821482133
+    ],
+    "convert60.chk": [
+      63075688064,
+      2109741568
+    ]
+  },
+  "device_rebalance_first_checkpoint_verified_at": "2026-11-22T07:26:35Z",
+  "async_save_long_equivalence_speed_ratio": 1.00067099280818,
+  "async_save_rebalance_decoupled": true,
+  "async_save_wait_scope": "new_snapshot_download_and_exit_only",
+  "async_save_validation": [
+    "asyncsave-candidate-validation.json",
+    "asyncsave-reverse-validation.json",
+    "asyncsave-test-data/validation.json",
+    "asyncsave-device-validation.json",
+    "asyncsave-step-test-data/validation.json"
+  ],
+  "async_save_first_checkpoints_verified": true,
+  "split_device_allocation_fix": true,
+  "recovery_inspections": {
+    "convert60.chk": {
+      "checkpoint": [
+        72448454432,
+        2423239770
+      ],
+      "independent_inspections": 2
+    },
+    "convert80.chk": {
+      "checkpoint": [
+        80990397536,
+        2708948780
+      ],
+      "independent_inspections": 2
+    },
+    "no_candidate_found": true
+  },
+  "priority_rebalance": {
+    "state": "completed",
+    "mode": "main8_future0",
+    "started_at": "2026-11-29T06:56:59Z",
+    "restore_after": 1796021819.0037146,
+    "baseline_exponents_per_second": {
+      "convert80.chk": 45628.8,
+      "convert100.chk": 5779.2
+    },
+    "previous_devices": {
+      "convert80.chk": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "convert100.chk": [
+        7
+      ]
+    },
+    "previous_device_partition": {
+      "mode": "priority_7plus1_compactthird_for_24_hours",
+      "proofs": [
+        "compactthird-validation.json",
+        "compactthird-a18-validation.json",
+        "compactthird-partition7-validation.json"
+      ],
+      "first_checkpoint_pending": false
+    },
+    "proofs": [
+      "single8-partition-validation.json",
+      "single8-reverse-partition-validation.json"
+    ],
+    "paused_future_scanner_pid": 90730,
+    "paused_future_checkpoint": [
+      104544155192,
+      3496769621
+    ],
+    "first_checkpoint_verified_pair": {
+      "convert80.chk": [
+        88826154080,
+        2971037420
+      ],
+      "convert100.chk": [
+        104594555192,
+        3498455389
+      ]
+    },
+    "first_checkpoint_independent_inspections": 2,
+    "first_checkpoint_verified_at": "2026-11-29T12:37:59Z",
+    "restore_reason": "throughput_guard",
+    "restore_guard_metrics": {
+      "convert80.chk": 50631.34426229508,
+      "gap_exponents": 16110302616
+    },
+    "restore_started_at": "2026-11-29T10:09:28Z",
+    "completed_at": "2026-11-29T12:37:59Z"
+  },
+  "recovery_error": "invalid recorded scan origin",
+  "first_checkpoints_verified": true,
+  "previous_priority_rebalance": {
+    "state": "active_monitoring",
+    "mode": "main6_future2",
+    "started_at": "2026-11-29T00:12:46Z",
+    "restore_after": 1795997566.9064617,
+    "baseline_exponents_per_second": {
+      "convert80.chk": 26633.6,
+      "convert100.chk": 22220.8
+    },
+    "previous_devices": {
+      "convert80.chk": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "convert100.chk": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "previous_device_partition": {
+      "mode": "priority_5plus3_for_24_hours",
+      "proofs": [
+        "gpu-partition5-current-validation.json"
+      ],
+      "first_checkpoint_pending": false
+    },
+    "proofs": [
+      "compactodd-validation.json",
+      "compactodd-a18-validation.json",
+      "compactodd-partition6-validation.json"
+    ],
+    "first_checkpoint_verified_pair": {
+      "convert80.chk": [
+        87405258464,
+        2923511620
+      ],
+      "convert100.chk": [
+        104477557976,
+        3494542092
+      ]
+    },
+    "first_checkpoint_independent_inspections": 2,
+    "first_checkpoint_verified_at": "2026-11-29T02:31:02Z"
+  },
+  "precomputed_candidate": {
+    "state": "active_monitoring",
+    "started_at": "2026-12-01T02:29:11Z",
+    "previous_binary": "/mnt/moonfs/sujianlin-m4/sci/2power/compactthird-candidate/twozeros_short_exact_third_compact_historyfix_zerolengths_decimalfix",
+    "previous_binary_sha256": "02b2d82c1028f63ee0671e4776a411094d8055eaf933616ebc517161382621d3",
+    "proofs": [
+      "precandidate-validation.json",
+      "precandidate-a18-validation.json",
+      "precandidate-partition7-validation.json",
+      "precandidate-reverse-partition7-validation.json"
+    ],
+    "first_checkpoint_verified_pair": {
+      "convert80.chk": [
+        93592933664,
+        3130475602
+      ],
+      "convert100.chk": [
+        105204198968,
+        3518846618
+      ]
+    },
+    "first_checkpoint_independent_inspections": 2,
+    "first_checkpoint_verified_at": "2026-12-01T06:32:31Z"
+  },
+  "scanner_pids": {
+    "convert100.chk": 136213
+  },
+  "inlinefilter_test_state": "passed",
+  "inlineexact_test_state": "rejected_below_long_scan_speed_gate",
+  "nextfilter_test_state": "rejected_below_long_scan_speed_gate",
+  "next4filter_test_state": "rejected_below_long_scan_speed_gate",
+  "candidatewindow_test_state": "rejected_backtracks_or_below_long_scan_speed_gate",
+  "vectorhistory_test_state": "passed",
+  "vectorhistory-timeout_test_state": "incomplete",
+  "vectorhistory7tail28_test_state": "passed",
+  "vectorhistory8tail24_test_state": "passed",
+  "vectorhistory8tail26_test_state": "passed",
+  "vectorhistory8x128_test_state": "passed",
+  "mincandidate-reuse-tail4_test_state": "passed",
+  "fourthhistory_test_state": "rejected_backtracks_or_below_long_scan_speed_gate",
+  "full8_previous_main_end": 100064857208,
+  "schedule": "single_full8_preserve_ahead",
+  "full8_previous_future_coverage_start": 100064857208,
+  "full8_main_end": 100064857208,
+  "full8_future_resume_checkpoint": 105792457016,
+  "full8_validation": "full8-validation.json",
+  "precomputed_coverage_preserved": true,
+  "full8_first_checkpoint": {
+    "exponent": 97998467552,
+    "limbs": 3277830919,
+    "independent_inspections": 2,
+    "no_candidate_found": true
+  },
+  "full8_schedule_adopted": true,
+  "full8_runtime_speedup": 1.140145139482906,
+  "pipeline_test_state": "incomplete",
+  "pipelineeventfix_test_state": "rejected_insufficient_full8_speed_headroom",
+  "pipeline_validation": "pipelineeventfix-validation.json",
+  "pipeline_adopted": false,
+  "packedwide_test_state": "rejected_below_short_scan_speed_gate",
+  "intwide_test_state": "rejected_below_short_scan_speed_gate",
+  "batchcurrent_test_state": "passed_short_speed_gate",
+  "batchcurrentfull8_test_state": "rejected_below_real8_speed_gate",
+  "peerwindow_test_state": "rejected_below_real8_speed_gate",
+  "chunk16_test_state": "incomplete",
+  "peerpipe_test_state": "measured",
+  "peerpipefinal_test_state": "incomplete",
+  "peerpipereverse_test_state": "passed_real8_reverse_speed_gate",
+  "always_pipeline": {
+    "state": "validated",
+    "started_at": "2026-12-02T19:49:31Z",
+    "pipeline_slots": 2,
+    "environment_variable_required": false,
+    "proofs": [
+      "peerpipe-final-validation.json",
+      "peerpipe-final-forced-validation.json",
+      "peerpipe-a18-validation.json",
+      "peerpipe-validation.json",
+      "peerpipereverse-validation.json",
+      "alwayspipe-test-data/validation.json"
+    ],
+    "first_checkpoint": {
+      "exponent": 99187341056,
+      "limbs": 3317596095,
+      "independent_inspections": 2,
+      "no_candidate_found": true,
+      "timestamp": "2026-12-02T20:08:43Z"
+    },
+    "first_checkpoint_validated_at": "2026-12-02T20:08:43Z"
+  },
+  "alwayspipe_first_checkpoint": {
+    "exponent": 99187341056,
+    "limbs": 3317596095,
+    "independent_inspections": 2,
+    "no_candidate_found": true,
+    "timestamp": "2026-12-02T20:08:43Z"
+  },
+  "hostbounds_test_state": "rejected_below_real8_speed_gate",
+  "warpskip_test_state": "passed_real8_speed_gate",
+  "warpskipfinal_test_state": "passed_real8_reverse_speed_gate",
+  "warp_skip": {
+    "state": "validated",
+    "started_at": "2026-12-02T21:11:30Z",
+    "warp_skip_step_sync": false,
+    "pipeline_slots": 2,
+    "environment_variable_required": false,
+    "proofs": [
+      "warpskip-long-validation.json",
+      "warpskip-final-forced-validation.json",
+      "warpskip-a18-validation.json",
+      "warpskip-validation.json",
+      "warpskipfinal-validation.json",
+      "warpskip-test-data/validation.json"
+    ],
+    "first_checkpoint": {
+      "exponent": 99330151136,
+      "limbs": 3322372774,
+      "independent_inspections": 2,
+      "no_candidate_found": true,
+      "timestamp": "2026-12-02T21:31:14Z"
+    },
+    "first_checkpoint_validated_at": "2026-12-02T21:31:14Z",
+    "superseded_by": "occupancy7_block_step"
+  },
+  "warpskip_first_checkpoint": {
+    "exponent": 99330151136,
+    "limbs": 3322372774,
+    "independent_inspections": 2,
+    "no_candidate_found": true,
+    "timestamp": "2026-12-02T21:31:14Z"
+  },
+  "saveoverlap_test_state": "passed_checkpoint_overlap_gate",
+  "saveoverlapreverse_test_state": "rejected_below_checkpoint_overlap_gate",
+  "savecontrolled_test_state": "passed_controlled_delay_gate",
+  "save_overlap": {
+    "state": "validated",
+    "started_at": "2026-12-02T22:32:04Z",
+    "save_rebalance_overlap": true,
+    "pipeline_slots": 2,
+    "environment_variable_required": false,
+    "proofs": [
+      "savecontrolled-validation.json",
+      "saveoverlap-validation.json",
+      "saveoverlapreverse-validation.json",
+      "saveoverlap-test-data/validation.json",
+      "saveoverlap-delay-test-data/validation.json"
+    ],
+    "first_checkpoint": {
+      "exponent": 99431129888,
+      "limbs": 3325750289,
+      "independent_inspections": 2,
+      "no_candidate_found": true,
+      "timestamp": "2026-12-02T22:51:48Z"
+    },
+    "first_checkpoint_validated_at": "2026-12-02T22:51:48Z"
+  },
+  "saveoverlap_first_checkpoint": {
+    "exponent": 99431129888,
+    "limbs": 3325750289,
+    "independent_inspections": 2,
+    "no_candidate_found": true,
+    "timestamp": "2026-12-02T22:51:48Z"
+  },
+  "madhi_test_state": "rejected_below_real8_speed_gate",
+  "chunk16active_test_state": "rejected_below_real8_speed_gate",
+  "chunk16activev2_test_state": "rejected_below_real8_speed_gate",
+  "batchprofile_test_state": "profiled",
+  "earlycarry_test_state": "rejected_below_real8_speed_gate",
+  "earlycarryv2_test_state": "passed_real8_speed_gate",
+  "earlycarryfinal_test_state": "passed_real8_reverse_speed_gate",
+  "early_carry": {
+    "state": "validated",
+    "started_at": "2026-12-04T18:09:43Z",
+    "prepass": "last_chunk_per_tile",
+    "hotfix_sync": true,
+    "block_step_sync": true,
+    "register_tail": 0,
+    "compiler_occupancy_target": 7,
+    "save_rebalance_overlap": true,
+    "pipeline_slots": 2,
+    "environment_variable_required": false,
+    "proofs": [
+      "occupancy7Speed-validation.json",
+      "occupancy7Final-validation.json",
+      "occupancy7-long-validation.json",
+      "occupancy7-a18-validation.json",
+      "occupancy7Final-static-validation.json",
+      "occupancy7-final-forced-validation.json",
+      "earlycarry-model-validation.json",
+      "occupancy7-long-test-data/validation.json",
+      "occupancy7-repro-validation.json",
+      "warpcarryAudit-validation.json"
+    ],
+    "first_checkpoint": {
+      "exponent": 106010917496,
+      "limbs": 3545829560,
+      "independent_inspections": 2,
+      "no_candidate_found": true,
+      "timestamp": "2026-12-04T18:27:22Z"
+    },
+    "first_checkpoint_validated_at": "2026-12-04T18:27:22Z"
+  },
+  "earlycarry_first_checkpoint": {
+    "exponent": 99922075616,
+    "limbs": 3342171333,
+    "independent_inspections": 2,
+    "no_candidate_found": true,
+    "timestamp": "2026-12-03T02:34:37Z"
+  },
+  "earlyflags_test_state": "rejected_below_real8_speed_gate",
+  "earlyvector_test_state": "passed_real8_speed_gate",
+  "earlyvectorfinal_test_state": "passed_real8_reverse_speed_gate",
+  "earlyvectorsustained_test_state": "incomplete",
+  "earlyvector240_test_state": "passed_sustained_full8_speed_gate",
+  "earlyvectoradopt_test_state": "incomplete",
+  "earlyvectordebug_test_state": "incomplete",
+  "earlyvectorreference_test_state": "incomplete",
+  "identity_recovered_from": 63323,
+  "earlyvectornoearlytest_test_state": "incomplete",
+  "earlyvectorsync_test_state": "incomplete",
+  "taggedcarry_test_state": "incomplete",
+  "taggedcarryv2_test_state": "incomplete",
+  "taggedvectorv2_test_state": "incomplete",
+  "earlycarrySync_test_state": "incomplete",
+  "earlycarrySyncFinal_test_state": "correctness_hotfix_reverse_measured",
+  "warp_carry_audit": {
+    "state": "passed",
+    "start": 99279751136,
+    "end": 105960151256,
+    "validation": "/mnt/moonfs/sujianlin-m4/sci/2power/warpcarryAudit-validation.json",
+    "completed_at": "2026-12-04T18:06:15Z"
+  },
+  "earlycarrySync_first_checkpoint": {
+    "exponent": 105944454008,
+    "limbs": 3543606504,
+    "independent_inspections": 2,
+    "no_candidate_found": true,
+    "timestamp": "2026-12-03T06:57:26Z"
+  },
+  "warpcarryAudit_test_state": "passed",
+  "occupancy7_first_checkpoint": {
+    "exponent": 106010917496,
+    "limbs": 3545829560,
+    "independent_inspections": 2,
+    "no_candidate_found": true,
+    "timestamp": "2026-12-04T18:27:22Z"
+  },
+  "regtail1Screen_test_state": "rejected_below_real8_speed_gate",
+  "regtail1Screen_validation": "regtail1Screen-validation.json",
+  "prepass6Screen_test_state": "rejected_below_real8_speed_gate",
+  "prepass6Screen_validation": "prepass6Screen-validation.json",
+  "currentProfile_test_state": "profiled",
+  "dualtileScreenR2_test_state": "incomplete",
+  "dualtileScreenR3_test_state": "rejected_below_real8_speed_gate",
+  "dualtileScreenR3_validation": "dualtileScreenR3-validation.json",
+  "peeltail1Screen_test_state": "rejected_below_real8_speed_gate",
+  "peeltail1Screen_validation": "peeltail1Screen-validation.json",
+  "peelcarryScreen_test_state": "rejected_bidirectional_speed_gate",
+  "peelcarryReverseCheck_test_state": "rejected_below_real8_reverse_speed_gate",
+  "smallcarryReview_test_state": "rejected_static_code_growth",
+  "peelcarryScreen_validation": "peelcarryScreen-validation.json",
+  "peelcarryReverseCheck_validation": "peelcarryReverseCheck-validation.json",
+  "base18Review_test_state": "rejected_instruction_cost",
+  "base18Review_validation": "base18-static-validation.json",
+  "fp64Review_test_state": "rejected_instruction_and_conversion_cost",
+  "fp64Review_validation": "fp64-static-validation.json",
+  "earlyOnlineReview_test_state": "rejected_existing_online_evidence",
+  "earlyOnlineReview_validation": "early-online-review-validation.json",
+  "noprepassScreen_test_state": "rejected_below_real8_speed_gate",
+  "noprepassScreen_validation": "noprepassScreen-validation.json",
+  "batchUnrollReview_test_state": "rejected_identical_sass",
+  "batchUnrollReview_validation": "batch-unroll-static-validation.json",
+  "stride48O7Screen_test_state": "rejected_below_real8_exponent_speed_gate",
+  "group8Micro_test_state": "rejected_micro_speed_gate",
+  "doublebufferScreen_test_state": "rejected_below_real8_speed_gate",
+  "doublebufferReverse_test_state": "rejected_below_real8_speed_gate"
+}

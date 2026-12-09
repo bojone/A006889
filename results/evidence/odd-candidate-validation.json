@@ -1,0 +1,14 @@
+{
+  "state": "measured",
+  "end_exponent": 39019621906,
+  "byte_identical": true,
+  "base_search_seconds": 136.709,
+  "candidate_search_seconds": 128.749,
+  "speedup": 1.0618257229182364,
+  "candidate_iterations": 320000,
+  "candidate_backtracks": 0,
+  "candidate_binary_sha256": "cd6c70a670295845d3411464e73f857330f4f1da3b13f1ab8233f07244d0f6a3",
+  "independent_inspections_per_checkpoint": 2,
+  "production_checkpoint_unchanged": false,
+  "production_adopted": false
+}
